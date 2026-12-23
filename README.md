@@ -1,6 +1,6 @@
 # Ngôn ngữ người, tự nhiên, không giọng AI
 
-**Skill tiếng Việt cho chuyện trò giữa người với người, không phải cho soạn tài liệu.** Các skill "humanizer" tiếng Việt khác trên GitHub chủ yếu biên tập văn công sở: báo cáo, slide, tài liệu, bản dịch. Skill này lo phần **nói chuyện**: lời chúc gửi cả nhóm, tin Zalo cho anh chị em, thư dài gửi người thân ở Mỹ, thư tâm sự, bài Facebook kể chuyện, và **tranh luận với đồng nghiệp** sao cho vững, có duyên, không bị bắt bẻ, không bị lấn lướt khi bị xúc phạm.
+**Skill tiếng Việt cho chuyện trò giữa người với người, không phải cho soạn tài liệu.** Các skill "humanizer" tiếng Việt khác trên GitHub chủ yếu biên tập văn công sở: báo cáo, slide, tài liệu, bản dịch. Skill này lo phần **nói chuyện**: lời chúc gửi cả nhóm, tin Zalo cho anh chị em, thư dài gửi người thân ở Mỹ, thư tâm sự, bài Facebook tâm trạng, triết lý hay pha chút đức tin, và **tranh luận với đồng nghiệp** sao cho vững, có duyên, không bị bắt bẻ, không bị lấn lướt khi bị xúc phạm.
 
 Mọi thứ xoay quanh một câu hỏi: *người này có nói câu này với người kia không?* Vì vậy skill quan tâm tới xưng hô, tuổi tác, giọng miền (mặc định miền Nam cho thư người thân xa xứ và tranh luận với đồng nghiệp 30-40), từ vựng đúng của từng đạo, và giọng riêng của chính bạn (học từ văn mẫu).
 
@@ -20,7 +20,7 @@ Không dùng terminal? Tải [file zip mới nhất](https://github.com/ciphile/
 - [Vì sao cần skill này](#vì-sao-cần-skill-này)
 - [Tính năng](#tính-năng)
 - [Skill làm việc thế nào](#skill-làm-việc-thế-nào)
-- [14 tình huống sử dụng](#14-tình-huống-sử-dụng)
+- [17 tình huống sử dụng](#17-tình-huống-sử-dụng)
 - [Ví dụ trước và sau](#ví-dụ-trước-và-sau)
 - [100 dấu hiệu giọng AI mà skill bắt](#100-dấu-hiệu-giọng-ai-mà-skill-bắt)
 - [Cài đặt](#cài-đặt)
@@ -41,6 +41,7 @@ Có vài skill tốt cho tiếng Việt trên GitHub, mỗi skill mạnh một m
 | Giọng theo tuổi (trên 60, 30-40, trẻ) | Có | | | |
 | Giọng miền | Chủ động dùng, mặc định Nam cho một số việc | Theo văn mẫu, không tự thêm | | |
 | Thư gửi người thân ở nước ngoài | Có | | | |
+| Bài Facebook tâm trạng, triết lý, pha đức tin, PR mềm | Có, kèm các khuôn bài người thật hay viết | Có phần bài mạng xã hội | | |
 | Tranh luận, kháy nhẹ, đáp khi bị xúc phạm | Có | | | |
 | Phỏng vấn đầu việc, thẻ văn phong | Có | | | Không bắt chọn chế độ (chủ ý) |
 | Script quét chấm điểm, kiểm số liệu | Chưa có | Có | Có (CLI) | Có |
@@ -154,11 +155,23 @@ Gộp câu trùng ý, sửa câu lệch tông (câu Gen Z lẫn vào lô gửi n
 - **Không bịa** số liệu hay lời nói của người thật. Chưa chắc thì đánh dấu `[cần kiểm lại]`.
 - Bị quấy rối lặp lại thì skill khuyên dừng, lưu tin nhắn, báo quản lý hoặc dùng chức năng báo cáo.
 
-### 11. Giữ nguyên thông tin, không bịa chuyện
+### 11. Bài Facebook theo phong cách: tâm trạng, triết lý, đức tin, vui, PR mềm
+
+Skill hiểu một điều mà danh sách dấu hiệu thông thường bỏ qua: **trong bài tâm trạng và triết lý, câu triết lý, câu hỏi tu từ, điệp cấu trúc là thể loại, không phải lỗi.** Người thật cũng viết "Cuộc sống suy cho cùng…". Cái lộ AI là triết lý **trơn, đều, không có cú hạ cánh**, hình ảnh chung chung ("hành trình", "bến đỗ"), và giọng dạy đời.
+
+- **10 khuôn bài người thật hay viết** (rút từ bài viết tay trước thời AI): một câu; lật ngược "Người ta thường… / Còn mình chỉ…"; điệp ba lần rồi quay xe; tiêu đề ngày "Thứ hai âm u"; tiêu đề một chữ; ngẫm rồi hạ cánh đời thường; câu hỏi thật; ẩn dụ kéo dài; thơ vui 4 câu; chúc mừng lệch.
+- **Cú hạ cánh đời thường**: ngẫm cả đoạn rồi kết bằng chuyện ăn, ngủ, thời tiết, một câu tự giễu, hay một PS lệch tông.
+- **Pha đức tin Tin Lành, Công giáo, Phật giáo** như một sợi chỉ trong bài, không thành bài giảng; đúng từ của từng đạo; câu Kinh Thánh chỉ trích khi đúng câu, đúng bản dịch.
+- **Vui, thơ vui, cà khịa nhẹ**: tự giễu, chơi chữ, chữ cố tình viết lệch (dồi, quài) nếu bạn vốn viết vậy.
+- **Giới thiệu sản phẩm tự nhiên (PR mềm)**: kể chuyện thật của bạn với sản phẩm, có cả điểm chưa ưng để đáng tin. Không bịa trải nghiệm, không giả làm khách; sản phẩm của mình hay có trả phí thì bài nói rõ.
+- **Học giọng từ bài cũ của bạn** sâu hơn: khuôn hay dùng, cách hạ cánh, hình ảnh quen, dấu ".." riêng, chữ lóng riêng.
+- Viết mới thì đưa **2 bản khác khuôn** để bạn chọn.
+
+### 12. Giữ nguyên thông tin, không bịa chuyện
 
 Giữ nguyên tên, số, ngày, câu trích dẫn (kể cả Kinh Thánh, kinh Phật), độ chắc chắn của ý. Cần chi tiết mà bạn chưa cho thì skill để chỗ trống như `[tên cháu]`. Bản gốc đã tự nhiên thì skill nói thẳng và trả nguyên văn.
 
-### 12. Kết quả dễ dùng
+### 13. Kết quả dễ dùng
 
 Kết quả nằm trong khối có **nút copy**, dán thẳng vào Zalo, Facebook, email. Kèm tối đa 3 dòng ghi chú và một câu gợi ý bước tiếp.
 
@@ -194,7 +207,7 @@ Kết quả nằm trong khối có **nút copy**, dán thẳng vào Zalo, Facebo
 
 ---
 
-## 14 tình huống sử dụng
+## 17 tình huống sử dụng
 
 **1. Chúc cuối tuần trong nhóm Zalo anh chị em (đều trên 60).** Dán danh sách câu, nói "giọng Nam, gửi Zalo". Skill trả câu xưng "anh chị / em", có "nghen", bỏ "các bạn", gộp câu trùng.
 
@@ -223,6 +236,12 @@ Kết quả nằm trong khối có **nút copy**, dán thẳng vào Zalo, Facebo
 **13. Soát caption bán hàng trước khi đăng.** "Soát thôi, đừng viết lại." Skill liệt kê chỗ lộ, lý do, gợi ý sửa.
 
 **14. Đổi giọng Nam sang Bắc để gửi bên nội.** Skill giữ ý, đổi tiểu từ và từ địa phương (nhé, ạ, bố mẹ, mấy hôm nay).
+
+**15. Status tâm trạng, triết lý chiều thứ sáu.** Dán vài status cũ bạn tự viết, nói "viết một bài kiểu ngẫm nghĩ về đi làm". Skill trả 2 bản theo đúng khuôn bạn hay dùng, có cú hạ cánh kiểu của bạn.
+
+**16. Bài cảm ơn Chúa về đứa con, giọng Tin Lành.** Đức tin xuất hiện trong một câu ("phước lành Chúa dành tặng"), phần còn lại là chuyện cha con, không thành bài giảng.
+
+**17. Giới thiệu quán cà phê của bạn bè, hoặc của chính bạn.** Skill kể như một trải nghiệm thật, có một điểm chưa ưng cho đáng tin; nếu là quán của bạn hoặc có trả phí, bài ghi rõ một cách tự nhiên.
 
 ---
 
@@ -271,6 +290,20 @@ Còn dốt hay không thì mọi người trong nhóm tự thấy, tui không c�
 ```
 
 Không chửi lại, nhưng chỉ ra người kia né câu hỏi và trả gánh chứng minh về phía họ.
+
+### Bài Facebook triết lý
+
+**Trước (AI viết):**
+> Cuộc sống là một hành trình dài với những thăng trầm không thể tránh khỏi. Đôi khi, chúng ta cần dừng lại để lắng nghe chính mình. Bởi vì, hạnh phúc không nằm ở đích đến, mà nằm ở chính những bước chân trên con đường ta đi. Hãy trân trọng từng khoảnh khắc nhé! 🌿✨ #songchậm #chualanh
+
+**Sau (khuôn "ngẫm rồi hạ cánh", giọng Nam):**
+```text
+Thứ tư..
+
+Hồi trẻ cứ nghĩ phải tới được chỗ nào đó mới gọi là sống. Giờ thấy chỗ nào cũng vậy, cái làm mình nhớ lại là mấy buổi ngồi không với người nhà, chẳng tới đâu hết.
+
+Ngẫm vậy thôi chứ chiều nay vẫn phải chạy deadline sml..
+```
 
 ### Email công việc: bỏ văn dịch
 
@@ -434,7 +467,8 @@ skills/skill-ngon-ngu-human-tu-nhien/
   references/van-phong.md        xưng hô, tuổi, quan hệ, vùng miền, kênh, tôn giáo
   references/thu-va-bai-dai.md   thư người thân xa xứ, thư tâm sự, email dài, bài Facebook dài
   references/tranh-luan.md       tranh luận, kháy nhẹ, ngụy biện, đáp khi bị xúc phạm
-  references/vi-du.md            5 ví dụ làm trọn
+  references/facebook-phong-cach.md  bài Facebook tâm trạng, triết lý, đức tin, vui, PR mềm
+  references/vi-du.md            6 ví dụ làm trọn
   references/doi-chieu-nguon.md  đối chiếu với các skill tiếng Việt khác
 dist/skill-ngon-ngu-human-tu-nhien.zip   gói để tải lên Claude
 install.ps1 / install.sh         script cài một dòng lệnh
@@ -472,7 +506,7 @@ python3 scripts/validate.py
 
 **Vietnamese Humanizer for real conversations** by Steve Nguyen. Most Vietnamese humanizer skills on GitHub focus on editing office documents (reports, slides, translations). This one focuses on **people talking to people**: batches of greetings and blessings (Catholic, Protestant and Buddhist vocabulary kept apart), Zalo messages, long letters to elderly relatives overseas, heartfelt letters, long Facebook posts, and **debating colleagues**: solid arguments, light teasing, self-checking for weak spots, recognising fallacies, and a five-step ladder for responding to insults without stooping to them.
 
-- Six modes, a one-round interview, voice matching from your own writing sample, reusable style cards.
+- Six modes, Facebook posts in personal styles (moody, reflective, lightly Christian, humorous, soft product stories with honest disclosure), a one-round interview, voice matching from your own writing sample, reusable style cards.
 - Styles by age (young, 30-40, middle-aged, 60+), relationship, channel, and region, with Southern Vietnamese as the default for letters to relatives abroad and for debates with colleagues aged 30-40.
 - 100 Vietnamese AI-writing and translationese patterns with before/after examples, cross-checked against three other MIT-licensed Vietnamese skills.
 - Never invents facts, quotes or personal details; marks uncertain claims for checking.

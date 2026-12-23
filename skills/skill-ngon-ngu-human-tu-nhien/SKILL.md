@@ -1,6 +1,6 @@
 ---
 name: skill-ngon-ngu-human-tu-nhien
-description: Viết và sửa tiếng Việt cho tự nhiên như người thật nói chuyện với người thật, bỏ giọng AI và văn dịch, giữ nguyên ý. Dùng cho lời chúc và lô câu chúc (kể cả chúc phúc Công giáo, Tin Lành, Phật giáo), tin Zalo, bài Facebook ngắn hoặc dài, email, thư dài gửi người thân ở nước ngoài, thư tâm sự, và tranh luận với đồng nghiệp (trả lời vững, kháy nhẹ, không bị bắt bẻ, biết đáp khi bị xúc phạm). Có phỏng vấn ngắn, học giọng từ văn mẫu, giọng theo tuổi, quan hệ, vùng miền (mặc định miền Nam cho thư người thân xa xứ và tranh luận với đồng nghiệp 30-40), 100 dấu hiệu giọng AI. Kích hoạt khi nghe "sửa cho tự nhiên", "viết lại cho giống người", "bỏ giọng AI", "viết thư cho", "trả lời giúp tin này", "cãi giúp", "humanize tiếng Việt", "dùng skill ngôn ngữ tự nhiên".
+description: Viết và sửa tiếng Việt cho tự nhiên như người thật nói chuyện với người thật, bỏ giọng AI và văn dịch, giữ nguyên ý. Dùng cho lời chúc và lô câu chúc (kể cả chúc phúc Công giáo, Tin Lành, Phật giáo), tin Zalo, bài Facebook (tâm trạng, triết lý, pha đức tin Tin Lành, vui, giới thiệu sản phẩm tự nhiên), email, thư dài gửi người thân ở nước ngoài, thư tâm sự, và tranh luận với đồng nghiệp (trả lời vững, kháy nhẹ, không bị bắt bẻ, biết đáp khi bị xúc phạm). Có phỏng vấn ngắn, học giọng từ văn mẫu, giọng theo tuổi, quan hệ, vùng miền (mặc định miền Nam cho thư người thân xa xứ và tranh luận với đồng nghiệp 30-40), 100 dấu hiệu giọng AI. Kích hoạt khi nghe "sửa cho tự nhiên", "viết lại cho giống người", "bỏ giọng AI", "viết thư cho", "trả lời giúp tin này", "cãi giúp", "humanize tiếng Việt", "dùng skill ngôn ngữ tự nhiên".
 license: MIT
 metadata:
   version: "1.1.0"
@@ -17,6 +17,7 @@ Tài liệu đi kèm, đọc khi cần:
 - `references/dau-hieu-ai.md`: **100 dấu hiệu** giọng AI và văn dịch tiếng Việt, có ví dụ trước/sau. **Luôn đọc trước khi sửa.**
 - `references/van-phong.md`: xưng hô, giọng theo tuổi, quan hệ, vùng miền, kênh đăng, từ vựng tôn giáo.
 - `references/thu-va-bai-dai.md`: thư gửi người thân ở nước ngoài, thư tâm sự, email dài, bài Facebook dài.
+- `references/facebook-phong-cach.md`: bài Facebook theo phong cách: tâm trạng, triết lý, ngẫm nghĩ pha đức tin, vui, thơ vui, giới thiệu sản phẩm tự nhiên.
 - `references/tranh-luan.md`: tranh luận, kháy nhẹ, tự bắt bẻ, ngụy biện, đáp khi bị xúc phạm.
 - `references/vi-du.md`: ví dụ làm trọn.
 - `references/doi-chieu-nguon.md`: bảng đối chiếu với các skill tiếng Việt khác (không cần đọc khi làm việc).
@@ -28,7 +29,7 @@ Trước khi hỏi, đọc kỹ tin nhắn và cả cuộc trò chuyện. Thông
 | Loại | Dấu hiệu | Làm gì |
 |---|---|---|
 | **A. Lô câu ngắn** | nhiều câu rời: lời chúc, lời chào, câu kết email, caption | Lọc, sửa từng câu, trả lại danh sách |
-| **B. Đoạn ngắn** | một tin, một đoạn, bài Facebook ngắn, email ngắn | Sửa, trả lại bản dùng được ngay |
+| **B. Đoạn ngắn** | một tin, một đoạn, bài Facebook ngắn, email ngắn | Sửa, trả lại bản dùng được ngay. Bài Facebook có phong cách (tâm trạng, triết lý, đức tin, vui, PR mềm): đọc thêm `references/facebook-phong-cach.md` |
 | **C. Viết mới** | "viết giúp 10 câu chúc cuối tuần theo nhiều kiểu" | Viết theo giọng đã chọn, rồi tự soát như loại A |
 | **D. Chỉ soát** | "xem giúp đoạn này có giọng AI không" | Chỉ ra chỗ lộ, đề xuất sửa, không viết lại cả bài |
 | **E. Thư và bài dài** | thư gửi người thân ở nước ngoài, thư tâm sự, email dài, bài Facebook dài | Làm theo `references/thu-va-bai-dai.md` |
@@ -45,7 +46,7 @@ Chỉ hỏi những gì còn thiếu. Gom thành **một lượt hỏi**. Nếu 
 3. **Đăng ở đâu?** Facebook / Zalo hoặc Messenger / email / thư / thiệp.
 4. **Có văn mẫu không?** Dán 2-5 câu hoặc một đoạn bạn **tự viết thật** (tin nhắn cũ, bài cũ) để mình bắt chước giọng. Không có cũng được, mình dùng giọng mặc định (mục 4).
 
-Loại E và F có câu hỏi riêng (xem file tương ứng). Gộp chung vào cùng một lượt, vẫn chỉ hỏi phần còn thiếu.
+Bài Facebook: hỏi thêm **kiểu bài** (tâm trạng / triết lý / pha đức tin / vui / thơ vui / giới thiệu sản phẩm / kể chuyện) nếu chưa rõ, và xin vài bài cũ người dùng tự viết. Loại E và F có câu hỏi riêng (xem file tương ứng). Gộp chung vào cùng một lượt, vẫn chỉ hỏi phần còn thiếu.
 
 Hỏi thêm **chỉ khi cần**: nội dung có chúc phúc tôn giáo mà chưa rõ đạo nào thì hỏi Công giáo / Tin Lành / Phật giáo / không tôn giáo. Từ vựng Công giáo và Tin Lành khác nhau rõ, không được đoán.
 
@@ -95,7 +96,7 @@ Chi tiết: `references/van-phong.md`.
 ## 6. Cách sửa
 
 1. **Đọc hết** để nắm ý chính, người nhận, mục đích.
-2. **Quét dấu hiệu AI** theo `references/dau-hieu-ai.md`. Bài ngắn quét nhóm A-J; thư và bài dài quét thêm K-Q; tranh luận quét kỹ nhóm M; slide và tài liệu công việc quét R. Câu nào đã ổn thì giữ.
+2. **Quét dấu hiệu AI** theo `references/dau-hieu-ai.md`. Bài tâm trạng, triết lý: câu triết lý, câu hỏi, điệp cấu trúc là thể loại, không phải lỗi; xem `references/facebook-phong-cach.md` mục 0 để biết cái gì mới thật sự lộ AI. Bài ngắn quét nhóm A-J; thư và bài dài quét thêm K-Q; tranh luận quét kỹ nhóm M; slide và tài liệu công việc quét R. Câu nào đã ổn thì giữ.
 3. **Viết lại** chỗ bị lộ. Được gộp, tách, đảo câu. Đổi một chữ mà đủ thì chỉ đổi một chữ. Sửa luôn lỗi chính tả rõ ràng (chẩn đoán, sáp nhập…) và chữ lặp do gõ nhầm, trừ khi người dùng cố ý viết vậy.
 4. **Riêng lô câu (A, C):**
    - Bỏ câu trùng ý, gộp câu na ná. Ghi rõ câu nào đã gộp.

@@ -8,8 +8,9 @@
 - Loại việc mới **F. Tranh luận**: tự bắt bẻ 7 chỗ, 10 lối ngụy biện kèm câu đáp, kháy nhẹ, bậc thang 5 nấc khi bị xúc phạm (`references/tranh-luan.md`).
 - Mặc định giọng miền Nam cho thư gửi người thân lớn tuổi ở nước ngoài và tranh luận với đồng nghiệp 30-40.
 - Thêm quy tắc giữ ý khi sửa (không bỏ chữ rào, không đổi quan hệ nhân quả, không mất điều kiện), sửa lỗi chính tả rõ ràng.
-- Thêm 2 ví dụ trọn: thư gửi chị ở Mỹ, tranh luận về AI có đoạn bị xúc phạm.
-- README viết lại: bảng so sánh với các skill tiếng Việt khác, 14 tình huống sử dụng.
+- Bài Facebook theo phong cách (`references/facebook-phong-cach.md`): tâm trạng, triết lý, ngẫm nghĩ pha đức tin, vui, thơ vui, giới thiệu sản phẩm tự nhiên có minh bạch; 10 khuôn bài người thật hay viết; nguyên tắc "cú hạ cánh đời thường".
+- Thêm 3 ví dụ trọn: thư gửi chị ở Mỹ, tranh luận về AI có đoạn bị xúc phạm, bài Facebook triết lý.
+- README viết lại: bảng so sánh với các skill tiếng Việt khác, 17 tình huống sử dụng.
 
 ## 1.0.0 - 2026-12-23
 

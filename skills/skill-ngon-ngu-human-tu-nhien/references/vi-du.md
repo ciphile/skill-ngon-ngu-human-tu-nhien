@@ -129,3 +129,31 @@ Người dùng: "Nó xúc phạm mình rồi, đáp mạnh giúp mà đừng t�
 Còn dốt hay không thì mọi người trong nhóm tự thấy, tui không cãi chuyện đó.
 ```
 Ghi chú: Bản này không chửi lại, chỉ ra là anh Tuấn né câu hỏi, và trả gánh chứng minh về phía anh ấy. Nếu anh ấy tiếp tục xúc phạm thì dùng bậc 5: một câu rút lui, không nhắn thêm. Nếu chuyện lặp lại nhiều lần, nên chụp màn hình lại.
+
+---
+
+## Ví dụ 6. Bài Facebook triết lý: từ "AI" sang "người"
+
+**Bản AI viết:**
+> Cuộc sống là một hành trình dài với những thăng trầm không thể tránh khỏi. Đôi khi, chúng ta cần dừng lại để lắng nghe chính mình. Bởi vì, hạnh phúc không nằm ở đích đến, mà nằm ở chính những bước chân trên con đường ta đi. Hãy trân trọng từng khoảnh khắc nhé! 🌿✨ #songchậm #chualanh
+
+Lộ: từ rỗng (1), "không phải X mà là Y" (5), câu chốt (9), kêu gọi (11), "chúng ta" (43), emoji và hashtag (27, 28). Không có người viết trong bài.
+
+**Người dùng chọn:** kiểu triết lý, có hạ cánh đời thường, giọng Nam, không có văn mẫu.
+
+**Trả về (2 bản):**
+
+*Ngẫm rồi hạ cánh*
+```text
+Thứ tư..
+
+Hồi trẻ cứ nghĩ phải tới được chỗ nào đó mới gọi là sống. Giờ thấy chỗ nào cũng vậy, cái làm mình nhớ lại là mấy buổi ngồi không với người nhà, chẳng tới đâu hết.
+
+Ngẫm vậy thôi chứ chiều nay vẫn phải chạy deadline sml..
+```
+
+*Một câu*
+```text
+Có những ngày đi hoài không tới, mà nhìn lại thì quãng đi mới là cái mình nhớ nhất
+```
+Ghi chú: "Thứ tư", "deadline" là ví dụ; bạn đổi theo ngày và chuyện thật của mình. Chữ "sml" chỉ giữ nếu bạn vốn viết vậy.
