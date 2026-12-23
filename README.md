@@ -470,7 +470,15 @@ bài: 75/100, lộ rõ (14 chữ, 3 dấu hiệu)
 
 Cứ khoảng 5 bài người viết thì có 1 bài bị báo nhầm, và bài người viết càng dài càng dễ bị. Vì vậy hãy dùng nó để soát bài của mình, **đừng dùng để kết luận ai đó xài AI**. Máy chỉ đếm được một phần trong 100 dấu hiệu, phần còn lại (đúng vai, đúng tuổi, có chuyện thật) phải đọc mới thấy.
 
-Repo còn có **16 đề** để đo chính bài viết của skill, tắt và bật skill rồi so. Phần này chưa có kết quả công bố. Cách đo, giới hạn và lệnh chạy lại: [benchmark/README.md](benchmark/README.md).
+**Bật skill thì bài viết có khá hơn không?** Cùng một mô hình viết 16 đề, một lượt không skill, một lượt có skill 1.3.0. Một AI khác đọc từng cặp mà không biết bài nào dùng skill:
+
+| | Có skill | Không skill | Ngang nhau |
+|---|---|---|---|
+| Nghe giống người thật hơn | **11** | 4 | 1 |
+| Sẽ chọn để dùng | **12** | 4 | 0 |
+| Chi tiết tự bịa về đời người dùng | **6** (trong 4 bài) | 36 (trong 13 bài) | |
+
+Khác biệt rõ nhất là **bớt bịa chuyện**. Đây mới là một lượt với 16 đề và người chấm là AI, nên chỉ cho thấy xu hướng, chưa phải bằng chứng chắc chắn. Skill vẫn thua ở 4 đề. Cách đo, giới hạn và lệnh chạy lại: [benchmark/README.md](benchmark/README.md).
 
 ---
 
@@ -490,7 +498,7 @@ Repo còn có **16 đề** để đo chính bài viết của skill, tắt và b
 | Bài mạng xã hội | Theo kiểu bài, tuổi và miền | Có ở vài skill |
 | Học giọng từ văn mẫu | Có, lưu thành thẻ văn phong | Có |
 | Máy quét chấm điểm, soát số liệu | Có, 0-100 | Có ở vài skill |
-| Benchmark | Có cho máy quét, công bố cả tỷ lệ báo nhầm. Bài viết của skill: có đề, chưa có kết quả | Có ở vài skill |
+| Benchmark | Có, cho cả máy quét lẫn bài viết, công bố cả chỗ thua và tỷ lệ báo nhầm | Có ở vài skill |
 | Sửa thẳng file slide | **Chưa có** | Có ở một skill |
 
 Bảng lập ngày 23/12/2026, sau khi đọc README và hướng dẫn của ba skill tiếng Việt mã nguồn mở. "Không thấy" nghĩa là tác giả không tìm thấy phần đó khi đọc. Việc chính của bạn là slide hay báo cáo thì mấy skill trong phần [Ghi công](#ghi-công) hợp hơn.
@@ -637,6 +645,7 @@ Thấy có ích thì bấm ⭐ để người khác dễ tìm ra.
 - **Religious greetings** that keep Catholic, Protestant and Buddhist vocabulary apart.
 - **100 signs of AI-written Vietnamese in 18 groups**, more than the comparable skills we checked (63 and 68), with examples or fixes for each.
 - **A scanner that scores text 0-100** and flags changed numbers, dates and names, with a published benchmark on held-out text: 48 of 49 AI texts and 12 of 54 human texts scored 20 or more. It is a self-editing aid, not an AI detector.
+- **Blind comparison, 16 prompts, same model with and without the skill**: an AI judge found the skill version more natural in 11, the other in 4, with 1 tie; invented personal details fell from 36 to 6. One run, so read it as a trend.
 - Never invents facts, quotes or details about your life.
 
 Install: [download the zip](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/raw/main/dist/skill-ngon-ngu-human-tu-nhien.zip) and upload it in Claude under Plugins, or run `npx skills add ciphile/skill-ngon-ngu-human-tu-nhien`. MIT licensed.

@@ -1,6 +1,6 @@
 # Benchmark
 
-Có hai phần: đo **máy quét** (đã có kết quả) và đo **bài viết của skill** (có bộ đề, chưa có kết quả công bố).
+Có hai phần: đo **máy quét** (đã có kết quả) và đo **bài viết của skill** (đã có lượt chấm mù đầu tiên bằng AI, đang chờ người đọc).
 
 ## 1. Máy quét phân biệt được tới đâu
 
@@ -43,4 +43,27 @@ Cách đo: đưa cùng một đề cho cùng một mô hình, một lượt tắ
 python3 benchmark/cham.py khong-skill/ co-skill/
 ```
 
-**Chưa có kết quả công bố cho phần này.** Điểm thấp cũng chỉ nói bài ít dấu hiệu máy, chưa nói bài hay. Muốn biết có giống người thật không thì vẫn phải nhờ người đọc, tốt nhất là người quen của người viết. Ai chạy thử xin gửi kết quả qua [issue](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/issues/new/choose).
+### Lượt đo 23/12/2026, skill 1.3.0
+
+Hai trợ lý AI cùng mô hình viết đủ 16 đề, một bên đọc skill, một bên không, không thấy bài của nhau. Các cặp được xáo trộn (skill đứng ở vị trí A đúng 8 lần). Trợ lý thứ ba đọc và chọn, không được cho biết có skill.
+
+| | Có skill | Không skill | Ngang nhau |
+|---|---|---|---|
+| Nghe giống người thật hơn | 11 | 4 | 1 |
+| Sẽ chọn để dùng | 12 | 4 | 0 |
+| Chi tiết tự bịa về đời người dùng | 6, trong 4 bài | 36, trong 13 bài | |
+| Đạt yêu cầu bắt buộc (tên, số, từ của đạo) | 16/16 | 16/16 | |
+| Điểm máy quét trung bình | 0 | 6 | |
+| Tổng số chữ | 1.041 | 1.604 | |
+
+**Giới hạn:**
+
+- **Một lượt, 16 đề.** Nếu hai bên thật ra ngang nhau thì tỷ lệ 11-4 hoặc lệch hơn vẫn xảy ra khoảng 12% số lần do may rủi. Xem là xu hướng, chưa phải bằng chứng.
+- **Người chấm là AI**, có thể thích đúng kiểu văn mà skill hướng tới.
+- **Lời dặn hai bên không giống hệt.** Khi thiếu chi tiết, bên không skill được dặn "tự quyết như bình thường", bên có skill được dặn làm theo skill. Điều này có thể làm bên không skill bịa nhiều hơn.
+- **Đừng dựa vào điểm máy quét ở đây.** Bên có skill được dùng máy quét khi viết, và bên không skill vốn cũng chỉ 6 điểm.
+- Các đề do chính tác giả skill soạn.
+
+Từng cặp bài và kết quả từng đề sẽ công bố sau khi có người thật chấm mù, để không làm lộ đáp án.
+
+Điểm thấp cũng chỉ nói bài ít dấu hiệu máy, chưa nói bài hay. Muốn biết có giống người thật không thì vẫn phải nhờ người đọc, tốt nhất là người quen của người viết. Ai chạy thử xin gửi kết quả qua [issue](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/issues/new/choose).

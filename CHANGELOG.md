@@ -1,5 +1,9 @@
 # Nhật ký thay đổi
 
+## Sau 1.3.0 (chỉ tài liệu, skill không đổi)
+
+- Công bố lượt đo mù đầu tiên cho bài viết của skill: 16 đề, có và không có skill.
+
 ## 1.3.0 - 2026-12-23
 
 - **Máy quét** `scripts/quet.py`: chấm giọng AI 0-100, chỉ từng chỗ kèm cách sửa; `--so` soát số, ngày, link, tên riêng, câu trích có bị đổi không. Chỉ cần Python 3.8, không gọi mạng.
