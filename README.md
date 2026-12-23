@@ -2,9 +2,9 @@
 
 **Skill tiếng Việt cho những thứ bạn đăng và gửi bằng tên mình:** status Facebook, caption ảnh, tin Zalo, câu chúc, thư cho người thân ở xa, câu trả lời khi tranh luận. Cùng một chuyện, skill viết khác nhau cho cô 22 tuổi, anh 38 tuổi hay bà 67 tuổi, theo giọng Nam, Bắc hoặc Trung, gọn sạch hay gõ vội tùy bạn chỉnh. Ưu tiên cao nhất là giọng của chính bạn.
 
-**100 dấu hiệu giọng AI tiếng Việt, chia 18 nhóm**, nhiều hơn các skill tương tự mà tác giả đã đối chiếu (63 và 68 dấu hiệu). Skill quét hết danh mục này trước khi trả bài cho bạn.
+**100 dấu hiệu giọng AI tiếng Việt, chia 18 nhóm**, nhiều hơn các skill tương tự mà tác giả đã đối chiếu (63 và 68 dấu hiệu). Skill quét hết danh mục này trước khi trả bài cho bạn. Có kèm [máy quét chấm điểm 0-100](#máy-quét-và-benchmark) và benchmark trên bài người thật.
 
-[![Kiểm tra](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml/badge.svg)](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-blue.svg)](LICENSE) ![Phiên bản 1.2.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-1.2.0-f5bd1f.svg) ![100 dấu hiệu giọng AI](https://img.shields.io/badge/d%E1%BA%A5u%20hi%E1%BB%87u%20gi%E1%BB%8Dng%20AI-100-14252d.svg)
+[![Kiểm tra](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml/badge.svg)](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-blue.svg)](LICENSE) ![Phiên bản 1.3.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-1.3.0-f5bd1f.svg) ![100 dấu hiệu giọng AI](https://img.shields.io/badge/d%E1%BA%A5u%20hi%E1%BB%87u%20gi%E1%BB%8Dng%20AI-100-14252d.svg)
 
 ![Cùng một chiều mưa, mỗi người kể một kiểu. AI viết: Những cơn mưa chiều luôn mang đến cho chúng ta thật nhiều cảm xúc, kèm hashtag bình yên, chữa lành. Nữ 22 tuổi: thứ sáu mà mưa là sao trời, đứng trú 40 phút với bịch bánh tráng trộn. Nam 38 tuổi: Hồi trước ghét mưa vì hết đi chơi, giờ mưa lại mừng, có cớ về thẳng nhà. Nam 45 tuổi: Mưa, kẹt xe tiếng rưỡi mới về tới nhà, cơm còn để phần. Nữ 67 tuổi: Mấy đứa đi làm về nhớ mặc áo mưa, má có nấu cháo để sẵn trên bếp.](assets/truoc-sau.png)
 
@@ -52,7 +52,7 @@ Viết thư cho chị Hai bên Mỹ, chị đi từ năm 85. Chuyện nhà: má 
 
 **Dùng skill:** [Skill làm được gì](#skill-làm-được-gì) · [Skill chạy thế nào](#skill-chạy-thế-nào) · [Skill hỏi bạn những gì](#skill-hỏi-bạn-những-gì) · [Bảng tùy chỉnh](#bảng-tùy-chỉnh)
 
-**Tính năng:** [Tuổi, nam nữ, ba miền](#viết-theo-tuổi-nam-nữ-ba-miền) · [Độ mộc](#độ-mộc-sai-chính-tả-nhẹ-viết-cụt-viết-tuôn) · [Caption ảnh](#caption-ảnh) · [Status, bài Facebook](#status-và-bài-facebook) · [Giới thiệu sản phẩm](#giới-thiệu-sản-phẩm) · [Tranh luận](#tranh-luận) · [Lời chúc, tôn giáo](#lời-chúc-và-tôn-giáo) · [Tin nhắn, email](#tin-nhắn-và-email) · [Thư dài](#thư-dài) · [Soát giọng AI](#soát-giọng-ai) · [Học giọng của bạn](#học-giọng-của-bạn) · [100 dấu hiệu](#100-dấu-hiệu-giọng-ai)
+**Tính năng:** [Tuổi, nam nữ, ba miền](#viết-theo-tuổi-nam-nữ-ba-miền) · [Độ mộc](#độ-mộc-sai-chính-tả-nhẹ-viết-cụt-viết-tuôn) · [Caption ảnh](#caption-ảnh) · [Status, bài Facebook](#status-và-bài-facebook) · [Giới thiệu sản phẩm](#giới-thiệu-sản-phẩm) · [Tranh luận](#tranh-luận) · [Lời chúc, tôn giáo](#lời-chúc-và-tôn-giáo) · [Tin nhắn, email](#tin-nhắn-và-email) · [Thư dài](#thư-dài) · [Soát giọng AI](#soát-giọng-ai) · [Học giọng của bạn](#học-giọng-của-bạn) · [100 dấu hiệu](#100-dấu-hiệu-giọng-ai) · [Máy quét, benchmark](#máy-quét-và-benchmark)
 
 **Khác:** [So với các skill khác](#so-với-các-skill-tiếng-việt-khác) · [Các cách cài](#các-cách-cài-khác) · [Hỏi đáp](#hỏi-đáp) · [Góp ý](#góp-ý-và-tự-sửa-skill) · [Ghi công](#ghi-công)
 
@@ -69,7 +69,7 @@ Viết thư cho chị Hai bên Mỹ, chị đi từ năm 85. Chuyện nhà: má 
 | **Tin Zalo, email** | Bản nháp hoặc ý chính | Bản gửi được ngay, đúng vai |
 | **Thư dài** cho người thân ở xa, thư tâm sự | Vài chuyện nhà có thật | Lá thư có chuyện, có hỏi thăm, có dặn dò |
 | **Trả lời tranh luận** | Tin của người kia | Câu đáp, chỗ có thể bị bắt bẻ, câu chuẩn bị sẵn |
-| **Soát giọng AI** | Đoạn chữ | Danh sách chỗ lộ và cách sửa, không tự viết lại |
+| **Soát giọng AI** | Đoạn chữ | Điểm 0-100 nếu chạy được máy quét, danh sách chỗ lộ và cách sửa, không tự viết lại |
 
 Mấy điều skill luôn giữ:
 
@@ -100,10 +100,12 @@ Bạn gọi skill, dán chữ hoặc gửi ảnh
    ▼
 7. Áp độ mộc, rồi so lại tên, số, ngày, trích dẫn
    ▼
+8. Chạy máy quét (nếu nơi bạn dùng chạy được Python), xem lại chỗ bị nêu
+   ▼
 Trả bản copy được ngay + tối đa 3 dòng ghi chú + 1 câu gợi ý
 ```
 
-Skill không có code chạy ngầm. Nó là một bộ hướng dẫn bằng chữ, AI đọc phần nào cần cho việc đang làm.
+Skill là một bộ hướng dẫn bằng chữ, AI đọc phần nào cần cho việc đang làm, kèm một script nhỏ để chấm điểm. Script chạy trên máy đang dùng, không gọi mạng, không ghi file. Không có Python thì skill vẫn làm đủ bảy bước đầu.
 
 **Gọi skill:** nói tự nhiên là được, ví dụ "viết caption", "viết status", "bỏ giọng AI giùm", "trả lời giúp tin này", "viết thư cho…". Muốn chắc chắn thì gõ `/skill-ngon-ngu-human-tu-nhien`.
 
@@ -371,7 +373,7 @@ Lá thư đầy đủ: [vi-du.md](skills/skill-ngon-ngu-human-tu-nhien/reference
 
 ## Soát giọng AI
 
-Gõ *"soát giúp đoạn này có giọng AI không, đừng viết lại"*. Skill trả danh sách ngắn: cụm nào lộ, vì sao, sửa thế nào. Hợp với caption bán hàng, bài sắp đăng, hoặc bài người khác viết mà bạn chỉ góp ý.
+Gõ *"soát giúp đoạn này có giọng AI không, đừng viết lại"*. Skill trả danh sách ngắn: cụm nào lộ, vì sao, sửa thế nào. Hợp với caption bán hàng, bài sắp đăng, hoặc bài người khác viết mà bạn chỉ góp ý. Muốn có điểm số thì nói thêm *"chấm điểm giùm"*.
 
 ## Học giọng của bạn
 
@@ -434,6 +436,42 @@ Danh mục có **100 dấu hiệu, chia 18 nhóm**, từ chữ rỗng, văn dị
 
 Skill cũng nhìn vào số đo. Trong 76 bài Threads người thật viết ([nguồn](skills/skill-ngon-ngu-human-tu-nhien/references/facebook-tuoi-gioi-vung.md#7-dựa-vào-đâu)), độ dài giữa là 58 chữ và 46% bài không có dấu câu ở cuối. 30 bài AI viết cùng loại chủ đề dài khoảng 161 chữ, bài nào cũng có dấu câu cuối. Mẫu nhỏ, nhưng đủ để nhắc skill viết ngắn lại.
 
+## Máy quét và benchmark
+
+`quet.py` chấm một đoạn văn từ 0 tới 100, càng cao càng giống máy viết, và chỉ ra từng chỗ kèm cách sửa. Chỉ cần Python 3.8, không cài thêm gì.
+
+```bash
+cd skills/skill-ngon-ngu-human-tu-nhien/scripts
+python3 quet.py bai.txt                    # chấm một bài
+python3 quet.py --kieu email thu.txt       # văn công việc
+python3 quet.py --so goc.txt da-sua.txt    # số, ngày, link, tên, câu trích có bị đổi không
+python3 quet.py --json *.txt               # kết quả cho máy đọc
+```
+
+```text
+bài: 75/100, lộ rõ (14 chữ, 3 dấu hiệu)
+  [7] Mở bài sáo: “Trong cuộc sống hối hả ngày nay”
+       Vào thẳng chuyện.
+  [1] Từ sang mà rỗng: “lan tỏa”
+       Nói việc thật thay cho chữ rỗng.
+  [11] Kêu gọi kiểu MC: “hãy cùng nhau”
+       Nói với một người, đừng nói với đám đông.
+```
+
+**Chấm đúng tới đâu?** Đo trên 103 bài giữ kín, không dùng khi viết quy tắc:
+
+| Loại bài | Bài AI bị 20 điểm trở lên | Bài người thật bị 20 điểm trở lên |
+|---|---|---|
+| Bài đăng Threads | 13/13 | 7/38 |
+| Bài viết cá nhân dài | 9/9 | 1/5 |
+| Báo chí, Wikipedia | 21/21 | 4/11 |
+| Đề hay nhờ AI viết | 5/6 | |
+| **Tất cả** | **48/49** | **12/54** |
+
+Cứ khoảng 5 bài người viết thì có 1 bài bị báo nhầm, và bài người viết càng dài càng dễ bị. Vì vậy hãy dùng nó để soát bài của mình, **đừng dùng để kết luận ai đó xài AI**. Máy chỉ đếm được một phần trong 100 dấu hiệu, phần còn lại (đúng vai, đúng tuổi, có chuyện thật) phải đọc mới thấy.
+
+Repo còn có **16 đề** để đo chính bài viết của skill, tắt và bật skill rồi so. Phần này chưa có kết quả công bố. Cách đo, giới hạn và lệnh chạy lại: [benchmark/README.md](benchmark/README.md).
+
 ---
 
 ## So với các skill tiếng Việt khác
@@ -451,7 +489,9 @@ Skill cũng nhìn vào số đo. Trong 76 bài Threads người thật viết ([
 | Tranh luận, đáp khi bị xúc phạm | Có, theo từng đối tượng | Không thấy |
 | Bài mạng xã hội | Theo kiểu bài, tuổi và miền | Có ở vài skill |
 | Học giọng từ văn mẫu | Có, lưu thành thẻ văn phong | Có |
-| Sửa thẳng file slide, máy quét chấm điểm, benchmark | **Chưa có** | Có ở vài skill |
+| Máy quét chấm điểm, soát số liệu | Có, 0-100 | Có ở vài skill |
+| Benchmark | Có cho máy quét, công bố cả tỷ lệ báo nhầm. Bài viết của skill: có đề, chưa có kết quả | Có ở vài skill |
+| Sửa thẳng file slide | **Chưa có** | Có ở một skill |
 
 Bảng lập ngày 23/12/2026, sau khi đọc README và hướng dẫn của ba skill tiếng Việt mã nguồn mở. "Không thấy" nghĩa là tác giả không tìm thấy phần đó khi đọc. Việc chính của bạn là slide hay báo cáo thì mấy skill trong phần [Ghi công](#ghi-công) hợp hơn.
 
@@ -517,7 +557,7 @@ Tải zip lên tài khoản Claude rồi thì các phiên Claude Code trên clou
 Không. Giấy phép MIT: dùng, sửa, chia sẻ, kể cả thương mại, chỉ cần giữ dòng ghi tác giả.
 
 **Skill có đọc máy tôi hay gửi dữ liệu đi đâu không?**
-Skill là mấy file chữ hướng dẫn AI, không có code chạy khi dùng và không gọi mạng. Chữ bạn dán chỉ đi qua trợ lý AI bạn đang xài. Hai script cài chỉ tải repo này về rồi chép một thư mục, bạn mở ra đọc trước cũng được.
+Không. Skill gồm mấy file chữ hướng dẫn AI và một script chấm điểm. Script chỉ đọc đoạn văn được đưa vào, không gọi mạng, không ghi file. Chữ bạn dán chỉ đi qua trợ lý AI bạn đang xài. Hai script cài chỉ tải repo này về rồi chép một thư mục, bạn mở ra đọc trước cũng được.
 
 **Độ mộc có phải để qua mặt công cụ dò AI không?**
 Nó để chữ giống cách bạn gõ thật. Không ai bảo đảm được kết quả của công cụ dò AI. Skill cũng không dùng độ mộc cho bài nộp trường, bài thi, hồ sơ ở nơi cấm dùng AI, hay đánh giá sản phẩm giả.
@@ -559,6 +599,8 @@ skills/skill-ngon-ngu-human-tu-nhien/
   references/van-phong.md                xưng hô, quan hệ, kênh, từ vựng tôn giáo
   references/vi-du.md                    7 ví dụ làm trọn
   references/doi-chieu-nguon.md          đối chiếu với các skill khác
+  scripts/quet.py                        máy quét chấm điểm, soát số liệu
+benchmark/                               kết quả đo máy quét, 16 đề đo bài viết
 dist/                                    file zip để tải lên Claude
 install.ps1, install.sh                  script cài
 scripts/                                 đóng gói và kiểm tra
@@ -594,6 +636,7 @@ Thấy có ích thì bấm ⭐ để người khác dễ tìm ra.
 - **Arguments** with colleagues, bosses, friends, family or strangers: checks its own weak spots, names common fallacies, and answers insults without stooping to them.
 - **Religious greetings** that keep Catholic, Protestant and Buddhist vocabulary apart.
 - **100 signs of AI-written Vietnamese in 18 groups**, more than the comparable skills we checked (63 and 68), with examples or fixes for each.
+- **A scanner that scores text 0-100** and flags changed numbers, dates and names, with a published benchmark on held-out text: 48 of 49 AI texts and 12 of 54 human texts scored 20 or more. It is a self-editing aid, not an AI detector.
 - Never invents facts, quotes or details about your life.
 
 Install: [download the zip](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/raw/main/dist/skill-ngon-ngu-human-tu-nhien.zip) and upload it in Claude under Plugins, or run `npx skills add ciphile/skill-ngon-ngu-human-tu-nhien`. MIT licensed.

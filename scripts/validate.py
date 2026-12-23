@@ -94,8 +94,21 @@ changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
 if f"## {version}" not in changelog:
     fail(f"CHANGELOG.md chưa có mục '## {version}'.")
 
+# Máy quét phải tự kiểm được, và README phải ghi đúng phiên bản, đúng số dấu hiệu.
+import subprocess  # noqa: E402
+
+chay = subprocess.run([sys.executable, "-B", str(SKILL_DIR / "scripts" / "quet.py"), "--tu-kiem"], capture_output=True, text=True, encoding="utf-8")
+if chay.returncode:
+    fail(f"scripts/quet.py: {chay.stdout.strip() or chay.stderr.strip()[-300:]}")
+readme = (ROOT / "README.md").read_text(encoding="utf-8")
+so_dau_hieu = len(re.findall(r"^### \d+\.", (SKILL_DIR / "references" / "dau-hieu-ai.md").read_text(encoding="utf-8"), re.M))
+if f"{so_dau_hieu} dấu hiệu" not in readme:
+    fail(f"README chưa ghi đúng số dấu hiệu ({so_dau_hieu}).")
+if f"-{version}-" not in readme:
+    fail(f"Huy hiệu phiên bản trong README chưa phải {version}.")
+
 # Mọi file references được nhắc trong SKILL.md phải tồn tại.
-for ref in sorted(set(re.findall(r"references/[\w.-]+\.md", skill_text))):
+for ref in sorted(set(re.findall(r"(?:references|scripts)/[\w.-]+\.(?:md|py)", skill_text))):
     if not (SKILL_DIR / ref).is_file():
         fail(f"SKILL.md nhắc tới {ref} nhưng file không tồn tại.")
 

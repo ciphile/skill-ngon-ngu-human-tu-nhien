@@ -1,5 +1,12 @@
 # Nhật ký thay đổi
 
+## 1.3.0 - 2026-12-23
+
+- **Máy quét** `scripts/quet.py`: chấm giọng AI 0-100, chỉ từng chỗ kèm cách sửa; `--so` soát số, ngày, link, tên riêng, câu trích có bị đổi không. Chỉ cần Python 3.8, không gọi mạng.
+- **Benchmark** cho máy quét trên 103 bài giữ kín, công bố cả tỷ lệ báo nhầm, chạy lại được. Thêm 16 đề để đo bài viết của skill (chưa có kết quả).
+- README nêu rõ 100 dấu hiệu, 18 nhóm. Bảng so sánh gọn lại.
+- Kiểm tra tự động soát thêm: máy quét tự kiểm, số dấu hiệu và phiên bản ghi trong README.
+
 ## 1.2.0 - 2026-12-23
 
 Thêm:

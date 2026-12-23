@@ -21,6 +21,10 @@ jobs:
           python-version: "3.12"
       - name: Kiem tra file va zip
         run: python3 scripts/validate.py
+      - name: Benchmark chay duoc
+        run: |
+          mkdir -p "$RUNNER_TEMP/bai" && echo "Anh Quân ơi, họp 14/01 lúc 9h30 chị Lan dời qua phòng 302 rồi nha." > "$RUNNER_TEMP/bai/sua-van-dich.txt"
+          python3 benchmark/cham.py "$RUNNER_TEMP/bai"
       - name: skills CLI tim thay skill
         run: npx --yes skills@1.12.2 add . --list
       - name: Thu script cai dat (bash)

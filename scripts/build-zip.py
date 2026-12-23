@@ -20,7 +20,7 @@ FIXED_TIME = (2026, 1, 1, 0, 0, 0)
 
 def build_bytes() -> bytes:
     buf = io.BytesIO()
-    files = sorted(p for p in SKILL_DIR.rglob("*") if p.is_file() and p.name not in {".DS_Store", "Thumbs.db"})
+    files = sorted(p for p in SKILL_DIR.rglob("*") if p.is_file() and "__pycache__" not in p.parts and p.name not in {".DS_Store", "Thumbs.db"})
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
         for path in files:
             arcname = f"{NAME}/{path.relative_to(SKILL_DIR).as_posix()}"

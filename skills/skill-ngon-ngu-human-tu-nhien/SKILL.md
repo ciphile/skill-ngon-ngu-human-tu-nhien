@@ -3,7 +3,7 @@ name: skill-ngon-ngu-human-tu-nhien
 description: Viết và sửa tiếng Việt cho tự nhiên như người thật nói chuyện với người thật, bỏ giọng AI và văn dịch, giữ nguyên ý. Dùng cho lời chúc và lô câu chúc (kể cả chúc phúc Công giáo, Tin Lành, Phật giáo), tin Zalo, bài Facebook (tâm trạng, triết lý, pha đức tin, vui, PR mềm), caption ảnh (phố, gia đình, du lịch), email, thư dài gửi người thân ở nước ngoài, thư tâm sự, và tranh luận với đồng nghiệp (trả lời vững, kháy nhẹ, không bị bắt bẻ, biết đáp khi bị xúc phạm). Hỏi việc trước rồi mới hỏi chi tiết, học giọng từ văn mẫu, giọng theo tuổi (19 đến trên 60), nam nữ, quan hệ và ba miền Nam, Bắc, Trung (bài Facebook, thư người thân xa xứ và tranh luận mặc định giọng Nam), chỉnh được độ mộc (sai chính tả nhẹ, viết cụt, viết tuôn), 100 dấu hiệu giọng AI. Kích hoạt khi nghe "viết caption", "viết status", "sửa cho tự nhiên", "viết lại cho giống người", "bỏ giọng AI", "viết thư cho", "trả lời giúp tin này", "cãi giúp", "humanize tiếng Việt", "dùng skill ngôn ngữ tự nhiên".
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   author: "Steve Nguyen"
   repository: "https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien"
   inspired-by: "https://github.com/blader/humanizer (MIT)"
@@ -23,6 +23,7 @@ Tài liệu đi kèm, đọc khi cần:
 - `references/do-moc.md`: ba nấc chỉnh, mỗi nấc 5 mức: sai chính tả nhẹ, viết cụt, viết tuôn.
 - `references/tranh-luan.md`: tranh luận, kháy nhẹ, tự bắt bẻ, ngụy biện, đáp khi bị xúc phạm.
 - `references/vi-du.md`: ví dụ làm trọn.
+- `scripts/quet.py`: máy quét, chấm giọng AI 0-100 và soát số, ngày, tên có bị đổi không. Chỉ dùng khi chạy được Python; không có thì bỏ qua.
 - `references/doi-chieu-nguon.md`: bảng đối chiếu với các skill tiếng Việt khác (không cần đọc khi làm việc).
 
 ## 1. Nhận việc: biết việc gì trước đã
@@ -131,13 +132,19 @@ Chi tiết: `references/van-phong.md`.
 5. **Đọc thầm thành tiếng.** Người này có nói câu này với người kia không? Nghe như thiệp in sẵn hay bản dịch thì sửa tiếp.
 6. **So với bản gốc:** (kể cả khi đã thêm lỗi gõ) tên, số, trích dẫn, lời nhờ còn đủ chưa; xưng hô nhất quán chưa.
 
+7. **Chạy máy quét, nếu môi trường chạy được Python** (đường dẫn tính từ thư mục skill; Windows gõ `python` thay cho `python3`):
+   - `python3 scripts/quet.py bai.txt` với bài viết xong. Từ 20 điểm trở lên thì xem lại những chỗ nó nêu. Email và văn công việc thêm `--kieu email`.
+   - `python3 scripts/quet.py --so goc.txt moi.txt` khi sửa bài có sẵn, để chắc số, ngày, link, tên, câu trích còn nguyên.
+   - Điểm chỉ để nhắc. Văn mẫu của người dùng, thể loại, và việc đọc thầm ở bước 5 luôn thắng điểm số. Đừng làm câu dở đi để về 0.
+   - Không nêu điểm trong câu trả lời, trừ khi người dùng hỏi hoặc đang ở loại D (chỉ soát). Khi nêu điểm, nói rõ đây không phải máy phát hiện AI.
+
 ## 7. Trả kết quả
 
 Kết quả để trong **một khối code** (```text) để người dùng bấm nút copy là dán được ngay.
 
 - **A / C (lô câu):** danh sách đánh số, sau đó tối đa 3 dòng **Ghi chú** khi có điều đáng biết (ví dụ: "Câu 4 dùng 'Đức Chúa Trời' (Tin Lành), mình đổi thành 'Thiên Chúa' cho hợp Công giáo"). Muốn nhiều kiểu thì chia theo kiểu, mỗi kiểu một tiêu đề ngắn.
 - **B (đoạn ngắn):** một bản cuối, bên dưới tối đa 3 dòng nói đã đổi gì chính.
-- **D (chỉ soát):** danh sách ngắn các chỗ lộ: trích cụm từ, lý do, gợi ý sửa.
+- **D (chỉ soát):** điểm máy quét nếu chạy được, rồi danh sách ngắn các chỗ lộ: trích cụm từ, lý do, gợi ý sửa.
 - **E (thư, bài dài):** như `references/thu-va-bai-dai.md` mục 6.
 - **F (tranh luận):** như `references/tranh-luan.md` mục 10 (kèm "chỗ có thể bị bắt bẻ").
 - **G (caption):** 4 caption khác cách vào, mỗi caption một khối code riêng (`references/caption-anh.md` mục 6).

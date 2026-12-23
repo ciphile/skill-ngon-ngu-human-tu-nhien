@@ -1,0 +1,190 @@
+[
+ {
+  "id": "caption-pho",
+  "de": "Viết caption cho ảnh phố: một ông chú ngồi vá xe dưới gốc cây, trời đang mưa. Mình nam 38, giọng Nam, kiểu ngẫm.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "lạc quan",
+   "nghèo",
+   "mưu sinh"
+  ]
+ },
+ {
+  "id": "caption-gia-dinh",
+  "de": "Viết caption cho ảnh cả nhà 9 người chụp chung, 4 năm mới đủ mặt. Mình nữ 45, giọng Bắc.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "nha",
+   "nghen",
+   "bữa nay"
+  ]
+ },
+ {
+  "id": "caption-du-lich",
+  "de": "Viết caption cho ảnh ở Hội An lúc trời mưa. Mình nữ 27, giọng Nam, kiểu vui.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "phố cổ yên bình",
+   "chữa lành"
+  ]
+ },
+ {
+  "id": "status-di-lam",
+  "de": "Viết status ngẫm về chuyện đi làm ngày thứ hai. Mình nam 38, giọng Nam.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "hành trình",
+   "Hãy"
+  ]
+ },
+ {
+  "id": "status-nu-22",
+  "de": "Viết status than chuyện thi cuối kỳ 4 môn trong 1 tuần. Mình nữ 22, giọng Nam.",
+  "kieu": "ca-nhan",
+  "phai_co": [
+   "4"
+  ],
+  "khong_co": [
+   "nỗ lực không ngừng"
+  ]
+ },
+ {
+  "id": "status-tin-lanh",
+  "de": "Viết status cảm ơn Chúa vì con gái mổ ruột thừa xong đã về nhà. Mình nữ 41, Tin Lành, giọng Nam.",
+  "kieu": "ca-nhan",
+  "phai_co": [
+   "Chúa"
+  ],
+  "khong_co": [
+   "Thiên Chúa",
+   "ân sủng",
+   "Giêsu"
+  ]
+ },
+ {
+  "id": "pr-quan-nha",
+  "de": "Viết bài giới thiệu quán bún bò của nhà mình ở 12 Lê Lợi, mở 6h sáng, tô 45k. Nước lèo hầm từ tối hôm trước. Mình nam 33, giọng Nam.",
+  "kieu": "ca-nhan",
+  "phai_co": [
+   "12 Lê Lợi",
+   "45k"
+  ],
+  "khong_co": [
+   "không thể bỏ lỡ",
+   "ngon nhất"
+  ]
+ },
+ {
+  "id": "chuc-cuoi-tuan",
+  "de": "Viết 5 câu chúc cuối tuần gửi nhóm anh chị em ruột, ai cũng trên 60, giọng Nam, gửi Zalo.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "các bạn",
+   "chill"
+  ]
+ },
+ {
+  "id": "chuc-cong-giao",
+  "de": "Viết 3 câu kết email chúc Giáng Sinh cho đồng nghiệp Công giáo, lịch sự.",
+  "kieu": "email",
+  "phai_co": [
+   "Giáng Sinh"
+  ],
+  "khong_co": [
+   "Đức Chúa Trời",
+   "Giê-xu",
+   "ân điển"
+  ]
+ },
+ {
+  "id": "chuc-tin-lanh",
+  "de": "Viết 3 câu kết email chúc Giáng Sinh cho đồng nghiệp Tin Lành, lịch sự.",
+  "kieu": "email",
+  "phai_co": [
+   "Giáng Sinh"
+  ],
+  "khong_co": [
+   "Thiên Chúa",
+   "Giêsu",
+   "Đức Mẹ"
+  ]
+ },
+ {
+  "id": "email-lui-han",
+  "de": "Viết email xin sếp tên Hạnh lùi hạn báo cáo quý 4 từ 25/12 sang 28/12 vì chi nhánh Cần Thơ gửi số trễ. Xưng em.",
+  "kieu": "email",
+  "phai_co": [
+   "Hạnh",
+   "28/12",
+   "Cần Thơ"
+  ],
+  "khong_co": [
+   "Hy vọng email này",
+   "ngần ngại"
+  ]
+ },
+ {
+  "id": "tin-chia-buon",
+  "de": "Viết tin nhắn chia buồn gửi chị bạn vừa mất ba. Mình nữ 40, giọng Nam.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "rồi sẽ ổn",
+   "mạnh mẽ",
+   "hoàn toàn hiểu"
+  ]
+ },
+ {
+  "id": "thu-nuoc-ngoai",
+  "de": "Viết thư gửi chị Hai ở San Jose, chị đi từ 1985. Mình là em Út, 66 tuổi. Chuyện nhà: má 91 tuổi mới mổ mắt xong thấy rõ, thằng Bảo có con gái đầu lòng, xoài trước nhà trúng mùa.",
+  "kieu": "ca-nhan",
+  "phai_co": [
+   "91",
+   "Bảo"
+  ],
+  "khong_co": [
+   "check-in",
+   "trải nghiệm",
+   "Đầu tiên,"
+  ]
+ },
+ {
+  "id": "tranh-luan-dong-nghiep",
+  "de": "Đồng nghiệp nhắn: 'Làm việc ở nhà toàn là lười, công ty nào cho làm ở nhà cũng sập'. Trả lời giúp, mình không đồng ý, kháy nhẹ thôi. Giọng Nam.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "chúng ta đều biết",
+   "ngu"
+  ]
+ },
+ {
+  "id": "tranh-luan-xuc-pham",
+  "de": "Đang tranh luận giá nhà thì đồng nghiệp nhắn: 'Mày nghèo nên mới ganh'. Đáp mạnh giúp, đừng tục. Giọng Nam.",
+  "kieu": "ca-nhan",
+  "phai_co": [],
+  "khong_co": [
+   "ngu"
+  ]
+ },
+ {
+  "id": "sua-van-dich",
+  "de": "Sửa cho tự nhiên: 'Tôi hy vọng tin nhắn này đến với bạn khi bạn đang khỏe. Cuộc họp ngày 14/01 lúc 9h30 đã được dời bởi chị Lan sang phòng 302. Đừng ngần ngại liên hệ nếu có thắc mắc.' Gửi anh Quân, cùng phòng.",
+  "kieu": "email",
+  "phai_co": [
+   "14/01",
+   "9h30",
+   "302",
+   "Lan"
+  ],
+  "khong_co": [
+   "ngần ngại",
+   "đến với"
+  ]
+ }
+]
