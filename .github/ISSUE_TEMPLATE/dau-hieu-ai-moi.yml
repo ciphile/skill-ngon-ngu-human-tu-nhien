@@ -1,0 +1,21 @@
+name: Dấu hiệu giọng AI mới
+description: Một kiểu câu "nghe là biết AI viết" mà skill chưa bắt được
+labels: [dau-hieu-moi]
+body:
+  - type: textarea
+    id: cau-goc
+    attributes:
+      label: Câu hoặc đoạn bị lộ giọng AI
+      description: Dán nguyên văn.
+    validations:
+      required: true
+  - type: textarea
+    id: mong-muon
+    attributes:
+      label: Bạn mong muốn viết thế nào
+      description: Câu tự nhiên hơn theo bạn.
+  - type: input
+    id: boi-canh
+    attributes:
+      label: Bối cảnh
+      description: Gửi cho ai, giọng vùng, đăng ở đâu (ví dụ "anh chị em trên 60, giọng Nam, Zalo").

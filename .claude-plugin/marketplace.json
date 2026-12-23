@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "skill-ngon-ngu-human-tu-nhien",
+  "owner": {
+    "name": "Steve Nguyen",
+    "url": "https://github.com/ciphile"
+  },
+  "description": "Cài skill viết tiếng Việt tự nhiên như một plugin của Claude Code.",
+  "plugins": [
+    {
+      "name": "skill-ngon-ngu-human-tu-nhien",
+      "source": "./",
+      "description": "Viết lại tiếng Việt cho tự nhiên như người thật viết, bỏ giọng AI và văn dịch, giữ nguyên ý.",
+      "license": "MIT",
+      "keywords": ["vietnamese", "tieng-viet", "writing", "humanize", "style"]
+    }
+  ]
+}

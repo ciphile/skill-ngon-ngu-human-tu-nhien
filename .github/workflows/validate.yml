@@ -1,0 +1,29 @@
+name: Kiem tra skill
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kiem tra file va zip
+        run: python3 scripts/validate.py
+      - name: skills CLI tim thay skill
+        run: npx --yes skills@1.12.2 add . --list
+      - name: Thu script cai dat (bash)
+        run: |
+          SKILL_DEST="$RUNNER_TEMP/skills" bash install.sh
+          test -f "$RUNNER_TEMP/skills/skill-ngon-ngu-human-tu-nhien/SKILL.md"

@@ -1,0 +1,25 @@
+name: Skill sửa chưa đúng
+description: Skill sửa sai giọng, sai xưng hô, đổi ý, hoặc bịa chi tiết
+labels: [sua-sai]
+body:
+  - type: textarea
+    id: dau-vao
+    attributes:
+      label: Bạn đã gửi gì
+    validations:
+      required: true
+  - type: textarea
+    id: ket-qua
+    attributes:
+      label: Skill trả về gì
+    validations:
+      required: true
+  - type: textarea
+    id: van-de
+    attributes:
+      label: Chỗ nào chưa đúng
+  - type: input
+    id: cong-cu
+    attributes:
+      label: Dùng trên công cụ nào
+      description: Claude chat, Claude Code, Cursor, Codex...
