@@ -1,6 +1,6 @@
 # Bài Facebook theo phong cách
 
-Dùng khi người dùng muốn viết hoặc sửa một bài Facebook theo một kiểu cụ thể: tâm trạng, triết lý, ngẫm nghĩ, pha đức tin (Tin Lành, Công giáo, Phật giáo), vui, thơ vui, hay giới thiệu sản phẩm một cách tự nhiên. Đọc kèm `thu-va-bai-dai.md` mục 5 (bài Facebook dài) và nhóm G, K trong `dau-hieu-ai.md`.
+Dùng khi người dùng muốn viết hoặc sửa một bài Facebook theo một kiểu cụ thể: tâm trạng, triết lý, ngẫm nghĩ, pha đức tin (Tin Lành, Công giáo, Phật giáo), vui, thơ vui, hay giới thiệu sản phẩm một cách tự nhiên. Đọc kèm **`facebook-tuoi-gioi-vung.md`** (người đăng bao nhiêu tuổi, nam hay nữ, miền nào), `thu-va-bai-dai.md` mục 5 (bài Facebook dài) và nhóm G, K trong `dau-hieu-ai.md`.
 
 ---
 
@@ -19,9 +19,11 @@ Cái làm bài triết lý **ra người**:
 - **Cú hạ cánh đời thường** ở cuối: một câu tự giễu, một câu than, một câu tục nhẹ, một chi tiết thời tiết hay bụng đói. Ví dụ kiểu: ngẫm cả đoạn về ý nghĩa của lao động, rồi kết "mà không làm thì lấy gì ăn".
 - **Hình ảnh rất đời, hơi lạ**: con ong, cái cây bị ngập úng, ly nước, điệu nhảy, con cá trong chậu. Lạ một chút thì người đọc nhớ.
 - **Giọng nói, không phải giọng viết**: chữ lóng, chữ cố tình viết lệch (dồi, quài, kg), viết tắt tục nhẹ (vl, vđ) nếu người dùng vốn viết vậy; dấu ".." hay "..." kéo dài như thở ra.
-- **PS lệch tông**: "PS: hình chẳng liên quan đâu", một câu chọc ở cuối làm bài bớt nghiêm.
+- **PS lệch tông**: "PS: hình lấy đại", một câu chọc ở cuối làm bài bớt nghiêm.
 - **Tự nói với mình**, hoặc nói với một người cụ thể, không giảng cho đám đông.
 - **Không hoàn hảo**: có chỗ câu hơi dài, có chỗ ngắt lửng, có lỗi gõ người dùng cố giữ.
+
+**Ngắn hơn AI nhiều.** Bài mạng xã hội người thật viết thường quanh 60 chữ, gần nửa không chấm câu cuối; AI viết cùng chuyện thì dài gần gấp ba và câu nào cũng chấm (số đo ở `facebook-tuoi-gioi-vung.md` mục 7). Viết xong thấy dài thì cắt trước, trau chuốt sau.
 
 Khi sửa bài kiểu này: **giữ phần triết lý của người dùng**, chỉ bỏ chữ rỗng, làm hình ảnh cụ thể hơn, và kiểm tra bài có cú hạ cánh chưa. Chưa có thì **gợi ý** một hai cách hạ cánh hợp giọng, đừng tự chèn nếu người dùng muốn giữ nghiêm.
 
@@ -35,9 +37,9 @@ Khi sửa bài kiểu này: **giữ phần triết lý của người dùng**, c
 |---|---|---|
 | **Một câu** | Một câu ngẫm, đứng một mình | Câu phải có hình ảnh hoặc cú lật; câu trơn thì nhạt |
 | **Lật ngược** | "Người ta thường… / Còn mình chỉ…" | Hai vế đối nhau, vế sau mang tính riêng |
-| **Điệp ba lần rồi quay xe** | "Lớn rồi mới hiểu…" x3, rồi một câu ngắn bông đùa chính cụm đó | Câu quay xe phá cái nghiêm của ba câu trước |
-| **Tiêu đề ngày** | Dòng đầu: "Thứ hai âm u", "Thứ sáu..", "Chủ nhật lười" | Dòng cuối hay quay lại ngày đó |
-| **Tiêu đề một chữ** | Dòng đầu là một danh từ: "Phong sương", "Lớn dồi" | Thân bài dài hơn, ngẫm sâu hơn |
+| **Điệp ba lần rồi quay xe** | "Đi làm rồi mới biết…" x3, rồi một câu ngắn bông đùa chính cụm đó | Câu quay xe phá cái nghiêm của ba câu trước |
+| **Tiêu đề ngày** | Dòng đầu: "Thứ hai mưa", "Thứ sáu..", "Chủ nhật lười" | Dòng cuối hay quay lại ngày đó |
+| **Tiêu đề một chữ** | Dòng đầu là một danh từ: "Tháng Chạp", "Già rồi" | Thân bài dài hơn, ngẫm sâu hơn |
 | **Ngẫm rồi hạ cánh** | Một đoạn suy nghĩ thật, câu cuối kéo về chuyện ăn, ngủ, thời tiết, tiền | Khuôn phổ biến nhất của bài tâm trạng |
 | **Câu hỏi thật** | Bài chỉ là một câu hỏi người viết đang tự hỏi | Khác câu hỏi tu từ của AI: không có câu trả lời ngay sau |
 | **Ẩn dụ kéo dài** | Lấy một hình ảnh (cái cây, cơn mưa) và đi hết bài với nó | Hình ảnh phải nhất quán từ đầu tới cuối |
@@ -63,7 +65,7 @@ Khi sửa bài kiểu này: **giữ phần triết lý của người dùng**, c
 ### Ngẫm nghĩ pha đức tin (Tin Lành, Công giáo, Phật giáo)
 - Đức tin là **một sợi chỉ trong bài**, không phải bài giảng. Thường chỉ một câu hay một chữ: "phước lành Chúa dành tặng", "ân điển", "lẽ thật", "tội lỗi", "rủa sả", "tạ ơn".
 - Dùng **đúng từ của đạo người dùng** (bảng trong `van-phong.md` mục 6). Tin Lành: *Đức Chúa Trời, Chúa, ân điển, phước hạnh, lẽ thật, tội lỗi, sự rủa sả, cầu thay, tạ ơn Chúa, A-men*.
-- Câu Kinh Thánh: chỉ trích khi người dùng đưa, hoặc đã kiểm chứng đúng câu, đúng bản dịch (người Tin Lành Việt Nam hay dùng Bản Truyền Thống 1925 hoặc Bản Dịch 2011). Ghi chương câu (ví dụ "Rô-ma 8:28"). **Không bịa câu, không trộn bản dịch.**
+- Câu Kinh Thánh: chỉ trích khi người dùng đưa, hoặc đã kiểm chứng đúng câu, đúng bản dịch (người Tin Lành Việt Nam hay dùng Bản Truyền Thống 1925, Bản Truyền Thống Hiệu Đính hoặc Bản Dịch 2011; hỏi nếu chưa rõ). Ghi chương câu (ví dụ "Rô-ma 8:28"). **Không bịa câu, không trộn bản dịch.**
 - Vẫn được bông đùa và hạ cánh đời thường như bài thường. Đức tin thật và tiếng cười không loại trừ nhau.
 - Tránh: giọng truyền giảng ("Hãy đến với Chúa…"), phán xét người khác, dùng đức tin để kháy người không cùng đạo.
 
@@ -97,6 +99,7 @@ Kể chuyện thật **của người dùng** với sản phẩm, để sản ph
 Bài tâm trạng và triết lý **phụ thuộc giọng nhiều nhất**. Khi người dùng đưa bài cũ của họ (nhất là bài viết trước thời AI), đọc kỹ và ghi vào thẻ văn phong thêm các mục sau:
 
 ```text
+Người đăng: (tuổi, nam/nữ, miền)
 Khuôn hay dùng: (một câu / lật ngược / điệp rồi quay xe / tiêu đề ngày / ngẫm rồi hạ cánh / thơ vui…)
 Cách hạ cánh: (tự giễu / tục nhẹ viết tắt / chuyện ăn, ngủ, thời tiết / PS lệch tông)
 Hình ảnh quen dùng: (thiên nhiên, cây, mưa, con vật, nhảy múa, cờ bạc…)

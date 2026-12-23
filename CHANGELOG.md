@@ -1,5 +1,20 @@
 # Nhật ký thay đổi
 
+## 1.2.0 - 2026-12-23
+
+Thêm:
+- **Bài Facebook theo tuổi, nam nữ, ba miền** (`references/facebook-tuoi-gioi-vung.md`): 6 nhóm tuổi từ 19 tới trên 60, 12 người kể cùng một chuyện, bảng từ Nam, Bắc, Trung. Mặc định giọng Nam. Ghi rõ chỗ nào có số liệu, chỗ nào là quan sát.
+- **Caption ảnh** (`references/caption-anh.md`): 8 cách vào, theo từng loại ảnh, có quy tắc tôn trọng người lạ và trẻ con trong ảnh.
+- **Độ mộc** (`references/do-moc.md`): sai chính tả nhẹ, viết cụt, viết tuôn, mỗi nấc 5 mức, 5 bộ có sẵn.
+- **Phỏng vấn hai lượt**: hỏi việc trước, chi tiết sau.
+- Tranh luận: hỏi đang tranh luận với ai, kèm cách đáp cho đồng nghiệp, sếp, khách, bạn, người nhà, người lạ.
+- README viết lại, có ảnh trước và sau, bảng tùy chỉnh, cách skill chạy.
+
+Sửa:
+- Dấu hiệu 80 từng coi "mặc dù… nhưng…", "tuy… nhưng…" là thừa. Đó là tiếng Việt chuẩn, nay giữ nguyên.
+- Bảng so sánh từng ghi thiếu tính năng của viet-nhu-nguoi và vietnamese-humanizer.
+- Link tải zip từng dẫn tới trang Releases trống, nay tải thẳng file.
+
 ## 1.1.0 - 2026-12-23
 
 - Định vị lại: skill cho chuyện trò giữa người với người (lời chúc, tin nhắn, thư, bài Facebook, tranh luận), phân biệt với các skill biên tập văn công sở.

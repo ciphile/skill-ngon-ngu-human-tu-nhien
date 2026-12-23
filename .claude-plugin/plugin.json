@@ -1,7 +1,7 @@
 {
   "name": "skill-ngon-ngu-human-tu-nhien",
-  "description": "Viết và sửa tiếng Việt tự nhiên cho chuyện trò giữa người với người: lời chúc, tin nhắn, thư người thân xa xứ, thư tâm sự, bài Facebook, tranh luận với đồng nghiệp.",
-  "version": "1.1.0",
+  "description": "Viết tiếng Việt tự nhiên cho bài đăng, caption ảnh, tin nhắn, lời chúc, thư và tranh luận: theo tuổi, nam nữ, ba miền, chỉnh được độ mộc, học giọng của bạn.",
+  "version": "1.2.0",
   "author": {
     "name": "Steve Nguyen",
     "url": "https://github.com/ciphile"

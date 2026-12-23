@@ -13,7 +13,7 @@ Nguyên tắc chung cho mọi loại thư và bài dài:
 
 ## 1. Hỏi thêm trước khi viết (chỉ những gì còn thiếu)
 
-Ngoài 4 câu phỏng vấn chung, thư và bài dài cần biết thêm, gộp chung trong **một lượt hỏi**:
+Những điều này hỏi ở **lượt 2** của phỏng vấn (SKILL.md mục 2), gộp trong một tin, bỏ câu đã biết:
 - **Mục đích chính:** báo tin, hỏi thăm, kể chuyện, tâm sự, xin lỗi, cảm ơn, nhờ việc, chia buồn?
 - **Chuyện cụ thể muốn kể:** "Kể giúp mình vài chuyện có thật để đưa vào thư: ai, làm gì, ở đâu." Đây là câu quan trọng nhất; thư hay hay dở nằm ở đây.
 - **Độ dài mong muốn:** ngắn (đọc 1 phút), vừa (2-3 phút), dài.

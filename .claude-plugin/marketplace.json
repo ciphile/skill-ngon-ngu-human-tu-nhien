@@ -10,9 +10,15 @@
     {
       "name": "skill-ngon-ngu-human-tu-nhien",
       "source": "./",
-      "description": "Viết lại tiếng Việt cho tự nhiên như người thật viết, bỏ giọng AI và văn dịch, giữ nguyên ý.",
+      "description": "Viết tiếng Việt tự nhiên cho bài đăng, caption ảnh, tin nhắn, lời chúc, thư và tranh luận: theo tuổi, nam nữ, ba miền, chỉnh được độ mộc, học giọng của bạn.",
       "license": "MIT",
-      "keywords": ["vietnamese", "tieng-viet", "writing", "humanize", "style"]
+      "keywords": [
+        "vietnamese",
+        "tieng-viet",
+        "writing",
+        "humanize",
+        "style"
+      ]
     }
   ]
 }

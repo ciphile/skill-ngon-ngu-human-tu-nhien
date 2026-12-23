@@ -146,4 +146,4 @@ Nguồn:
 
 ## Skill này có mà ba nguồn trên không nhấn mạnh
 
-Lô câu (29-31), từ vựng tôn giáo (`van-phong.md` mục 6), nhóm tuổi trên 60, lời chúc dán máy móc (54), an ủi khuôn mẫu (55), từ mới gửi người xa quê (61), mở thư dựng cảnh (62), và chế độ tranh luận (`tranh-luan.md`).
+Lô câu (29-31), từ vựng tôn giáo (`van-phong.md` mục 6), nhóm tuổi trên 60, lời chúc dán máy móc (54), an ủi khuôn mẫu (55), từ mới gửi người xa quê (61), mở thư dựng cảnh (62), chế độ tranh luận (`tranh-luan.md`), viết theo tuổi và nam nữ (`facebook-tuoi-gioi-vung.md`), caption ảnh (`caption-anh.md`) và độ mộc (`do-moc.md`).

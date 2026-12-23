@@ -216,7 +216,7 @@ Kể xong một việc rồi gắn thêm vế ", cho thấy…", ", góp phần�
 Chặt một ý thành nhiều câu cụt để tạo không khí.
 - Trước: Một buổi chiều. Một chén trà. Một nỗi nhớ.
 - Sau: Chiều nay ngồi uống trà một mình, tự nhiên nhớ ba.
-- Lưu ý: người dùng vốn viết kiểu này thì giữ.
+- Lưu ý: người dùng vốn viết kiểu này, hoặc chọn nấc cụt từ 3 trở lên (`do-moc.md`), thì giữ câu cụt nhưng cho so le, đừng đều.
 
 ---
 
@@ -420,10 +420,11 @@ Câu nào cũng chủ ngữ, động từ, tân ngữ như tiếng Anh. Tiếng 
 *Bên cạnh đó, Ngoài ra, Hơn nữa, Đồng thời, Thêm vào đó* mở gần như mọi câu.
 - Cách sửa: bỏ phần lớn. Hai ý nối nhau tự nhiên thì không cần từ nối.
 
-### 80. Cặp từ nối thừa
-*Bởi vì… cho nên…, Vì vậy nên…, Tuy… nhưng mà…, Mặc dù… nhưng…* dùng cả hai vế cùng lúc.
+### 80. Cặp từ nối nặng hoặc sai cặp
+Trong câu ngắn, *Bởi vì… cho nên…* đủ cả hai vế nghe nặng. *Vì vậy nên* là hai từ làm cùng một việc. *Không chỉ… nhưng còn* là sai cặp, đúng ra là *mà còn*.
 - Trước: Bởi vì trời mưa cho nên em không đi.
 - Sau: Trời mưa nên em không đi.
+- Lưu ý: *Mặc dù… nhưng…, Tuy… nhưng…, Vì… nên…* là tiếng Việt chuẩn. Giữ nguyên, nhất là trong câu dài, thư từ và văn trang trọng.
 
 ### 81. Câu gộp quá tay
 Một câu nối năm sáu vế bằng dấu phẩy, đọc hết hơi mới tới dấu chấm. Tách thành hai ba câu, mỗi câu một việc.

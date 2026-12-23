@@ -75,12 +75,13 @@ Dùng **vừa phải**: một hai tiểu từ và từ quen là đủ cho ra gi�
 | Tôi | tôi, tớ, mình | tui, mình | tui, mình |
 | Anh/chị cả | anh cả, chị cả | anh Hai / anh cả | anh Hai, chị Hai |
 
-**Mặc định giọng miền Nam** (khi người dùng chưa chọn và không có văn mẫu) cho hai trường hợp:
+**Mặc định giọng miền Nam** (khi người dùng chưa chọn và không có văn mẫu) cho ba trường hợp:
 - thư gửi người thân lớn tuổi ở nước ngoài (xem `thu-va-bai-dai.md`);
-- tranh luận với đồng nghiệp, bạn bè 30-40 tuổi (xem `tranh-luan.md`).
+- tranh luận với đồng nghiệp, bạn bè 30-40 tuổi (xem `tranh-luan.md`);
+- bài Facebook (xem `facebook-tuoi-gioi-vung.md`, có bảng từ ba miền đầy đủ hơn).
 Các trường hợp khác: dùng giọng trung tính nếu chưa biết.
 
-Giọng Trung: **không** nhại "răng, rứa, mô, tê" trừ khi văn mẫu của người dùng có. Mặc định dùng giọng trung tính, chỉ thêm "nghe", "hỉ" nhẹ.
+Giọng Trung: dùng "răng, rứa, mô, ni" khi người dùng **chọn giọng Trung** hoặc văn mẫu có, mỗi bài hai ba chữ. Chưa chọn thì không tự thêm. Miền Trung mỗi tỉnh một khác, nên hỏi tỉnh nào.
 
 ---
 

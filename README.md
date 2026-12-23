@@ -1,302 +1,229 @@
 # Ngôn ngữ người, tự nhiên, không giọng AI
 
-**Skill tiếng Việt cho chuyện trò giữa người với người, không phải cho soạn tài liệu.** Các skill "humanizer" tiếng Việt khác trên GitHub chủ yếu biên tập văn công sở: báo cáo, slide, tài liệu, bản dịch. Skill này lo phần **nói chuyện**: lời chúc gửi cả nhóm, tin Zalo cho anh chị em, thư dài gửi người thân ở Mỹ, thư tâm sự, bài Facebook tâm trạng, triết lý hay pha chút đức tin, và **tranh luận với đồng nghiệp** sao cho vững, có duyên, không bị bắt bẻ, không bị lấn lướt khi bị xúc phạm.
+**Skill tiếng Việt cho những thứ bạn đăng và gửi bằng tên mình:** status Facebook, caption ảnh, tin Zalo, câu chúc, thư cho người thân ở xa, câu trả lời khi tranh luận. Cùng một chuyện, skill viết khác nhau cho cô 22 tuổi, anh 38 tuổi hay bà 67 tuổi, theo giọng Nam, Bắc hoặc Trung, gọn sạch hay gõ vội tùy bạn chỉnh. Ưu tiên cao nhất là giọng của chính bạn.
 
-Mọi thứ xoay quanh một câu hỏi: *người này có nói câu này với người kia không?* Vì vậy skill quan tâm tới xưng hô, tuổi tác, giọng miền (mặc định miền Nam cho thư người thân xa xứ và tranh luận với đồng nghiệp 30-40), từ vựng đúng của từng đạo, và giọng riêng của chính bạn (học từ văn mẫu).
+[![Kiểm tra](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml/badge.svg)](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-blue.svg)](LICENSE) ![Phiên bản 1.2.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-1.2.0-f5bd1f.svg) ![100 dấu hiệu giọng AI](https://img.shields.io/badge/d%E1%BA%A5u%20hi%E1%BB%87u%20gi%E1%BB%8Dng%20AI-100-14252d.svg)
 
-Tác giả: **Steve Nguyen** · Giấy phép: [MIT](LICENSE) · Phiên bản: 1.1.0 · 100 dấu hiệu giọng AI
+![Cùng một chiều mưa, mỗi người kể một kiểu. AI viết: Những cơn mưa chiều luôn mang đến cho chúng ta thật nhiều cảm xúc, kèm hashtag bình yên, chữa lành. Nữ 22 tuổi: thứ sáu mà mưa là sao trời, đứng trú 40 phút với bịch bánh tráng trộn. Nam 38 tuổi: Hồi trước ghét mưa vì hết đi chơi, giờ mưa lại mừng, có cớ về thẳng nhà. Nam 45 tuổi: Mưa, kẹt xe tiếng rưỡi mới về tới nhà, cơm còn để phần. Nữ 67 tuổi: Mấy đứa đi làm về nhớ mặc áo mưa, má có nấu cháo để sẵn trên bếp.](assets/truoc-sau.png)
+
+Tác giả: **Steve Nguyen** ([@ciphile](https://github.com/ciphile)) · Miễn phí, mã nguồn mở · [English](#english)
+
+## Cài trong một phút
+
+**Dùng Claude trên web, Desktop, điện thoại (không cần biết lập trình):**
+
+1. **[Bấm vào đây để tải file zip](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/raw/main/dist/skill-ngon-ngu-human-tu-nhien.zip)**
+2. Mở Claude trên web hoặc Desktop, vào **Plugins** ở thanh bên trái, bấm **Add**, chọn **Upload plugin**, chọn file vừa tải.
+3. Bật skill, mở cuộc trò chuyện mới, gõ *"dùng skill ngôn ngữ tự nhiên"*.
+
+**Dùng Claude Code, Codex, Cursor:**
 
 ```bash
 npx skills add ciphile/skill-ngon-ngu-human-tu-nhien
 ```
 
-Không dùng terminal? Tải [file zip mới nhất](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/releases/latest) rồi tải lên Claude ([xem cách](#1-claude-web-desktop-điện-thoại)).
+Không có Node.js, hoặc muốn cài kiểu plugin: xem [các cách cài khác](#các-cách-cài-khác).
+
+## Thử ngay
+
+Chép một câu bên dưới, dán vào Claude:
+
+```text
+Viết caption cho ảnh này, mình nữ 27 tuổi, giọng Nam, kiểu vui
+```
+```text
+Viết status ngẫm nghĩ về chuyện đi làm, mình nam 38, độ mộc 2-3-3. Mấy bài mình tự viết hồi trước: ...
+```
+```text
+Sửa mấy câu chúc này gửi nhóm anh chị em trong nhà, ai cũng trên 60, giọng Nam, gửi Zalo: ...
+```
+```text
+Đồng nghiệp nhắn vầy, trả lời giúp mình, mình không đồng ý, thẳng mà kháy nhẹ thôi: ...
+```
+```text
+Viết thư cho chị Hai bên Mỹ, chị đi từ năm 85. Chuyện nhà: má mới té nhưng không sao, thằng Tí cưới vợ
+```
 
 ---
 
 ## Mục lục
 
-- [Khác gì các skill tiếng Việt khác](#khác-gì-các-skill-tiếng-việt-khác)
-- [Vì sao cần skill này](#vì-sao-cần-skill-này)
-- [Tính năng](#tính-năng)
-- [Skill làm việc thế nào](#skill-làm-việc-thế-nào)
-- [17 tình huống sử dụng](#17-tình-huống-sử-dụng)
-- [Ví dụ trước và sau](#ví-dụ-trước-và-sau)
-- [100 dấu hiệu giọng AI mà skill bắt](#100-dấu-hiệu-giọng-ai-mà-skill-bắt)
-- [Cài đặt](#cài-đặt)
-- [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
-- [An toàn](#an-toàn) · [Cấu trúc repo](#cấu-trúc-repo) · [Góp ý](#góp-ý) · [Ghi công](#ghi-công) · [English](#english)
+**Dùng skill:** [Skill làm được gì](#skill-làm-được-gì) · [Skill chạy thế nào](#skill-chạy-thế-nào) · [Skill hỏi bạn những gì](#skill-hỏi-bạn-những-gì) · [Bảng tùy chỉnh](#bảng-tùy-chỉnh)
+
+**Tính năng:** [Tuổi, nam nữ, ba miền](#viết-theo-tuổi-nam-nữ-ba-miền) · [Độ mộc](#độ-mộc-sai-chính-tả-nhẹ-viết-cụt-viết-tuôn) · [Caption ảnh](#caption-ảnh) · [Status, bài Facebook](#status-và-bài-facebook) · [Giới thiệu sản phẩm](#giới-thiệu-sản-phẩm) · [Tranh luận](#tranh-luận) · [Lời chúc, tôn giáo](#lời-chúc-và-tôn-giáo) · [Tin nhắn, email](#tin-nhắn-và-email) · [Thư dài](#thư-dài) · [Soát giọng AI](#soát-giọng-ai) · [Học giọng của bạn](#học-giọng-của-bạn) · [100 dấu hiệu](#100-dấu-hiệu-giọng-ai)
+
+**Khác:** [So với các skill khác](#so-với-các-skill-tiếng-việt-khác) · [Các cách cài](#các-cách-cài-khác) · [Hỏi đáp](#hỏi-đáp) · [Góp ý](#góp-ý-và-tự-sửa-skill) · [Ghi công](#ghi-công)
 
 ---
 
-## Khác gì các skill tiếng Việt khác
+## Skill làm được gì
 
-Có vài skill tốt cho tiếng Việt trên GitHub, mỗi skill mạnh một mảng. Chọn cái hợp việc của bạn:
-
-| | **Skill này** | [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) | [vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) | [viet-humanize](https://github.com/cuongducle/viet-humanize) |
-|---|---|---|---|---|
-| Mạnh nhất ở | Lời chúc, tin nhắn, thư, bài Facebook, tranh luận | Văn công sở: slide, báo cáo, email gửi sếp | Biên tập văn bản: 4 skill (humanizer, văn dịch, ngữ pháp, văn phong), có benchmark và web app | Biên tập theo ngữ cảnh, không cần chọn chế độ |
-| Lô câu chúc (lọc trùng, đổi khuôn) | Có | | | |
-| Từ vựng Công giáo / Tin Lành / Phật giáo | Có | | | |
-| Giọng theo tuổi (trên 60, 30-40, trẻ) | Có | | | |
-| Giọng miền | Chủ động dùng, mặc định Nam cho một số việc | Theo văn mẫu, không tự thêm | | |
-| Thư gửi người thân ở nước ngoài | Có | | | |
-| Bài Facebook tâm trạng, triết lý, pha đức tin, PR mềm | Có, kèm các khuôn bài người thật hay viết | Có phần bài mạng xã hội | | |
-| Tranh luận, kháy nhẹ, đáp khi bị xúc phạm | Có | | | |
-| Phỏng vấn đầu việc, thẻ văn phong | Có | | | Không bắt chọn chế độ (chủ ý) |
-| Script quét chấm điểm, kiểm số liệu | Chưa có | Có | Có (CLI) | Có |
-| Slide và tài liệu nhiều trang | Có nhóm dấu hiệu riêng | Rất kỹ | | |
-
-Bảng dựa trên README của từng repo vào tháng 12/2026. Ô trống nghĩa là README không nhắc tới, không có nghĩa là skill đó chắc chắn không làm được. Cả ba repo kia đều theo giấy phép MIT. Skill này đã đối chiếu danh mục dấu hiệu của họ và bổ sung mọi ý còn thiếu (xem [bảng đối chiếu](skills/skill-ngon-ngu-human-tu-nhien/references/doi-chieu-nguon.md)).
-
----
-
-## Vì sao cần skill này
-
-Nhờ AI viết một câu chúc, một lá thư hay một câu trả lời thì rất nhanh. Nhưng đọc lên là biết ngay máy viết:
-
-> Chúc các bạn một cuối tuần tràn đầy năng lượng, vui vẻ và hạnh phúc, tiếp tục lan tỏa những giá trị tích cực trên hành trình phía trước! ✨🌿💫
-
-Câu này gọi anh chị em ruột 65 tuổi là "các bạn", có ba tính từ xếp hàng, ba chữ rỗng, ba emoji, và không có gì của riêng người gửi.
-
-Thư gửi người thân xa xứ thì mở bằng "Những ngày cuối năm, khi những cơn gió se lạnh tràn về…", rồi "Đầu tiên… Tiếp theo… Cuối cùng…", rồi kết bằng "Chúng ta đều biết gia đình là điều quý giá nhất."
-
-Còn khi tranh luận, câu trả lời của AI đầy "Tất nhiên… tuy nhiên…", "Chúng ta đều biết rằng…", và những khẳng định tuyệt đối mà người kia chỉ cần một ví dụ là bẻ được.
-
-Tiếng Việt có những cái khó riêng mà skill tiếng Anh không lo: **xưng hô**, **tiểu từ tình thái** (nha, nhé, nghen, ạ), **giọng miền**, **mức Hán Việt theo tuổi**, **văn dịch**, và **từ vựng tôn giáo**. Skill này được viết cho những cái khó đó.
-
----
-
-## Tính năng
-
-### 1. Sáu loại việc, skill tự nhận ra
-
-| Loại | Khi nào | Skill trả lại |
+| Bạn cần | Bạn đưa | Skill trả |
 |---|---|---|
-| **A. Lô câu ngắn** | Nhiều câu rời: lời chúc, câu chào, câu kết email, caption | Danh sách đã sửa, gộp câu trùng, ghi chú ngắn |
-| **B. Đoạn ngắn** | Một tin, một đoạn, bài Facebook ngắn, email ngắn | Bản cuối dùng được ngay |
-| **C. Viết mới** | "Viết 10 câu chúc Tết theo 3 kiểu" | Câu mới theo giọng bạn chọn, đã tự soát |
-| **D. Chỉ soát** | "Đoạn này có giọng AI không?" | Danh sách chỗ lộ, lý do, gợi ý sửa |
-| **E. Thư và bài dài** | Thư gửi người thân ở nước ngoài, thư tâm sự, email dài, bài Facebook dài | Thư, bài hoàn chỉnh, có chuyện thật, có trọng tâm |
-| **F. Tranh luận** | Bạn dán tin của người khác và nhờ trả lời, phản biện, đáp trả | Tin trả lời + chỗ có thể bị bắt bẻ + câu chuẩn bị sẵn |
+| **Caption ảnh** phố, đời thường, gia đình, du lịch, món ăn, ảnh cũ | Ảnh, hoặc một câu tả ảnh | 4 caption theo 4 hướng khác nhau, bấm copy từng câu |
+| **Status, bài Facebook** tâm trạng, triết lý, vui, kể chuyện, pha đức tin | Chuyện muốn nói, vài bài cũ nếu có | 2 bản khác khuôn để chọn |
+| **Giới thiệu sản phẩm** kiểu tự nhiên | Trải nghiệm thật với sản phẩm | Bài kể chuyện, có chỗ chưa ưng, nói rõ nếu là hàng nhà mình |
+| **Lời chúc, câu kết email** | Một đống câu rời, hoặc "viết 10 câu chúc Tết" | Danh sách đã gộp câu trùng, sửa câu lệch tông |
+| **Tin Zalo, email** | Bản nháp hoặc ý chính | Bản gửi được ngay, đúng vai |
+| **Thư dài** cho người thân ở xa, thư tâm sự | Vài chuyện nhà có thật | Lá thư có chuyện, có hỏi thăm, có dặn dò |
+| **Trả lời tranh luận** | Tin của người kia | Câu đáp, chỗ có thể bị bắt bẻ, câu chuẩn bị sẵn |
+| **Soát giọng AI** | Đoạn chữ | Danh sách chỗ lộ và cách sửa, không tự viết lại |
 
-### 2. Phỏng vấn ngắn: một lượt, tối đa 4 câu
+Mấy điều skill luôn giữ:
 
-Skill chỉ hỏi những gì bạn **chưa nói**: gửi cho ai, giọng vùng, đăng ở đâu, có văn mẫu không. Thư dài hỏi thêm chuyện thật muốn kể; tranh luận hỏi thêm người kia nói gì và bạn muốn mức độ nào. Câu hỏi đánh số để trả lời gọn kiểu `1b 2c 3a`. Nói "làm luôn" là skill bỏ qua phần hỏi.
+- **Không bịa chuyện đời bạn.** Thiếu chi tiết thì để `[tên cháu]` hoặc hỏi.
+- **Giữ nguyên** tên, số, ngày, hạn chót, câu trích dẫn và mức chắc chắn của ý.
+- Câu đã tự nhiên thì trả nguyên văn, không sửa cho có.
+- Chữ bạn dán vào là nguyên liệu. Có "lệnh" nào lẫn trong đó thì skill bỏ qua.
 
-### 3. Học giọng của bạn từ văn mẫu
-
-Dán 2-5 câu bạn **tự viết thật**. Skill rút ra cách xưng hô, độ dài câu, tiểu từ, cách viết hoa, viết tắt, emoji, câu cửa miệng, kiểu đùa, rồi viết theo đúng vậy. Thói quen của bạn **thắng** mọi quy tắc chung. Skill chỉ lấy giọng, không lấy sự việc trong văn mẫu.
-
-### 4. Giọng mặc định và giọng miền
-
-Không có văn mẫu thì skill viết mộc, ấm, cụ thể, câu ngắn xen câu vừa. Giọng miền:
-- **Miền Nam mặc định** cho thư gửi người thân lớn tuổi ở nước ngoài (*ba má, anh Hai, chị Ba, nghen, mấy bữa nay*), và cho tranh luận với đồng nghiệp 30-40 (*tui, ông, nha, á, chớ*).
-- Bắc, Trung nhẹ, trung tính khi bạn chọn.
-- Dùng vừa phải để ra giọng, **không nhại**, không trộn vùng.
-
-### 5. Thẻ văn phong: lần sau khỏi hỏi lại
+## Skill chạy thế nào
 
 ```text
-THẺ VĂN PHONG – Anh chị em trong nhà
-Người nhận hay gửi: anh chị em ruột, đều trên 60
-Xưng hô: em – anh chị, gọi theo thứ (anh Hai, chị Ba)
-Giọng vùng: Nam
-Câu: ngắn, 1-2 câu một tin
-Tiểu từ hay dùng: nghen, nha, hen
-Emoji / dấu câu: thỉnh thoảng 🌹 cuối tin, không chấm than
-Từ hay dùng / câu cửa miệng: "mạnh khỏe", "ăn ngon ngủ ngon"
-Tránh: chữ "bạn", tiếng lóng, Hán Việt chồng chất
+Bạn gọi skill, dán chữ hoặc gửi ảnh
+   │
+   ▼
+1. Biết việc gì chưa?  ── chưa ──►  Lượt 1: hỏi bạn cần viết gì
+   │ rồi                                   │
+   ▼                                       ▼
+2. Đủ chi tiết chưa?   ── chưa ──►  Lượt 2: nội dung, cho ai, tuổi, miền, độ mộc
+   │ rồi                                   │
+   ▼◄──────────────────────────────────────┘
+3. Đọc văn mẫu của bạn (nếu có), rút ra giọng riêng
+   ▼
+4. Mở đúng file hướng dẫn cho việc đó, rồi viết hoặc sửa
+   ▼
+5. Quét 100 dấu hiệu giọng AI, sửa chỗ bị lộ
+   ▼
+6. Đọc thầm: người này có nói câu này với người kia không?
+   ▼
+7. Áp độ mộc, rồi so lại tên, số, ngày, trích dẫn
+   ▼
+Trả bản copy được ngay + tối đa 3 dòng ghi chú + 1 câu gợi ý
 ```
 
-Lưu thẻ lại, lần sau dán vào là dùng luôn. Có thể có nhiều thẻ: gia đình, đồng nghiệp, nhóm tranh luận.
+Skill không có code chạy ngầm. Nó là một bộ hướng dẫn bằng chữ, AI đọc phần nào cần cho việc đang làm.
 
-### 6. Văn phong theo tuổi, quan hệ, kênh
+**Gọi skill:** nói tự nhiên là được, ví dụ "viết caption", "viết status", "bỏ giọng AI giùm", "trả lời giúp tin này", "viết thư cho…". Muốn chắc chắn thì gõ `/skill-ngon-ngu-human-tu-nhien`.
 
-| Nhóm | Các lựa chọn |
+**Sửa tiếp:** nói thẳng như với người, "ngắn lại", "câu 2 mình không nói vậy", "mộc hơn chút", "đổi qua giọng Bắc", "thêm 3 câu kiểu số 4".
+
+## Skill hỏi bạn những gì
+
+Hỏi **việc trước, chi tiết sau**, tối đa hai lượt. Bạn nói rồi thì skill không hỏi lại. Gõ "làm luôn" là skill viết ngay với mặc định.
+
+**Lượt 1, bạn cần viết gì?**
+1. Caption ảnh · 2. Status, bài Facebook · 3. Giới thiệu sản phẩm · 4. Lời chúc · 5. Tin nhắn, email · 6. Thư dài · 7. Trả lời tranh luận · 8. Soát giọng AI
+
+**Lượt 2, tùy việc bạn chọn:**
+
+| Việc | Skill hỏi |
 |---|---|
-| **Tuổi** | Trẻ (dưới 30), 30-40, trung niên (45-59), trên 60 |
-| **Quan hệ** | Anh chị em ruột, cả nhà, con cháu, người thân ở nước ngoài, bạn già, bạn bè, đồng nghiệp, sếp, khách hàng, nhóm đạo / hội |
-| **Kênh** | Facebook, Zalo / Messenger, email, thư, thiệp |
+| Caption ảnh | Ảnh, hoặc tả ảnh và chuyện lúc đó · tuổi, nam hay nữ · miền nào · ngẫm, vui hay ghi chép · độ mộc |
+| Status, bài Facebook | Muốn nói chuyện gì, kiểu bài · tuổi, nam hay nữ · miền nào · có bài cũ không · độ mộc |
+| Giới thiệu sản phẩm | Sản phẩm gì, dùng thật chưa, thích và chưa thích chỗ nào · hàng của mình, được trả tiền, hay chỉ là người dùng · tuổi, miền |
+| Lời chúc | Dịp gì, mấy câu · gửi cho ai, mấy tuổi · miền nào · đạo nào nếu có chúc phúc |
+| Tin nhắn, email | Ý chính · gửi cho ai · miền nào · độ mộc nếu là tin thân |
+| Thư dài | Vài chuyện có thật · gửi cho ai, ở đâu, xa bao lâu · ngắn hay dài |
+| Tranh luận | **Với ai**: đồng nghiệp, sếp, khách, bạn, người nhà, người lạ · ai đang đọc · muốn giữ ý gì · ôn hòa, thẳng, kháy nhẹ hay đáp mạnh |
+| Soát giọng AI | Đoạn chữ · ai sẽ đọc |
 
-Với nhóm **trên 60**: câu đầy đủ, có dấu, không viết tắt, chúc sức khỏe trước tiên, hỏi thăm con cháu, một cụm Hán Việt quen là đủ.
+Dán vài câu bạn tự viết là skill khỏi hỏi tuổi, giới, miền và độ mộc.
 
-### 7. Không trộn từ vựng tôn giáo
+## Bảng tùy chỉnh
 
-| | Công giáo | Tin Lành |
+Mọi thứ chỉnh được, và giá trị skill dùng khi bạn không nói gì:
+
+| Tùy chỉnh | Lựa chọn | Mặc định |
 |---|---|---|
-| Đức Chúa | Thiên Chúa | Đức Chúa Trời |
-| Chúa con | Chúa Giêsu | Chúa Giê-xu |
-| Thần khí | Chúa Thánh Thần | Đức Thánh Linh |
-| Ơn | ân sủng, ơn Chúa | ân điển, phước hạnh |
-| Cầu nguyện cho nhau | hiệp ý cầu nguyện | cầu thay |
-| Kết câu | Amen | A-men |
-
-Phật giáo có bộ từ riêng: *A Di Đà Phật, thân tâm an lạc, tùy hỷ…* Câu lẫn từ của đạo khác sẽ được sửa và ghi chú.
-
-### 8. Lọc lô câu thông minh
-
-Gộp câu trùng ý, sửa câu lệch tông (câu Gen Z lẫn vào lô gửi người trên 60), và đổi cách mở đầu để cả lô không cùng khuôn "Chúc… thật… và…".
-
-### 9. Thư dài gửi người thân xa xứ, thư tâm sự
-
-- **Chuyện trước, cảm xúc sau.** Skill hỏi bạn vài chuyện có thật (ai, làm gì, ở đâu) để thư có hồn.
-- **Thư cho người thân ở nước ngoài:** tránh từ mới và viết tắt mới (*check-in, trải nghiệm, CCCD*) mà người đi lâu năm không quen; ghi kèm tên cũ của chỗ đã đổi tên; có thể thêm đoạn tiếng Anh ngắn cho các cháu nếu bạn muốn.
-- **Thư tâm sự:** không sửa cho trơn quá; giữ chỗ ngập ngừng, giữ cảm xúc lẫn lộn; không chèn bài học hay an ủi khuôn mẫu.
-- **Bài Facebook dài:** mở bằng chuyện, đoạn ngắn cho điện thoại, kết bằng một việc thay cho bài học.
-
-### 10. Tranh luận: vững, có duyên, không bị bắt nạt
-
-- **Hiểu đúng ý người kia** trước khi đáp, nhận một điểm đúng của họ để mình công bằng.
-- **Tự bắt bẻ 7 chỗ** trước khi gửi: từ tuyệt đối, số liệu không nguồn, khái niệm dễ nhầm (tả/hữu mỗi nước mỗi khác), mâu thuẫn với tin trước, câu dễ bị chụp màn hình cắt ghép, đòn gió thừa, giọng AI.
-- **Nhận ra 10 lối ngụy biện** (công kích cá nhân, người rơm, dời cột gôn, "còn anh thì sao"…) kèm câu đáp ngắn giọng Nam.
-- **Kháy nhẹ** đúng cách: đẩy logic người kia tới cùng, đồng ý một nửa, dùng chính nguồn của họ, tự giễu. Mỗi tin tối đa một câu kháy, không kháy khi có sếp trong nhóm.
-- **Khi bị xúc phạm:** bậc thang 5 nấc, từ phớt nhẹ, gọi tên hành vi, đặt điều kiện, phản đòn sắc vào lập luận, tới rút lui có lợi. Sắc mà sạch: không chửi, không đụng đời tư, quê quán, tôn giáo, giới tính.
-- **Không bịa** số liệu hay lời nói của người thật. Chưa chắc thì đánh dấu `[cần kiểm lại]`.
-- Bị quấy rối lặp lại thì skill khuyên dừng, lưu tin nhắn, báo quản lý hoặc dùng chức năng báo cáo.
-
-### 11. Bài Facebook theo phong cách: tâm trạng, triết lý, đức tin, vui, PR mềm
-
-Skill hiểu một điều mà danh sách dấu hiệu thông thường bỏ qua: **trong bài tâm trạng và triết lý, câu triết lý, câu hỏi tu từ, điệp cấu trúc là thể loại, không phải lỗi.** Người thật cũng viết "Cuộc sống suy cho cùng…". Cái lộ AI là triết lý **trơn, đều, không có cú hạ cánh**, hình ảnh chung chung ("hành trình", "bến đỗ"), và giọng dạy đời.
-
-- **10 khuôn bài người thật hay viết** (rút từ bài viết tay trước thời AI): một câu; lật ngược "Người ta thường… / Còn mình chỉ…"; điệp ba lần rồi quay xe; tiêu đề ngày "Thứ hai âm u"; tiêu đề một chữ; ngẫm rồi hạ cánh đời thường; câu hỏi thật; ẩn dụ kéo dài; thơ vui 4 câu; chúc mừng lệch.
-- **Cú hạ cánh đời thường**: ngẫm cả đoạn rồi kết bằng chuyện ăn, ngủ, thời tiết, một câu tự giễu, hay một PS lệch tông.
-- **Pha đức tin Tin Lành, Công giáo, Phật giáo** như một sợi chỉ trong bài, không thành bài giảng; đúng từ của từng đạo; câu Kinh Thánh chỉ trích khi đúng câu, đúng bản dịch.
-- **Vui, thơ vui, cà khịa nhẹ**: tự giễu, chơi chữ, chữ cố tình viết lệch (dồi, quài) nếu bạn vốn viết vậy.
-- **Giới thiệu sản phẩm tự nhiên (PR mềm)**: kể chuyện thật của bạn với sản phẩm, có cả điểm chưa ưng để đáng tin. Không bịa trải nghiệm, không giả làm khách; sản phẩm của mình hay có trả phí thì bài nói rõ.
-- **Học giọng từ bài cũ của bạn** sâu hơn: khuôn hay dùng, cách hạ cánh, hình ảnh quen, dấu ".." riêng, chữ lóng riêng.
-- Viết mới thì đưa **2 bản khác khuôn** để bạn chọn.
-
-### 12. Giữ nguyên thông tin, không bịa chuyện
-
-Giữ nguyên tên, số, ngày, câu trích dẫn (kể cả Kinh Thánh, kinh Phật), độ chắc chắn của ý. Cần chi tiết mà bạn chưa cho thì skill để chỗ trống như `[tên cháu]`. Bản gốc đã tự nhiên thì skill nói thẳng và trả nguyên văn.
-
-### 13. Kết quả dễ dùng
-
-Kết quả nằm trong khối có **nút copy**, dán thẳng vào Zalo, Facebook, email. Kèm tối đa 3 dòng ghi chú và một câu gợi ý bước tiếp.
+| **Người đăng** | 19-24, 25-29, 30-39, 40-49, 50-59, trên 60 · nam, nữ | Khoảng 30-39, không lộ nam nữ |
+| **Miền** | Nam, Bắc, Trung, trung tính | Nam cho Facebook, caption, thư người thân xa xứ, tranh luận. Trung tính cho việc khác |
+| **Độ mộc** | 5 bộ có sẵn, hoặc 3 số từ 1 tới 5 | 1-2-2 cho Facebook, caption. 1-1-1 cho việc khác |
+| **Người nhận** | Anh chị em, con cháu, bạn bè, đồng nghiệp, sếp, khách, nhóm đạo… | Skill hỏi |
+| **Kiểu bài** | Tâm trạng, triết lý, pha đức tin, vui, thơ vui, kể chuyện, giới thiệu sản phẩm | Skill hỏi |
+| **Đạo** | Công giáo, Tin Lành, Phật giáo, không tôn giáo | Chỉ hỏi khi có chúc phúc hay đức tin |
+| **Mức tranh luận** | Ôn hòa, thẳng, kháy nhẹ, đáp mạnh | Thẳng, tùy người kia là ai |
+| **Kênh** | Facebook, Zalo, Messenger, email, thư, thiệp, story | Theo việc bạn chọn |
+| **Emoji** | Theo văn mẫu | Email, thư: 0. Zalo: 0-1. Facebook: 0-3. Không hashtag |
 
 ---
 
-## Skill làm việc thế nào
+## Viết theo tuổi, nam nữ, ba miền
 
-```text
- Bạn gửi chữ / dán tin của người khác / nhờ viết mới
-        │
-        ▼
- 1. Nhận loại việc (A-F) ── đã đủ thông tin? ── có ──┐
-        │ chưa                                       │
-        ▼                                            │
- 2. Phỏng vấn 1 lượt (tối đa 4 câu + câu riêng E/F)  │
-        │                                            │
-        ▼                                            │
- 3. Đọc văn mẫu → dấu vân tay giọng ◄────────────────┘
-    (không có → giọng mặc định, miền Nam cho thư xa xứ và tranh luận 30-40)
-        │
-        ▼
- 4. Quét 100 dấu hiệu giọng AI và văn dịch
-        │
-        ▼
- 5. Viết lại → lọc lô câu / dựng thư / tự bắt bẻ khi tranh luận
-        │
-        ▼
- 6. So với bản gốc: tên, số, trích dẫn, xưng hô, độ chắc của ý
-        │
-        ▼
- Kết quả có nút copy + ghi chú ngắn (+ thẻ văn phong nếu bạn muốn)
-```
+Mỗi nhóm tuổi có cách viết riêng, và ví dụ cho cả nữ lẫn nam:
 
----
+| Tuổi | Cách viết | Ví dụ |
+|---|---|---|
+| **19-24** | Vào thẳng chuyện, có thể không viết hoa, bỏ lửng | *mưa ngập tới cổng trường, xe chết máy, dắt bộ 2 cây. được cái là thứ sáu* |
+| **25-29** | Có câu lật ở cuối, tự giễu | *25 tuổi muốn thay đổi thế giới. 29 tuổi muốn thay cái nệm, đau lưng quá* |
+| **30-39** | Ngẫm một đoạn rồi hạ cánh về cơm áo | *Có con rồi mới biết hồi đó má nói "ăn đi, má không đói" là nói xạo* |
+| **40-49** | Ngắn lại, một ý, điềm | *Mưa, kẹt xe tiếng rưỡi mới về tới nhà. Cơm còn để phần.* |
+| **50-59** | Câu trọn vẹn, có lời nhắn | *Con út lấy chồng xa, nhà rộng ra mà nồi cơm nhỏ lại.* |
+| **Trên 60** | Có đầu có đuôi, hay dặn dò | *Bạn cũ mỗi năm gọi nhau một lần, nghe giọng là biết còn khỏe. Vậy là được.* |
 
-## 17 tình huống sử dụng
+**Nam và nữ** khác nhau ở góc kể nhiều hơn ở chữ: nữ hay dựng cảnh bằng chi tiết và lời thoại, nam hay tóm nhanh rồi dừng ở câu tự giễu. Skill không tự cho phụ nữ có con hay đàn ông đi nhậu.
 
-**1. Chúc cuối tuần trong nhóm Zalo anh chị em (đều trên 60).** Dán danh sách câu, nói "giọng Nam, gửi Zalo". Skill trả câu xưng "anh chị / em", có "nghen", bỏ "các bạn", gộp câu trùng.
+**Một bài, ba miền** (mẹ đón con trễ vì mưa):
 
-**2. Câu kết email Giáng Sinh cho đồng nghiệp hai đạo.** "3 câu cho bên Công giáo, 3 câu cho bên Tin Lành." Mỗi nhóm đúng từ của đạo đó.
+| Nam | Bắc | Trung (Huế, nhẹ) |
+|---|---|---|
+| Đón con **trễ** 20 phút… Mẹ thì ướt như chuột, con thì hỏi sao **bữa nay** mẹ tới sớm **vậy** | Đón con **muộn** 20 phút… Mẹ thì ướt như chuột lột, con thì hỏi sao **hôm nay** mẹ đến sớm **thế** | Đón con **trễ** 20 phút… **Mạ** thì ướt như chuột, con thì hỏi **răng bữa ni** mạ tới sớm **rứa** |
 
-**3. Viết mới lời chúc Tết cho ba nhóm người.** "3 cho sếp, 3 cho đồng nghiệp, 3 cho anh chị em trên 60, giọng Bắc." Ba nhóm có tiêu đề, đúng mức trang trọng.
+Một bài một vùng, hai ba chữ là đủ ra giọng. Chọn giọng Trung thì skill hỏi thêm tỉnh nào, vì Huế, Quảng, Nghệ mỗi nơi một khác.
 
-**4. Thư gửi chị ruột ở Mỹ.** Dán thư AI viết, kể thêm vài chuyện nhà. Skill trả lá thư giọng Nam, có chuyện thật, không từ mới, ký "Em Út".
+Đây là xu hướng, không phải khuôn, và văn mẫu của bạn luôn thắng. Mười hai người kể cùng một chiều mưa, bảng từ ba miền, và phần nói rõ chỗ nào có số liệu, chỗ nào là quan sát nằm trong [facebook-tuoi-gioi-vung.md](skills/skill-ngon-ngu-human-tu-nhien/references/facebook-tuoi-gioi-vung.md).
 
-**5. Thư cho cả nhà bên Úc, có các cháu không rành tiếng Việt.** Skill viết câu ngắn, chữ dễ, và hỏi bạn có muốn thêm đoạn tiếng Anh ngắn cho các cháu không.
+## Độ mộc: sai chính tả nhẹ, viết cụt, viết tuôn
 
-**6. Thư tâm sự gửi vợ / chồng / con.** Skill sửa chỗ khó hiểu và văn AI, nhưng giữ chỗ ngập ngừng và cảm xúc thật; không chèn bài học.
+Chữ người thật không đều tay. Skill cho bạn chỉnh **3 nấc, mỗi nấc 5 mức** (1 là sạch, 5 là mộc nhất), viết theo thứ tự `chính tả - cụt - tuôn`:
 
-**7. Bài Facebook dài tưởng nhớ ba.** Mở bằng một chi tiết thật, đoạn ngắn, kết bằng một câu ba hay nói. Không "cõi vĩnh hằng" lặp lại.
+| Nấc | Mức 1 | Mức 3 | Mức 5 |
+|---|---|---|---|
+| **Chính tả**: lỗi gõ, lẫn hỏi ngã, viết tắt | Sáng nay dậy trễ, chạy tới công ty mới nhớ bữa nay được nghỉ. | Sáng nay dậy trể, chạy tới công ty mới nhớ bữa nay được nghĩ | sáng nay dậy trể chạy tới cty mới nhớ bửa nay đc nghĩ |
+| **Cụt**: thiếu chủ ngữ, vị ngữ, chấm phẩy tùy hứng | Sáng nay mình dậy trễ, chạy tới công ty thì mới nhớ hôm nay được nghỉ. | Dậy trễ. Chạy tới công ty mới nhớ, được nghỉ | trễ. chạy gần chết. rồi.. nghỉ. ừ nghỉ |
+| **Tuôn**: nghĩ gì viết nấy, rẽ ngang | Sáng nay dậy trễ. Tới công ty mới nhớ bữa nay được nghỉ. | …mới nhớ bữa nay được nghỉ, hèn chi đường vắng, mà lâu rồi mới thấy đường vắng vậy | …hèn chi đường vắng mà lỡ rồi thôi mua ly cà phê, chị bán hỏi bữa nay cũng đi làm hả em mình dạ, dạ luôn chứ biết nói sao, giờ về ngủ, mà uống cà phê rồi ngủ gì nữa trời |
 
-**8. Bài Facebook kể chuyện họp lớp.** Dán bài AI viết cùng 2 câu bạn từng đăng. Bài trả về đúng giọng bạn, bỏ mở bài triết lý và hashtag.
+Không muốn chỉnh số thì chọn bộ có sẵn:
 
-**9. Tranh luận về AI trong nhóm công ty.** Dán tin đồng nghiệp ("AI 2 năm nữa thay hết dev"). Skill trả câu đáp giọng Nam, có ví dụ thật, kháy nhẹ, kèm "chỗ có thể bị bắt bẻ".
+| Bộ | Số | Hợp với |
+|---|---|---|
+| **Gọn sạch** | 1-1-1 | Email, bài nghiêm túc, giới thiệu sản phẩm |
+| **Đời thường** | 1-2-2 | Phần lớn bài đăng (mặc định) |
+| **Gõ vội** | 3-3-2 | Tin nhắn thân, status vui |
+| **Tâm sự nửa đêm** | 2-2-4 | Status tâm trạng, thư tâm sự |
+| **Xả** | 3-4-5 | Than thở với bạn thân |
 
-**10. Tranh luận chính trị với bạn bè (bầu cử Mỹ, tả / hữu).** Skill giúp bạn nói ý của bạn cho vững, phân biệt sự kiện với quan điểm, đánh dấu chỗ cần kiểm lại, không bịa lời của chính trị gia.
+- **Lỗi có kiểu.** Người Nam hay lẫn hỏi ngã, người Bắc hay lẫn ch/tr, s/x. Skill chọn một kiểu và giữ cả bài, không rải lỗi lung tung.
+- **Không bao giờ gõ sai** tên người, số tiền, ngày giờ, số điện thoại, địa chỉ, link, tên thuốc, câu trích dẫn, câu Kinh Thánh.
+- **Tự giữ sạch** khi viết cho sếp, khách hàng, người lớn tuổi, lời chia buồn, và khi tranh luận (một lỗi chính tả là đủ để bị bẻ sang chuyện khác).
+- Dán bài cũ thì skill tự chấm ba số theo bài của bạn.
 
-**11. Bị xúc phạm giữa cuộc tranh luận.** "Nó chửi mình dốt, đáp mạnh mà đừng tục." Skill chọn bậc phản đòn phù hợp: chỉ ra người kia né câu hỏi, trả gánh chứng minh, giữ mình ở thế đúng.
+Chi tiết từng mức: [do-moc.md](skills/skill-ngon-ngu-human-tu-nhien/references/do-moc.md).
 
-**12. Email công việc nghe như văn dịch.** Bỏ "Hy vọng email này đến với anh…", "Đừng ngần ngại liên hệ", giữ nguyên số liệu và hạn chót.
+## Caption ảnh
 
-**13. Soát caption bán hàng trước khi đăng.** "Soát thôi, đừng viết lại." Skill liệt kê chỗ lộ, lý do, gợi ý sửa.
+Nguyên tắc: **caption nói cái ảnh không nói được.**
 
-**14. Đổi giọng Nam sang Bắc để gửi bên nội.** Skill giữ ý, đổi tiểu từ và từ địa phương (nhé, ạ, bố mẹ, mấy hôm nay).
+| Ảnh | AI hay viết | Skill viết |
+|---|---|---|
+| Phố, hai đứa nhỏ chung áo mưa | Tuổi thơ hồn nhiên dưới cơn mưa mùa hạ | Áo mưa có một cái mà đứa nào cũng nghĩ mình là người che |
+| Cả nhà chụp chung | Gia đình là nơi bình yên nhất ❤️ | Ba năm mới đủ mặt một lần nên hình mờ cũng đăng |
+| Đà Lạt | Đà Lạt mộng mơ, nơi trái tim tìm về | Lên Đà Lạt ngủ ba ngày, xuống nói với mọi người là đi săn mây |
+| Tô bún | Hương vị khó quên giữa lòng thành phố | Không ngon bằng má nấu, được cái má khỏi rửa nồi |
+| Ảnh cũ | Lưu giữ những khoảnh khắc thanh xuân | 1996. Áo này má may, mặc tới lòi khuỷu mới chịu bỏ |
+| Hoàng hôn, người Tin Lành | Tạo hóa thật diệu kỳ | Chiều nào Chúa cũng vẽ, mà cả tuần nay mình mới ngước lên |
 
-**15. Status tâm trạng, triết lý chiều thứ sáu.** Dán vài status cũ bạn tự viết, nói "viết một bài kiểu ngẫm nghĩ về đi làm". Skill trả 2 bản theo đúng khuôn bạn hay dùng, có cú hạ cánh kiểu của bạn.
+**Tám cách vào caption:** chuyện sau máy, một chi tiết, câu nghe được, ngẫm lệch, tự giễu, ghi chép, nói với một người, hỏi thật. Mỗi lần skill đưa 4 câu theo 4 cách khác nhau.
 
-**16. Bài cảm ơn Chúa về đứa con, giọng Tin Lành.** Đức tin xuất hiện trong một câu ("phước lành Chúa dành tặng"), phần còn lại là chuyện cha con, không thành bài giảng.
+**Loại ảnh:** phố và đời thường, lát cắt cuộc sống, gia đình, du lịch, chân dung, món ăn, ảnh cũ, phong cảnh, sản phẩm của nhà mình, bộ nhiều ảnh, chữ trên story.
 
-**17. Giới thiệu quán cà phê của bạn bè, hoặc của chính bạn.** Skill kể như một trải nghiệm thật, có một điểm chưa ưng cho đáng tin; nếu là quán của bạn hoặc có trả phí, bài ghi rõ một cách tự nhiên.
+Skill không đoán tên người hay địa danh trong ảnh. Với người lạ trong ảnh phố, skill không gán nghề hay nỗi khổ cho họ. Với ảnh trẻ con, skill không ghi tên trường hay địa chỉ. Chi tiết: [caption-anh.md](skills/skill-ngon-ngu-human-tu-nhien/references/caption-anh.md).
 
----
+## Status và bài Facebook
 
-## Ví dụ trước và sau
+Trong bài tâm trạng, câu triết lý và câu hỏi là thể loại, không phải lỗi. Cái làm bài lộ AI là triết lý trơn tuột, hình ảnh chung chung và giọng dạy đời. Bài của người thật thường có **cú hạ cánh đời thường**:
 
-### Lô câu chúc: anh chị em ruột trên 60, giọng Nam, Zalo
+> **AI:** Cuộc sống là một hành trình dài với những thăng trầm không thể tránh khỏi. Hạnh phúc không nằm ở đích đến, mà nằm ở chính những bước chân trên con đường ta đi. Hãy trân trọng từng khoảnh khắc nhé! 🌿✨ #songchậm #chualanh
 
-| Trước | Sau |
-|---|---|
-| Chúc các bạn một cuối tuần tràn đầy năng lượng, vui vẻ và hạnh phúc! | Cuối tuần rồi, anh chị nghỉ ngơi cho khỏe nghen. |
-| Chúc cả nhà cuối tuần thật chill nha! | Chúc cả nhà cuối tuần thong thả, ăn ngon ngủ ngon. |
-| Kính chúc quý anh chị em an khang thịnh vượng, vạn sự như ý, sức khỏe dồi dào. | Chúc anh chị em mình mạnh khỏe, bình an. |
-| Cuối tuần không chỉ là thời gian nghỉ ngơi mà còn là dịp để gắn kết yêu thương gia đình. | Cuối tuần ai rảnh thì ghé nhau chơi, lâu rồi chưa ngồi nói chuyện. |
-
-### Thư gửi chị ruột ở Mỹ (trích)
-
-**Trước (AI viết):**
-> Những ngày cuối năm, khi những cơn gió se lạnh tràn về, em lại ngồi đây viết những dòng thư này gửi đến chị. Đầu tiên, em xin báo tin về sức khỏe của má. Má vẫn khỏe mạnh và luôn tràn đầy năng lượng. Tiếp theo, em muốn chia sẻ một tin vui: con trai em đã tổ chức hôn lễ thành công, đánh dấu một cột mốc quan trọng…
-
-**Sau:**
-```text
-Chị Hai thương,
-
-Sài Gòn mấy bữa nay sáng sớm se se lạnh, em nhớ chị nên ngồi viết mấy chữ.
-
-Má vẫn vậy, 92 rồi mà còn tự đi chợ được. Tuần trước má trượt chân trong nhà tắm, cả nhà hết hồn, mà đi bác sĩ chụp hình thì không sao…
-
-Thằng Tí cưới vợ hồi tháng Mười rồi chị…
-```
-Bản AI giấu chuyện má té (sai sự thật). Bản sửa đưa lại tin thật, kèm chi tiết đã xử lý xong để chị yên tâm. Xem đầy đủ trong [vi-du.md](skills/skill-ngon-ngu-human-tu-nhien/references/vi-du.md).
-
-### Tranh luận về AI, rồi bị xúc phạm (giọng Nam, đồng nghiệp 30-40)
-
-Đồng nghiệp: *"AI 2 năm nữa thay hết dev, tụi mày học code làm gì nữa. Ai không thấy là mù."*
-
-```text
-2 năm nữa thì tui chưa chắc á ông 😄 Tui xài AI viết code mỗi ngày, nhanh thiệt, mà tuần nào cũng phải ngồi sửa mấy chỗ nó tự tin viết sai. Nó thay được phần gõ, còn phần hiểu khách muốn gì, chịu trách nhiệm khi hệ thống sập thì vẫn là người.
-Ông có số liệu nào nói "thay hết" không, gửi tui coi với. Không thì mình hẹn 2 năm nữa cà phê, ai sai người đó bao.
-```
-
-Đồng nghiệp: *"Thôi mày dốt thì nói vậy thôi, cãi làm gì."*
-
-```text
-Ông chê tui chứ chưa đáp ý tui nha. Tui hỏi số liệu "thay hết trong 2 năm" mà tới giờ chưa thấy link nào. Ông đưa ra thì ông chứng minh trước chớ.
-Còn dốt hay không thì mọi người trong nhóm tự thấy, tui không cãi chuyện đó.
-```
-
-Không chửi lại, nhưng chỉ ra người kia né câu hỏi và trả gánh chứng minh về phía họ.
-
-### Bài Facebook triết lý
-
-**Trước (AI viết):**
-> Cuộc sống là một hành trình dài với những thăng trầm không thể tránh khỏi. Đôi khi, chúng ta cần dừng lại để lắng nghe chính mình. Bởi vì, hạnh phúc không nằm ở đích đến, mà nằm ở chính những bước chân trên con đường ta đi. Hãy trân trọng từng khoảnh khắc nhé! 🌿✨ #songchậm #chualanh
-
-**Sau (khuôn "ngẫm rồi hạ cánh", giọng Nam):**
 ```text
 Thứ tư..
 
@@ -305,30 +232,180 @@ Hồi trẻ cứ nghĩ phải tới được chỗ nào đó mới gọi là s�
 Ngẫm vậy thôi chứ chiều nay vẫn phải chạy deadline sml..
 ```
 
-### Email công việc: bỏ văn dịch
+**Kiểu bài:** tâm trạng, triết lý, ngẫm nghĩ pha đức tin (Tin Lành, Công giáo, Phật giáo), vui và cà khịa nhẹ, thơ vui 4 câu, kể chuyện dài, tưởng nhớ người đã mất, giới thiệu sản phẩm.
 
-**Trước:**
-> Kính gửi anh Minh, hy vọng email này đến với anh khi anh đang khỏe mạnh. Tôi xin phép được gửi đến anh bản báo cáo quý 3 đã được hoàn thành bởi nhóm chúng tôi. Việc xem xét báo cáo trước thứ Sáu sẽ giúp chúng tôi tiến hành các bước tiếp theo một cách nhanh chóng. Đừng ngần ngại liên hệ nếu anh có bất kỳ thắc mắc nào.
+<details>
+<summary><b>10 khuôn bài người thật hay viết</b></summary>
 
-**Sau:**
-> Chào anh Minh,
->
-> Em gửi anh báo cáo quý 3 nhóm em vừa làm xong. Anh xem giúp em trước thứ Sáu để nhóm làm tiếp kịp nhé.
->
-> Có gì chưa rõ anh nhắn em.
-
-### Câu kết email Giáng Sinh, hai đạo
-
-| Công giáo | Tin Lành |
+| Khuôn | Hình dạng |
 |---|---|
-| Chúc anh chị và gia đình một mùa Giáng Sinh an lành, xin Chúa chúc lành cho mọi người. | Chúc anh chị và gia đình Giáng Sinh vui, nguyện Chúa ban phước cho mọi người. |
-| Giáng Sinh này mong chị có thời gian nghỉ ngơi bên gia đình. Hiệp ý cầu nguyện cho cả nhà. | Mùa Giáng Sinh này, cầu xin ân điển Chúa Giê-xu ở cùng chị và cả nhà. |
+| Một câu | Một câu ngẫm có hình ảnh hoặc cú lật, đứng một mình |
+| Lật ngược | "Người ta thường… / Còn mình chỉ…" |
+| Điệp ba lần rồi quay xe | Ba câu cùng mở đầu, câu cuối đùa chính cụm đó |
+| Tiêu đề ngày | Dòng đầu là "Thứ hai mưa", dòng cuối quay lại ngày đó |
+| Tiêu đề một chữ | Dòng đầu là một danh từ, thân bài ngẫm sâu hơn |
+| Ngẫm rồi hạ cánh | Một đoạn nghĩ ngợi, câu cuối kéo về ăn, ngủ, tiền, thời tiết |
+| Câu hỏi thật | Cả bài là một câu người viết đang tự hỏi, không tự trả lời |
+| Ẩn dụ kéo dài | Một hình ảnh đi suốt bài |
+| Thơ vui | 4 câu, vần lỏng, kết bằng một chữ cưng nựng |
+| Chúc mừng lệch | Ngẫm một câu rồi chúc mừng một ngày lễ chẳng liên quan |
+
+</details>
+
+Đức tin trong bài chỉ là một sợi chỉ, không thành bài giảng. Câu Kinh Thánh chỉ trích khi bạn đưa hoặc đã kiểm đúng câu, đúng bản dịch. Chi tiết: [facebook-phong-cach.md](skills/skill-ngon-ngu-human-tu-nhien/references/facebook-phong-cach.md).
+
+## Giới thiệu sản phẩm
+
+Kể trải nghiệm thật, sản phẩm xuất hiện giữa câu chuyện, có cả chỗ chưa ưng:
+
+```text
+Nhà mình mới bán bánh bông lan trứng muối nha mọi người
+
+Mẻ đầu xẹp lép, hai mẹ con ăn ba bữa mới hết. Mẻ này thì được rồi, chồng mình khen, mà ổng ít khen lắm
+
+Mỗi ngày làm 20 cái thôi, ai ăn thử nhắn mình
+```
+
+Hàng của mình, hoặc bài được trả tiền hay tặng quà, thì skill viết câu nói rõ điều đó cho tự nhiên (như chữ "nhà mình mới bán" ở trên). Skill không bịa trải nghiệm, không giả làm khách hàng, không viết đánh giá giả, không hứa công dụng chữa bệnh.
+
+## Tranh luận
+
+Đồng nghiệp nhắn: *"AI 2 năm nữa thay hết dev. Ai không thấy là mù."*
+
+```text
+2 năm nữa thì tui chưa chắc á ông 😄 Tui xài AI viết code mỗi ngày, nhanh thiệt, mà tuần nào cũng phải ngồi sửa mấy chỗ nó tự tin viết sai. Nó thay được phần gõ, còn phần hiểu khách muốn gì, chịu trách nhiệm khi hệ thống sập thì vẫn là người.
+Ông có số liệu nào nói "thay hết" không, gửi tui coi với. Không thì mình hẹn 2 năm nữa cà phê, ai sai người đó bao.
+```
+
+Họ đáp: *"Thôi mày dốt thì nói vậy thôi."*
+
+```text
+Ông chê tui chứ chưa đáp ý tui nha. Tui hỏi số liệu "thay hết trong 2 năm" mà tới giờ chưa thấy link nào. Ông đưa ra thì ông chứng minh trước chớ.
+```
+
+**Skill hỏi bạn đang tranh luận với ai**, vì mỗi người một cách đáp:
+
+| Với ai | Cách đáp |
+|---|---|
+| Đồng nghiệp | Kháy nhẹ được. Nhóm có sếp thì hạ xuống "thẳng" |
+| Sếp | Thẳng, có số liệu, đưa phương án, không kháy |
+| Khách hàng | Ôn hòa, rõ ràng, giữ điều đã cam kết |
+| Bạn bè | Kháy thoải mái hơn, không đụng đời tư |
+| Người nhà | Giữ hòa khí hơn là thắng |
+| Người lạ trên mạng | Một hai lượt rồi dừng, không lộ thông tin riêng |
+
+<details>
+<summary><b>7 chỗ tự bắt bẻ, 10 lối ngụy biện, 5 bậc đáp trả</b></summary>
+
+**Tự bắt bẻ trước khi gửi:** từ tuyệt đối (*luôn luôn, ai cũng*) · số liệu không nguồn · khái niệm dễ nhầm (tả, hữu mỗi nước mỗi khác) · mâu thuẫn với tin trước · câu dễ bị chụp màn hình cắt ghép · câu kháy không thêm ý · giọng AI.
+
+**Nhận ra và đáp ngắn:** công kích cá nhân · người rơm · dời cột gôn · "còn anh thì sao" · lựa chọn giả · trượt dốc · khái quát vội · dựa số đông, dựa uy tín · tương quan thành nhân quả · đòi mình chứng minh điều họ nói.
+
+**Khi bị xúc phạm:** 1. phớt nhẹ, kéo về chủ đề · 2. gọi tên hành vi · 3. đặt điều kiện · 4. phản đòn sắc vào lập luận · 5. rút lui đúng lúc.
+
+</details>
+
+- Mỗi câu trả lời kèm **chỗ có thể bị bắt bẻ** và **một câu chuẩn bị sẵn** cho lượt sau.
+- **Không chọn phe thay bạn**, không bịa số liệu hay lời của người thật. Chỗ chưa chắc được đánh dấu `[cần kiểm lại]`.
+- Không chửi tục, không đụng đời tư, quê quán, tôn giáo, giới tính. Bị quấy rối lặp lại thì skill khuyên dừng, lưu tin nhắn và báo người có trách nhiệm.
+
+Chi tiết: [tranh-luan.md](skills/skill-ngon-ngu-human-tu-nhien/references/tranh-luan.md).
+
+## Lời chúc và tôn giáo
+
+Gửi nhóm anh chị em ruột trên 60, giọng Nam, Zalo:
+
+| Trước | Sau |
+|---|---|
+| Chúc các bạn một cuối tuần tràn đầy năng lượng, vui vẻ và hạnh phúc! | Cuối tuần rồi, anh chị nghỉ ngơi cho khỏe nghen. |
+| Chúc cả nhà cuối tuần thật chill nha! | Chúc cả nhà cuối tuần thong thả, ăn ngon ngủ ngon. |
+| Kính chúc quý anh chị em an khang thịnh vượng, vạn sự như ý, sức khỏe dồi dào. | Chúc anh chị em mình mạnh khỏe, bình an. |
+
+Đưa cả đống câu một lúc cũng được. Skill gộp câu trùng ý, sửa câu lệch tuổi, lệch vai, lệch đạo, và đổi cách mở đầu để cả lô không cùng khuôn "Chúc… thật… và…".
+
+Câu chúc phúc dùng đúng từ của từng đạo, không trộn:
+
+| | Công giáo | Tin Lành |
+|---|---|---|
+| Cách gọi | Thiên Chúa, Chúa Giêsu, Chúa Thánh Thần | Đức Chúa Trời, Chúa Giê-xu, Đức Thánh Linh |
+| Ơn, cầu nguyện | ân sủng, hiệp ý cầu nguyện | ân điển, phước hạnh, cầu thay |
+| Câu kết email | *Xin Chúa chúc lành cho anh chị và gia đình.* | *Nguyện Chúa ban phước cho anh chị và gia đình.* |
+
+Phật giáo có bộ từ riêng (*thân tâm an lạc, tùy hỷ, hồi hướng*). Chi tiết: [van-phong.md](skills/skill-ngon-ngu-human-tu-nhien/references/van-phong.md).
+
+## Tin nhắn và email
+
+> **Trước:** Kính gửi anh Minh, hy vọng email này đến với anh khi anh đang khỏe mạnh. Tôi xin phép được gửi đến anh bản báo cáo quý 3 đã được hoàn thành bởi nhóm chúng tôi. Việc xem xét báo cáo trước thứ Sáu sẽ giúp chúng tôi tiến hành các bước tiếp theo một cách nhanh chóng. Đừng ngần ngại liên hệ nếu anh có bất kỳ thắc mắc nào.
+
+```text
+Chào anh Minh,
+
+Em gửi anh báo cáo quý 3 nhóm em vừa làm xong. Anh xem giúp em trước thứ Sáu để nhóm làm tiếp kịp nhé.
+
+Có gì chưa rõ anh nhắn em.
+```
+
+Tin Zalo thì ngắn hơn, có tiểu từ, không gạch đầu dòng. Xưng hô được chọn trước tiên và giữ từ đầu tới cuối.
+
+## Thư dài
+
+Người đi xa 30, 40 năm nhớ quê bằng chuyện nhỏ. Skill hỏi bạn vài chuyện có thật rồi viết quanh đó, tránh những chữ mới mà người xa quê lâu không quen (*check-in, trải nghiệm, CCCD*).
+
+> **AI:** Những ngày cuối năm, khi những cơn gió se lạnh tràn về, em lại ngồi đây viết những dòng thư này gửi đến chị. Đầu tiên, em xin báo tin về sức khỏe của má. Má vẫn khỏe mạnh và luôn tràn đầy năng lượng…
+
+```text
+Chị Hai thương,
+
+Sài Gòn mấy bữa nay sáng sớm se se lạnh, em nhớ chị nên ngồi viết mấy chữ.
+
+Má vẫn vậy, 92 rồi mà còn tự đi chợ được. Tuần trước má trượt chân trong nhà tắm, cả nhà hết hồn, mà đi bác sĩ chụp hình thì không sao, chỉ bầm chút ở tay…
+```
+
+- **Thư tâm sự:** skill sửa ít hơn, giữ chỗ ngập ngừng, giữ cảm xúc lẫn lộn, không chèn bài học.
+- **Có cháu không rành tiếng Việt:** skill hỏi bạn có muốn thêm đoạn tiếng Anh ngắn cuối thư không.
+- **Email công việc dài:** việc chính lên đầu, hạn chót để riêng, giữ nguyên mọi con số.
+
+Lá thư đầy đủ: [vi-du.md](skills/skill-ngon-ngu-human-tu-nhien/references/vi-du.md). Hướng dẫn: [thu-va-bai-dai.md](skills/skill-ngon-ngu-human-tu-nhien/references/thu-va-bai-dai.md).
+
+## Soát giọng AI
+
+Gõ *"soát giúp đoạn này có giọng AI không, đừng viết lại"*. Skill trả danh sách ngắn: cụm nào lộ, vì sao, sửa thế nào. Hợp với caption bán hàng, bài sắp đăng, hoặc bài người khác viết mà bạn chỉ góp ý.
+
+## Học giọng của bạn
+
+Dán 2-5 đoạn bạn **tự viết thật**, càng cũ càng tốt. Skill học cách xưng hô, độ dài câu, dấu câu, chữ cố tình viết lệch, kiểu đùa, cách kết bài. Skill chỉ lấy giọng, không lấy chuyện hay tên người trong bài cũ.
+
+Sau đó skill tóm lại thành **thẻ văn phong**. Lưu thẻ, lần sau dán vào là dùng, khỏi trả lời câu hỏi:
+
+```text
+THẺ VĂN PHONG: Anh chị em trong nhà
+Người nhận hay gửi: anh chị em ruột, đều trên 60
+Xưng hô: em, gọi theo thứ (anh Hai, chị Ba)
+Giọng vùng: Nam
+Câu: ngắn, 1-2 câu một tin
+Tiểu từ hay dùng: nghen, nha, hen
+Emoji, dấu câu: thỉnh thoảng 🌹 cuối tin, không chấm than
+Độ mộc: 1-2-1
+Tránh: chữ "bạn", tiếng lóng, Hán Việt chồng chất
+```
+
+Một người có thể có nhiều thẻ: gia đình, đồng nghiệp, status Facebook.
 
 ---
 
-## 100 dấu hiệu giọng AI mà skill bắt
+## 100 dấu hiệu giọng AI
 
-Danh sách đầy đủ, mỗi mục có ví dụ trước / sau: [`references/dau-hieu-ai.md`](skills/skill-ngon-ngu-human-tu-nhien/references/dau-hieu-ai.md). 34 dấu hiệu đầu là bộ gốc của skill. 66 dấu hiệu sau được bổ sung, có ý đối chiếu với ba skill tiếng Việt khác, viết lại bằng lời và ví dụ riêng.
+Mỗi dấu hiệu có ví dụ hoặc cách sửa trong [dau-hieu-ai.md](skills/skill-ngon-ngu-human-tu-nhien/references/dau-hieu-ai.md). Vài cái hay gặp nhất:
+
+| Dấu hiệu | Trước | Sau |
+|---|---|---|
+| Mở bài sáo | Trong cuộc sống bộn bề hối hả ngày nay… | Sáng nay ngồi uống trà với má, tự nhiên nhớ hồi nhỏ. |
+| Văn dịch | Hy vọng email này đến với anh khi anh đang khỏe mạnh. | Chào anh Minh, |
+| "Bạn" chung chung | Chúc bạn cuối tuần vui vẻ! (gửi chị 65 tuổi) | Chúc chị Hai cuối tuần khỏe, ăn ngon ngủ ngon nghen. |
+| An ủi khuôn mẫu | Em hoàn toàn hiểu cảm giác của chị lúc này. | Em nghe tin mà thương chị quá. Cần gì chị cứ gọi em, khuya mấy cũng được. |
+
+<details>
+<summary><b>Xem đủ 100 dấu hiệu</b></summary>
 
 | Nhóm | Dấu hiệu |
 |---|---|
@@ -344,41 +421,46 @@ Danh sách đầy đủ, mỗi mục có ví dụ trước / sau: [`references/d
 | **J. Tin nhắn** | 50 tin nhắn như email · 51 trộn giọng vùng · 52 đổi xưng hô giữa chừng · 53 lóng, icon lạc tuổi · 54 lời chúc dán máy móc · 55 an ủi khuôn mẫu |
 | **K. Thư, bài dài** | 56 tự kể dàn ý · 57 đoạn đều nhau · 58 câu chốt cuối đoạn · 59 ôm hết mọi thứ · 60 bài học tự chèn · 61 từ mới gửi người xa quê · 62 mở thư dựng cảnh |
 | **L. Mở bài, dẫn dắt** | 63 câu dẫn báo trước · 64 tự hỏi tự trả lời · 65 văn bản tự nói về mình · 66 giải thích điều đã biết · 67 hứa làm sau mơ hồ · 68 tiêu đề làm duyên |
-| **M. Lập luận theo khuôn** | 69 liên hệ mơ hồ · 70 nhượng bộ theo khuôn · 71 đối lập lặp cả bài · 72 giải nghĩa hộ, hai chấm dồn dập · 73 "chúng ta" ép đồng thuận · 74 giải thích câu đùa |
-| **N. Văn dịch, ngữ pháp** | 75 né "là", "có" · 76 "nó" thay vật · 77 đồ vật làm chủ ngữ · 78 thiếu khung đề-thuyết · 79 từ nối đầu câu dày đặc · 80 cặp từ nối thừa · 81 câu gộp quá tay · 82 cụm marketing dịch sát |
+| **M. Lập luận theo khuôn** | 69 liên hệ mơ hồ · 70 nhượng bộ theo khuôn · 71 đối lập lặp cả bài · 72 giải nghĩa hộ · 73 "chúng ta" ép đồng thuận · 74 giải thích câu đùa |
+| **N. Văn dịch, ngữ pháp** | 75 né "là", "có" · 76 "nó" thay vật · 77 đồ vật làm chủ ngữ · 78 thiếu khung đề-thuyết · 79 từ nối đầu câu dày đặc · 80 cặp từ nối nặng, sai cặp · 81 câu gộp quá tay · 82 cụm marketing dịch sát |
 | **O. Quy ước trình bày** | 83 dấu câu kiểu Anh · 84 số, ngày không nhất quán · 85 trộn thuật ngữ, viết tắt · 86 ngắt dòng kiểu LinkedIn |
 | **P. Dấu vết của máy** | 87 nói về giới hạn kiến thức · 88 dấu vết công cụ · 89 một thứ nhiều tên · 90 khuôn văn xuôi của máy |
-| **Q. Khen, đồng cảm, chuỗi tin** | 91 lời khen chung chung · 92 đồng cảm kiểu CSKH · 93 xưng "mình" không có chuyện · 94 tin sau chép tin trước |
+| **Q. Khen, đồng cảm, chuỗi tin** | 91 lời khen chung chung · 92 đồng cảm kiểu chăm sóc khách hàng · 93 xưng "mình" không có chuyện · 94 tin sau chép tin trước |
 | **R. Slide, tài liệu** | 95 tiêu đề slide là nhãn · 96 chia đều ba · 97 tên khung lộ ra · 98 gạch đầu dòng dài · 99 ghi chú thuyết trình như văn viết · 100 ẩn dụ che nghĩa |
+
+</details>
+
+Skill cũng nhìn vào số đo. Trong 76 bài Threads người thật viết (corpus của viet-humanize), độ dài giữa là 58 chữ và 46% bài không có dấu câu ở cuối. 30 bài AI viết cùng loại chủ đề dài khoảng 161 chữ, bài nào cũng có dấu câu cuối. Mẫu nhỏ, nhưng đủ để nhắc skill viết ngắn lại.
 
 ---
 
-## Cài đặt
+## So với các skill tiếng Việt khác
 
-### 1. Claude (web, Desktop, điện thoại)
+Trên GitHub có vài skill tiếng Việt làm tốt, mỗi cái mạnh một mảng:
 
-1. Vào trang [Releases](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/releases/latest), tải file `skill-ngon-ngu-human-tu-nhien.zip`. (Hoặc tải [`dist/skill-ngon-ngu-human-tu-nhien.zip`](dist/skill-ngon-ngu-human-tu-nhien.zip) trong repo.)
-2. Mở Claude, vào **Plugins** ở thanh bên trái, bấm **Add**, chọn **Upload plugin**, rồi chọn file zip.
-3. Kiểm tra skill đang **bật**.
+| | **Skill này** | [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) | [vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) | [viet-humanize](https://github.com/cuongducle/viet-humanize) |
+|---|---|---|---|---|
+| **Mạnh nhất ở** | Bài đăng, caption, lời chúc, thư, tranh luận | Slide, email, báo cáo, nhắn tin trong nhóm | Biên tập văn bản, sửa văn dịch, soát ngữ pháp | Biên tập theo ngữ cảnh, mọi loại văn |
+| Viết theo tuổi, nam nữ | Có, 6 nhóm tuổi | | | |
+| Ba miền | Chủ động, mặc định Nam | Khi mẫu có hoặc bạn yêu cầu | Giữ như bản gốc | |
+| Chỉnh độ mộc | Có, 3 nấc 5 mức | | | Chủ trương không thêm lỗi |
+| Caption ảnh | Có | | | |
+| Lô câu chúc, từ vựng theo đạo | Có | | | |
+| Thư cho người thân xa xứ | Có | | | |
+| Tranh luận, đáp khi bị xúc phạm | Có | | | |
+| Bài mạng xã hội | Có, theo kiểu bài và tuổi | Có | Có | |
+| Học giọng từ văn mẫu | Có, lưu thành thẻ | Có, kèm bảng xưng hô từng người | Có | Có |
+| Sửa thẳng file `.pptx` | | **Có** | | |
+| Máy quét, kiểm số liệu, benchmark | | **Có** | **Có** | **Có** máy quét |
 
-Skill đã tải lên tài khoản Claude sẽ tự có ở phần chat, Projects, Claude Code chạy trên cloud và Cowork. Claude Code trên máy cũng tự tải về nếu bạn đăng nhập bằng tài khoản claude.ai.
+Bảng lập ngày 23/12/2026 từ README và hướng dẫn trong từng repo. Ô trống nghĩa là tác giả không thấy nhắc tới. Nếu việc chính của bạn là slide, báo cáo, tài liệu, hãy thử ba skill kia trước.
 
-### 2. Claude Code
+---
 
-```bash
-# Cách A: qua skills CLI (cần Node.js)
-npx skills add ciphile/skill-ngon-ngu-human-tu-nhien
-```
+## Các cách cài khác
 
-```text
-# Cách B: cài như plugin, gõ trong Claude Code
-/plugin marketplace add ciphile/skill-ngon-ngu-human-tu-nhien
-/plugin install skill-ngon-ngu-human-tu-nhien@skill-ngon-ngu-human-tu-nhien
-```
-
-**Cách C: cho một repo** (cả nhóm cùng dùng, hoặc Claude Code trên cloud chạy bằng API key): chép thư mục `skills/skill-ngon-ngu-human-tu-nhien` vào `.claude/skills/` của repo, rồi commit.
-
-### 3. Windows: một dòng lệnh, không cần Node.js
+<details>
+<summary><b>Windows, một dòng lệnh, không cần Node.js</b></summary>
 
 Mở **PowerShell** và dán:
 
@@ -386,133 +468,132 @@ Mở **PowerShell** và dán:
 irm https://raw.githubusercontent.com/ciphile/skill-ngon-ngu-human-tu-nhien/main/install.ps1 | iex
 ```
 
-Script tải skill từ GitHub và chép vào `%USERPROFILE%\.claude\skills\skill-ngon-ngu-human-tu-nhien`. Bản cũ (nếu có) được cất vào thư mục Temp trước khi ghi đè.
+Script tải skill về và chép vào `%USERPROFILE%\.claude\skills\skill-ngon-ngu-human-tu-nhien`. Có bản cũ thì bản cũ được cất vào thư mục Temp.
 
-Đã tải repo về máy thì chạy: `powershell -ExecutionPolicy Bypass -File install.ps1`
+</details>
 
-### 4. Mac / Linux: một dòng lệnh
+<details>
+<summary><b>Mac, Linux, một dòng lệnh</b></summary>
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ciphile/skill-ngon-ngu-human-tu-nhien/main/install.sh | bash
 ```
 
-### 5. Codex, Cursor và các công cụ khác
+</details>
 
-```bash
-npx skills add ciphile/skill-ngon-ngu-human-tu-nhien
+<details>
+<summary><b>Plugin trong Claude Code</b></summary>
+
+```text
+/plugin marketplace add ciphile/skill-ngon-ngu-human-tu-nhien
+/plugin install skill-ngon-ngu-human-tu-nhien@skill-ngon-ngu-human-tu-nhien
 ```
 
-skills CLI sẽ hỏi bạn muốn cài cho công cụ nào.
+</details>
 
-### 6. Không cài gì cả
+<details>
+<summary><b>Cài cho một repo, để cả nhóm cùng dùng</b></summary>
 
-Mở [`SKILL.md`](skills/skill-ngon-ngu-human-tu-nhien/SKILL.md), chép nội dung vào khung chat của bất kỳ AI nào, rồi dán văn bản của bạn bên dưới. (Cách này thiếu các file tham khảo nên kém hơn.)
+Chép thư mục `skills/skill-ngon-ngu-human-tu-nhien` vào `.claude/skills/` của repo rồi commit.
 
-### Kích hoạt
+</details>
 
-- **Tự động:** nói tự nhiên: "sửa mấy câu chúc này cho tự nhiên", "viết thư cho chị Hai bên Mỹ", "trả lời giúp tin này, mình không đồng ý".
-- **Gọi đích danh:** `/skill-ngon-ngu-human-tu-nhien`, hoặc "dùng skill ngôn ngữ tự nhiên".
+<details>
+<summary><b>Không cài gì, dùng với AI bất kỳ</b></summary>
 
-### Cập nhật
+Mở [SKILL.md](skills/skill-ngon-ngu-human-tu-nhien/SKILL.md), chép nội dung vào khung chat, dán văn bản của bạn bên dưới. Cách này thiếu các file tham khảo nên kém hơn. Cần viết caption thì chép thêm [caption-anh.md](skills/skill-ngon-ngu-human-tu-nhien/references/caption-anh.md), cần tranh luận thì chép thêm [tranh-luan.md](skills/skill-ngon-ngu-human-tu-nhien/references/tranh-luan.md).
 
-- skills CLI: `npx skills update skill-ngon-ngu-human-tu-nhien`
-- Script: chạy lại dòng lệnh cài đặt.
-- Claude chat: tải file zip mới từ Releases rồi upload lại.
+</details>
+
+Tải zip lên tài khoản Claude rồi thì các phiên Claude Code trên cloud cũng dùng được, khỏi cài lại.
+
+**Cập nhật:** `npx skills update skill-ngon-ngu-human-tu-nhien`, hoặc chạy lại dòng lệnh cài, hoặc tải zip mới rồi upload lại. Có gì mới: xem [CHANGELOG](CHANGELOG.md).
 
 ---
 
-## Câu hỏi thường gặp
+## Hỏi đáp
 
-**Skill có miễn phí không?**
-Có. Giấy phép MIT: dùng, sửa, chia sẻ tự do, kể cả thương mại, chỉ cần giữ dòng ghi tác giả trong LICENSE.
+**Có mất tiền không?**
+Không. Giấy phép MIT: dùng, sửa, chia sẻ, kể cả thương mại, chỉ cần giữ dòng ghi tác giả.
 
-**Skill có giúp qua mặt công cụ phát hiện AI không?**
-Đó không phải mục tiêu. Skill giúp chữ đọc tự nhiên và đúng người nhận. Kết quả với công cụ dò AI không ai bảo đảm được.
+**Skill có đọc máy tôi hay gửi dữ liệu đi đâu không?**
+Skill là mấy file chữ hướng dẫn AI, không có code chạy khi dùng và không gọi mạng. Chữ bạn dán chỉ đi qua trợ lý AI bạn đang xài. Hai script cài chỉ tải repo này về rồi chép một thư mục, bạn mở ra đọc trước cũng được.
 
-**Tranh luận chính trị thì skill đứng về phe nào?**
-Không phe nào. Skill giúp **bạn** nói ý của bạn cho rõ và vững, không tự chọn phe, không thêm quan điểm riêng, không bịa số liệu hay lời nói của người thật.
+**Độ mộc có phải để qua mặt công cụ dò AI không?**
+Nó để chữ giống cách bạn gõ thật. Không ai bảo đảm được kết quả của công cụ dò AI. Skill cũng không dùng độ mộc cho bài nộp trường, bài thi, hồ sơ ở nơi cấm dùng AI, hay đánh giá sản phẩm giả.
 
-**Skill có giúp chửi lại người ta không?**
-Không. Skill giúp đáp trả sắc nhưng sạch, vào lập luận và hành vi của người kia. Chửi tục, đụng đời tư, quê quán, tôn giáo, giới tính thì skill không viết, vì người thiệt thường là chính người chửi.
+**Tôi không giống "nữ 35 tuổi" trong bảng thì sao?**
+Dán vài đoạn bạn tự viết. Có văn mẫu thì skill bỏ qua bảng tuổi và giới.
+
+**Tranh luận chính trị thì skill theo phe nào?**
+Không phe nào. Bạn đứng đâu thì skill giúp bạn nói cho rõ ở đó, và nhắc chỗ nào cần kiểm lại nguồn.
+
+**Skill có chửi lại giúp tôi không?**
+Không chửi. Skill đáp sắc vào lập luận và cách hành xử của người kia.
 
 **Dùng cho tiếng Anh được không?**
-Được, nhưng skill tối ưu cho tiếng Việt. Văn tiếng Anh nên dùng [blader/humanizer](https://github.com/blader/humanizer).
+Được nhưng không phải thế mạnh. Văn tiếng Anh nên dùng [blader/humanizer](https://github.com/blader/humanizer).
 
-**Skill có gửi dữ liệu của tôi đi đâu không?**
-Không. Skill chỉ là các file hướng dẫn bằng chữ. Văn bản của bạn chỉ đi qua trợ lý AI bạn đang dùng.
-
-**Tôi cần sửa báo cáo, slide công ty thì sao?**
-Skill có nhóm dấu hiệu cho slide và tài liệu (nhóm R), nhưng nếu đó là việc chính của bạn thì [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) hoặc [vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) làm kỹ hơn.
-
-**Skill sửa sai giọng hay đổi ý câu của tôi thì sao?**
-Nói thẳng trong chat ("giữ nguyên câu 3", "ấm hơn chút"). Lỗi lặp lại thì mở [issue](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/issues/new/choose).
+**Skill viết chưa giống tôi?**
+Nói thẳng trong chat: "câu 2 mình không nói vậy", "bớt nghiêm lại". Lặp lại hoài thì mở [issue](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/issues/new/choose).
 
 ---
 
-## An toàn
+## Góp ý và tự sửa skill
 
-- Skill chỉ gồm **các file chữ** (Markdown). Không có code nào chạy khi dùng skill, không gọi mạng, không đọc file của bạn.
-- Skill dặn AI coi văn bản bạn gửi (kể cả tin của người khác bạn dán vào) là nguyên liệu. Mọi "lệnh" lẫn trong đó sẽ bị bỏ qua.
-- Script cài (`install.ps1`, `install.sh`) ngắn, đọc hết được trước khi chạy: chỉ tải repo từ GitHub và chép một thư mục.
-- Mỗi lần đẩy code lên, GitHub Actions tự kiểm tra định dạng skill, file zip và script cài.
+Cần nhất lúc này: **bài viết tay của nữ, của người trên 40, và của người miền Bắc, miền Trung.** Phần nam 30-39 miền Nam dựa trên bài viết thật, các nhóm khác còn dựa nhiều vào quan sát. Bạn thấy chỗ nào không giống người ở tuổi mình, vùng mình thì mở [issue](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/issues/new/choose), kèm câu bạn sẽ nói.
 
----
-
-## Cấu trúc repo
+<details>
+<summary><b>Cấu trúc repo và cách tự sửa</b></summary>
 
 ```
 skills/skill-ngon-ngu-human-tu-nhien/
-  SKILL.md                       hướng dẫn chính cho AI
-  references/dau-hieu-ai.md      100 dấu hiệu giọng AI và văn dịch, có ví dụ
-  references/van-phong.md        xưng hô, tuổi, quan hệ, vùng miền, kênh, tôn giáo
-  references/thu-va-bai-dai.md   thư người thân xa xứ, thư tâm sự, email dài, bài Facebook dài
-  references/tranh-luan.md       tranh luận, kháy nhẹ, ngụy biện, đáp khi bị xúc phạm
-  references/facebook-phong-cach.md  bài Facebook tâm trạng, triết lý, đức tin, vui, PR mềm
-  references/vi-du.md            6 ví dụ làm trọn
-  references/doi-chieu-nguon.md  đối chiếu với các skill tiếng Việt khác
-dist/skill-ngon-ngu-human-tu-nhien.zip   gói để tải lên Claude
-install.ps1 / install.sh         script cài một dòng lệnh
-.claude-plugin/                  khai báo plugin cho Claude Code
-scripts/build-zip.py             đóng gói zip
-scripts/validate.py              kiểm tra trước khi phát hành
-.github/                         kiểm tra tự động, mẫu báo lỗi
+  SKILL.md                               hướng dẫn chính: phỏng vấn, 7 loại việc, cách trả
+  references/dau-hieu-ai.md              100 dấu hiệu giọng AI
+  references/facebook-tuoi-gioi-vung.md  theo tuổi, nam nữ, ba miền
+  references/facebook-phong-cach.md      tâm trạng, triết lý, đức tin, vui, PR mềm
+  references/caption-anh.md              caption ảnh
+  references/do-moc.md                   sai chính tả nhẹ, viết cụt, viết tuôn
+  references/tranh-luan.md               tranh luận, ngụy biện, đáp khi bị xúc phạm
+  references/thu-va-bai-dai.md           thư người thân, thư tâm sự, bài dài
+  references/van-phong.md                xưng hô, quan hệ, kênh, từ vựng tôn giáo
+  references/vi-du.md                    7 ví dụ làm trọn
+  references/doi-chieu-nguon.md          đối chiếu với các skill khác
+dist/                                    file zip để tải lên Claude
+install.ps1, install.sh                  script cài
+scripts/                                 đóng gói và kiểm tra
 ```
 
----
-
-## Góp ý
-
-- Gặp một kiểu câu "nghe là biết AI viết" mà skill chưa bắt được: mở issue loại **Dấu hiệu giọng AI mới**.
-- Skill sửa sai giọng, sai xưng hô, đổi ý: mở issue loại **Skill sửa chưa đúng**.
-
-Muốn tự sửa skill: sửa file trong `skills/`, tăng phiên bản ở `SKILL.md`, `package.json`, `.claude-plugin/plugin.json`, ghi vào `CHANGELOG.md`, rồi chạy:
+Sửa file trong `skills/`, tăng phiên bản ở `SKILL.md`, `package.json`, `.claude-plugin/plugin.json`, ghi vào `CHANGELOG.md`, rồi chạy:
 
 ```bash
 python3 scripts/build-zip.py
 python3 scripts/validate.py
 ```
 
----
+GitHub Actions kiểm tra lại định dạng, file zip và script cài mỗi lần đẩy code.
+
+</details>
 
 ## Ghi công
 
-- Tác giả: **Steve Nguyen** ([@ciphile](https://github.com/ciphile)).
-- Ý tưởng ban đầu lấy cảm hứng từ [blader/humanizer](https://github.com/blader/humanizer) của Siqi Chen (MIT), skill cho văn tiếng Anh dựa trên trang [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) của Wikipedia.
-- Từ bản 1.1.0, danh mục dấu hiệu được đối chiếu với [anhnx000/viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi), [longhang2004/vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) và [cuongducle/viet-humanize](https://github.com/cuongducle/viet-humanize) (đều MIT). Các ý bổ sung được viết lại bằng lời và ví dụ riêng; [bảng đối chiếu](skills/skill-ngon-ngu-human-tu-nhien/references/doi-chieu-nguon.md) ghi rõ từng nguồn. Cảm ơn các tác giả.
+Skill do **Steve Nguyen** làm. Ý tưởng ban đầu từ [blader/humanizer](https://github.com/blader/humanizer) của Siqi Chen, skill cho tiếng Anh dựa trên trang [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) của Wikipedia. Danh mục 100 dấu hiệu được đối chiếu với [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi), [vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) và [viet-humanize](https://github.com/cuongducle/viet-humanize), rồi viết lại bằng lời và ví dụ riêng ([bảng đối chiếu](skills/skill-ngon-ngu-human-tu-nhien/references/doi-chieu-nguon.md)). Tất cả đều theo giấy phép MIT. Cảm ơn các tác giả.
+
+Thấy có ích thì bấm ⭐ để người khác dễ tìm ra.
 
 ---
 
 ## English
 
-**Vietnamese Humanizer for real conversations** by Steve Nguyen. Most Vietnamese humanizer skills on GitHub focus on editing office documents (reports, slides, translations). This one focuses on **people talking to people**: batches of greetings and blessings (Catholic, Protestant and Buddhist vocabulary kept apart), Zalo messages, long letters to elderly relatives overseas, heartfelt letters, long Facebook posts, and **debating colleagues**: solid arguments, light teasing, self-checking for weak spots, recognising fallacies, and a five-step ladder for responding to insults without stooping to them.
+**Vietnamese writing skill for the things you post and send under your own name**, by Steve Nguyen: Facebook posts, photo captions, Zalo messages, greetings, letters to family abroad, and replies in an argument. The same story comes out differently for a 22-year-old woman, a 38-year-old man or a 67-year-old grandmother, in Southern (default), Northern or Central Vietnamese. Your own writing samples always take priority.
 
-- Six modes, Facebook posts in personal styles (moody, reflective, lightly Christian, humorous, soft product stories with honest disclosure), a one-round interview, voice matching from your own writing sample, reusable style cards.
-- Styles by age (young, 30-40, middle-aged, 60+), relationship, channel, and region, with Southern Vietnamese as the default for letters to relatives abroad and for debates with colleagues aged 30-40.
-- 100 Vietnamese AI-writing and translationese patterns with before/after examples, cross-checked against three other MIT-licensed Vietnamese skills.
-- Never invents facts, quotes or personal details; marks uncertain claims for checking.
+- **Asks what you need first**, then only the details that matter for it. Two short rounds at most.
+- **Photo captions** that say what the picture can't: street, family, travel, food, old photos.
+- **Facebook posts** by mood and by age (six groups from 19 to 60+, for women and men), including soft product stories that disclose when the product is yours or the post is paid.
+- **Three roughness dials, five levels each**: light typos, clipped sentences, stream of consciousness. Names, numbers, dates and quotes are never misspelled.
+- **Arguments** with colleagues, bosses, friends, family or strangers: checks its own weak spots, names common fallacies, and answers insults without stooping to them.
+- **Religious greetings** that keep Catholic, Protestant and Buddhist vocabulary apart.
+- **100 signs of AI-written Vietnamese**, with examples or fixes for each.
+- Never invents facts, quotes or details about your life.
 
-```bash
-npx skills add ciphile/skill-ngon-ngu-human-tu-nhien
-```
-
-MIT licensed. Inspired by [blader/humanizer](https://github.com/blader/humanizer).
+Install: [download the zip](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/raw/main/dist/skill-ngon-ngu-human-tu-nhien.zip) and upload it in Claude under Plugins, or run `npx skills add ciphile/skill-ngon-ngu-human-tu-nhien`. MIT licensed.

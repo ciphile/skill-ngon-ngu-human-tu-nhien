@@ -1,8 +1,8 @@
 {
   "name": "skill-ngon-ngu-human-tu-nhien",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
-  "description": "Viết lại tiếng Việt cho tự nhiên như người thật viết, bỏ giọng AI và văn dịch.",
+  "description": "Viết tiếng Việt tự nhiên cho bài đăng, caption ảnh, tin nhắn, lời chúc, thư và tranh luận: theo tuổi, nam nữ, ba miền, chỉnh được độ mộc, học giọng của bạn.",
   "author": "Steve Nguyen",
   "license": "MIT",
   "repository": "github:ciphile/skill-ngon-ngu-human-tu-nhien",

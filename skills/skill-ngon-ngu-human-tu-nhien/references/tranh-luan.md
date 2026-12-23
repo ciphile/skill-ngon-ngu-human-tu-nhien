@@ -22,13 +22,21 @@ Nếu người dùng muốn vượt ranh giới (ví dụ chửi lại cho đã)
 
 ---
 
-## 2. Hỏi trước (một lượt, chỉ hỏi phần còn thiếu)
+## 2. Hỏi trước (lượt 2 của phỏng vấn, bỏ câu đã biết)
 
-1. **Người kia nói gì?** Dán nguyên văn tin cuối, và mạch trước đó nếu có.
-2. **Bạn muốn giữ ý gì?** Và đọc xong, bạn muốn người kia (hay cả nhóm) nghĩ gì?
-3. **Mức độ:** ôn hòa / thẳng / có kháy nhẹ / đáp trả mạnh (khi bị xúc phạm).
-4. **Ai đang đọc?** Chỉ hai người, nhóm bạn, hay nhóm công ty có sếp?
-5. **Bạn có nguồn hay số liệu không?** Có thì dán vào.
+1. **Bạn đang tranh luận với ai?** Đồng nghiệp / sếp / khách hàng / bạn bè / người nhà / người lạ trên mạng. Hỏi câu này đầu tiên vì nó quyết định xưng hô và mức kháy.
+2. **Người kia nói gì, ở đâu?** Dán nguyên văn tin cuối, thêm mạch trước đó nếu có. Nhắn riêng, nhóm bạn, nhóm công ty có sếp, hay bình luận công khai?
+3. **Bạn muốn giữ ý gì?** Có nguồn hay số liệu thì dán vào.
+4. **Mức độ:** ôn hòa / thẳng / kháy nhẹ / đáp mạnh (khi bị xúc phạm).
+
+| Với ai | Xưng hô (Nam) | Mức cao nhất nên dùng | Để ý |
+|---|---|---|---|
+| **Đồng nghiệp** ngang hàng | tui - ông / bà, em - anh / chị, mình | Kháy nhẹ; bậc 4 khi bị xúc phạm | Mai còn gặp nhau. Nhóm có sếp thì hạ xuống "thẳng" |
+| **Sếp** | em - anh / chị | Thẳng, có số liệu, không kháy | Đưa phương án thay vì chỉ phản đối. Chuyện gai góc thì xin nói riêng |
+| **Khách hàng** | em - anh / chị, bên em | Ôn hòa, rõ ràng | Giữ điều đã cam kết, không hứa thêm |
+| **Bạn bè** | tui - ông / bà, mày - tao nếu vốn vậy | Kháy thoải mái hơn, vẫn không đụng đời tư | Bạn nói nặng có khi vì chuyện khác, hỏi riêng một câu |
+| **Người nhà** | theo vai trong nhà | Ôn hòa, đùa hiền | Giữ hòa khí hơn là thắng. Với người lớn thì nói ý mình một lần rồi thôi |
+| **Người lạ trên mạng** | bạn - mình, anh / chị - tôi | Thẳng, một hai lượt rồi dừng | Viết cho người đọc ngang qua, không phải cho người kia. Không lộ thông tin riêng của mình |
 
 ---
 

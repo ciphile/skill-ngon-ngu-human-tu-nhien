@@ -157,3 +157,45 @@ Ngẫm vậy thôi chứ chiều nay vẫn phải chạy deadline sml..
 Có những ngày đi hoài không tới, mà nhìn lại thì quãng đi mới là cái mình nhớ nhất
 ```
 Ghi chú: "Thứ tư", "deadline" là ví dụ; bạn đổi theo ngày và chuyện thật của mình. Chữ "sml" chỉ giữ nếu bạn vốn viết vậy.
+
+---
+
+## Ví dụ 7. Phỏng vấn hai lượt, rồi viết caption
+
+**Người dùng:** "dùng skill ngôn ngữ tự nhiên"
+
+**Lượt 1:**
+> Bạn cần viết gì? 1. Caption ảnh · 2. Status, bài Facebook · 3. Giới thiệu sản phẩm · 4. Lời chúc · 5. Tin nhắn, email · 6. Thư dài · 7. Trả lời tranh luận · 8. Soát giọng AI
+
+**Người dùng:** "1"
+
+**Lượt 2:**
+> 1. Bạn gửi ảnh, hoặc tả giúp mình một câu: ảnh chụp gì, lúc đó có chuyện gì không?
+> 2. Bạn khoảng bao nhiêu tuổi, nam hay nữ?
+> 3. Giọng miền nào: a. Nam (mặc định) b. Bắc c. Trung
+> 4. Muốn kiểu ngẫm, vui, hay ghi chép ngắn?
+> 5. Độ mộc: a. gọn sạch b. đời thường c. gõ vội d. tâm sự nửa đêm e. xả
+>
+> Có caption cũ bạn tự viết thì dán vào, khỏi trả lời câu 2, 3, 5.
+
+**Người dùng:** "ảnh phố, hai đứa nhỏ che chung cái áo mưa chạy qua đường. nam 38, a, ngẫm, b"
+
+**Trả về:**
+
+*Một chi tiết*
+```text
+Áo mưa có một cái mà đứa nào cũng nghĩ mình là người che
+```
+*Ngẫm lệch*
+```text
+Lớn lên mỗi người một cái áo mưa, đi chung mà vẫn ướt
+```
+*Tự giễu*
+```text
+Hồi nhỏ mưa là chạy ra. Giờ mưa là coi lại app thời tiết rồi chửi nó
+```
+*Ghi chép*
+```text
+Mưa đầu giờ chiều. Hai đứa, một áo.
+```
+Bạn thích hướng nào để mình viết thêm vài câu cùng kiểu?
