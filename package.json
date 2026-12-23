@@ -1,10 +1,17 @@
 {
   "name": "skill-ngon-ngu-human-tu-nhien",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Viết lại tiếng Việt cho tự nhiên như người thật viết, bỏ giọng AI và văn dịch.",
   "author": "Steve Nguyen",
   "license": "MIT",
   "repository": "github:ciphile/skill-ngon-ngu-human-tu-nhien",
-  "keywords": ["skill", "vietnamese", "tieng-viet", "humanizer", "writing", "claude"]
+  "keywords": [
+    "skill",
+    "vietnamese",
+    "tieng-viet",
+    "humanizer",
+    "writing",
+    "claude"
+  ]
 }

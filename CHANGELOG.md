@@ -1,5 +1,16 @@
 # Nhật ký thay đổi
 
+## 1.1.0 - 2026-12-23
+
+- Định vị lại: skill cho chuyện trò giữa người với người (lời chúc, tin nhắn, thư, bài Facebook, tranh luận), phân biệt với các skill biên tập văn công sở.
+- Danh mục dấu hiệu từ 34 lên **100**. Giữ nguyên 34 dấu hiệu gốc (1-34). Thêm 66 dấu hiệu (35-100) sau khi đối chiếu với viet-nhu-nguoi, vietnamese-humanizer, viet-humanize (đều MIT), viết lại bằng lời và ví dụ riêng. Thêm `references/doi-chieu-nguon.md`.
+- Loại việc mới **E. Thư và bài dài**: thư gửi người thân ở nước ngoài, thư tâm sự, email dài, bài Facebook dài (`references/thu-va-bai-dai.md`).
+- Loại việc mới **F. Tranh luận**: tự bắt bẻ 7 chỗ, 10 lối ngụy biện kèm câu đáp, kháy nhẹ, bậc thang 5 nấc khi bị xúc phạm (`references/tranh-luan.md`).
+- Mặc định giọng miền Nam cho thư gửi người thân lớn tuổi ở nước ngoài và tranh luận với đồng nghiệp 30-40.
+- Thêm quy tắc giữ ý khi sửa (không bỏ chữ rào, không đổi quan hệ nhân quả, không mất điều kiện), sửa lỗi chính tả rõ ràng.
+- Thêm 2 ví dụ trọn: thư gửi chị ở Mỹ, tranh luận về AI có đoạn bị xúc phạm.
+- README viết lại: bảng so sánh với các skill tiếng Việt khác, 14 tình huống sử dụng.
+
 ## 1.0.0 - 2026-12-23
 
 - Bản đầu tiên, tác giả Steve Nguyen.

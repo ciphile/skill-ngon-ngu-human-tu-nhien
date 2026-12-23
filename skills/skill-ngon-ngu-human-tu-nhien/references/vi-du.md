@@ -68,3 +68,64 @@ hẹn năm sau gặp tiếp nha, đừng để thêm 15 năm nữa
 2. Mùa Giáng Sinh này, cầu xin ân điển Chúa Giê-xu ở cùng chị và cả nhà.
 3. Chúc anh một mùa Giáng Sinh ấm áp trong Chúa. Em cầu thay cho công việc năm mới của anh.
 ```
+
+---
+
+## Ví dụ 4. Thư gửi chị ruột ở Mỹ (cả hai trên 60), giọng Nam
+
+**Người dùng:** "Sửa giúp lá thư gửi chị Hai bên Cali, chị đi từ năm 1985, mình 68 tuổi. Thư này AI viết, đọc kỳ quá." Chuyện có thật người dùng kể thêm khi được hỏi: má 92 tuổi, mới té trong nhà tắm nhưng không sao; thằng Tí (con người dùng) mới cưới vợ; nhà vừa lót lại gạch sân.
+
+**Bản AI viết:**
+> Kính gửi chị Hai thân yêu,
+> Những ngày cuối năm, khi những cơn gió se lạnh tràn về, em lại ngồi đây viết những dòng thư này gửi đến chị. Đầu tiên, em xin báo tin về sức khỏe của má. Má vẫn khỏe mạnh và luôn tràn đầy năng lượng. Tiếp theo, em muốn chia sẻ một tin vui: con trai em đã tổ chức hôn lễ thành công, đánh dấu một cột mốc quan trọng trong hành trình cuộc đời cháu. Cuối cùng, gia đình em đã thực hiện việc nâng cấp sân nhà, mang đến không gian sống tiện nghi hơn.
+> Chúng ta đều biết rằng gia đình là điều quý giá nhất. Hãy luôn giữ gìn sức khỏe chị nhé!
+> Trân trọng,
+
+Các dấu hiệu: mở bài dựng cảnh (62), văn bản tự nói về mình (65), tự kể dàn ý (56), từ rỗng (1), thổi phồng (36), động từ rỗng (17), đồ vật làm chủ ngữ (77), "chúng ta" ép đồng thuận (73), bài học tự chèn (60), kết như email công việc (50). Bản AI còn **giấu chuyện má té**, làm sai sự thật.
+
+**Trả về:**
+```text
+Chị Hai thương,
+
+Sài Gòn mấy bữa nay sáng sớm se se lạnh, em nhớ chị nên ngồi viết mấy chữ.
+
+Má vẫn vậy, 92 rồi mà còn tự đi chợ được. Tuần trước má trượt chân trong nhà tắm, cả nhà hết hồn, mà đi bác sĩ chụp hình thì không sao, chỉ bầm chút ở tay. Giờ em gắn tay vịn với lót thảm chống trơn rồi, chị đừng lo.
+
+Thằng Tí cưới vợ hồi tháng Mười rồi chị. Con nhỏ quê Bến Tre, hiền, biết nấu ăn, má ưng lắm. Đám cưới em có quay video, để em nhờ tụi nhỏ gửi qua cho chị coi.
+
+Nhà mới lót lại gạch cái sân trước, chỗ hồi đó chị em mình hay ngồi lựa rau với má. Giờ sáng ra má ngồi đó uống trà.
+
+Bên đó mùa đông chắc lạnh lắm hả chị? Chị nhớ giữ ấm, đi đâu có người đưa đi nghen. Năm sau chị về được thì cả nhà mừng lắm, má nhắc chị hoài.
+
+Em Út
+```
+Ghi chú: Mình thêm lại chuyện má té vì đó là tin thật chị Hai nên biết, kèm chi tiết đã xử lý xong để chị yên tâm. "Quê Bến Tre", "biết nấu ăn" là ví dụ; bạn sửa lại cho đúng.
+
+---
+
+## Ví dụ 5. Tranh luận với đồng nghiệp về AI, có đoạn bị xúc phạm (giọng Nam, 30-40)
+
+**Mạch trong nhóm Zalo công ty (không có sếp).** Anh Tuấn viết:
+> AI 2 năm nữa thay hết dev, tụi mày học code làm gì nữa. Ai không thấy là mù.
+
+Người dùng: "Trả lời giúp, mình không đồng ý, muốn thẳng mà có kháy nhẹ."
+
+**Trả về:**
+```text
+2 năm nữa thì tui chưa chắc á ông 😄 Tui xài AI viết code mỗi ngày, nhanh thiệt, mà tuần nào cũng phải ngồi sửa mấy chỗ nó tự tin viết sai. Nó thay được phần gõ, còn phần hiểu khách muốn gì, chịu trách nhiệm khi hệ thống sập thì vẫn là người.
+Ông có số liệu nào nói "thay hết" không, gửi tui coi với. Không thì mình hẹn 2 năm nữa cà phê, ai sai người đó bao.
+```
+Chỗ có thể bị bắt bẻ: "tuần nào cũng phải sửa" là trải nghiệm riêng, nếu bị hỏi thì nói rõ là của team mình.
+Nếu Tuấn đáp "thì mày dở nên AI mới sai": "AI sai chỗ nào tui gửi ông coi, ông chỉ tui cách nó khỏi sai, tui cảm ơn liền."
+
+**Tuấn đáp lại:**
+> Thôi mày dốt thì nói vậy thôi, cãi làm gì.
+
+Người dùng: "Nó xúc phạm mình rồi, đáp mạnh giúp mà đừng tục."
+
+**Trả về (bậc 4, phản đòn sắc, vào lập luận):**
+```text
+Ông chê tui chứ chưa đáp ý tui nha. Tui hỏi số liệu "thay hết trong 2 năm" mà tới giờ chưa thấy link nào. Ông đưa ra thì ông chứng minh trước chớ.
+Còn dốt hay không thì mọi người trong nhóm tự thấy, tui không cãi chuyện đó.
+```
+Ghi chú: Bản này không chửi lại, chỉ ra là anh Tuấn né câu hỏi, và trả gánh chứng minh về phía anh ấy. Nếu anh ấy tiếp tục xúc phạm thì dùng bậc 5: một câu rút lui, không nhắn thêm. Nếu chuyện lặp lại nhiều lần, nên chụp màn hình lại.

@@ -1,7 +1,7 @@
 {
   "name": "skill-ngon-ngu-human-tu-nhien",
-  "description": "Viết lại tiếng Việt cho tự nhiên như người thật viết, bỏ giọng AI và văn dịch, giữ nguyên ý.",
-  "version": "1.0.0",
+  "description": "Viết và sửa tiếng Việt tự nhiên cho chuyện trò giữa người với người: lời chúc, tin nhắn, thư người thân xa xứ, thư tâm sự, bài Facebook, tranh luận với đồng nghiệp.",
+  "version": "1.1.0",
   "author": {
     "name": "Steve Nguyen",
     "url": "https://github.com/ciphile"
@@ -9,5 +9,11 @@
   "homepage": "https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien",
   "repository": "https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien",
   "license": "MIT",
-  "keywords": ["vietnamese", "tieng-viet", "writing", "humanize", "style"]
+  "keywords": [
+    "vietnamese",
+    "tieng-viet",
+    "writing",
+    "humanize",
+    "style"
+  ]
 }
