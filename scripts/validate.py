@@ -106,8 +106,17 @@ spec.loader.exec_module(build_zip)
 zip_path = ROOT / "dist" / f"{NAME}.zip"
 if not zip_path.is_file():
     fail("Thiếu dist/skill-ngon-ngu-human-tu-nhien.zip. Chạy: python3 scripts/build-zip.py")
-elif zip_path.read_bytes() != build_zip.build_bytes():
-    fail("File zip trong dist/ đã cũ. Chạy: python3 scripts/build-zip.py")
+else:
+    import io
+    import zipfile
+
+    def contents(data: bytes) -> dict[str, bytes]:
+        with zipfile.ZipFile(io.BytesIO(data)) as zf:
+            return {n: zf.read(n) for n in zf.namelist()}
+
+    # So nội dung từng file, không so byte: mỗi máy nén (zlib) có thể ra byte khác nhau.
+    if contents(zip_path.read_bytes()) != contents(build_zip.build_bytes()):
+        fail("File zip trong dist/ đã cũ. Chạy: python3 scripts/build-zip.py")
 
 if errors:
     print("Có lỗi:")
