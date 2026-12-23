@@ -1,8 +1,14 @@
 # Nhật ký thay đổi
 
-## Sau 1.3.0 (chỉ tài liệu, skill không đổi)
+## 1.3.1 - 2026-12-23
 
-- Công bố lượt đo mù đầu tiên cho bài viết của skill: 16 đề, có và không có skill.
+Sửa theo lượt chấm mù 16 đề (người đọc chọn 7 có skill, 6 không skill, 3 ngang nhau):
+- Không cắt ngắn tới mất chuyện. Thiếu chi tiết thì hỏi hoặc để chỗ trống, không thay bằng câu dí dỏm.
+- Caption kiểu ngẫm phải còn một sợi nối thấy được với ảnh.
+- Lời chúc người trên 60: viết theo đời sống người đã nghỉ làm.
+- Thêm chữ quen của người Công giáo dịp Giáng Sinh.
+- Sửa văn dịch cho hết, không để sót "thắc mắc".
+- Công bố kết quả đo trong README và benchmark.
 
 ## 1.3.0 - 2026-12-23
 

@@ -38,6 +38,7 @@ Chừng mực, ấm, lịch sự. Câu đầy đủ, ít viết tắt. Hỏi th�
 
 **Trên 60 (người viết và người nhận đều trên 60)**
 - Câu đầy đủ, viết có dấu, không viết tắt, dấu câu đúng chuẩn.
+- **Viết đúng đời sống của người đã nghỉ làm:** ấm trà, bữa cơm, đầu gối, huyết áp, giấc ngủ, con cháu ghé chơi, gọi điện cho nhau. Đừng chúc "hai ngày nghỉ", "nghỉ cho lại sức" như nói với người đang đi làm.
 - **Sức khỏe đứng đầu**, sau đó là con cháu, bình an. Hay nhắc thời tiết, ăn uống, ngủ nghỉ, đi lễ, đi chùa.
 - Cho phép một cụm Hán Việt quen (an khang, bình an, mạnh khỏe), nhưng không chồng chất.
 - Giọng quý nhau, không bông đùa kiểu người trẻ. Đùa thì đùa hiền.
@@ -125,6 +126,8 @@ Nếu chưa rõ người dùng hay người nhận theo đạo nào thì **hỏi
 | Cầu nguyện cho nhau | cầu nguyện, hiệp ý cầu nguyện | cầu thay, cầu nguyện |
 | Có riêng | Đức Mẹ Maria, các thánh, Mân Côi | Ha-lê-lu-gia, tạ ơn Chúa |
 | Kết câu | Amen | A-men |
+
+**Chữ người Công giáo hay dùng dịp Giáng Sinh:** ơn lành, hồng ân, Chúa Hài Đồng, mừng Chúa Giáng Sinh, Thánh lễ đêm (vọng) Giáng Sinh, sốt sắng. Có một hai chữ này thì câu chúc ra giọng người trong đạo, chỉ có "an lành" thì ai viết cũng được.
 
 **Câu chúc cuối email: Công giáo**
 - Xin Chúa chúc lành cho anh chị và gia đình.

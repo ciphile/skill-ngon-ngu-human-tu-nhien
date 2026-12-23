@@ -4,7 +4,7 @@
 
 **100 dấu hiệu giọng AI tiếng Việt, chia 18 nhóm**, nhiều hơn các skill tương tự mà tác giả đã đối chiếu (63 và 68 dấu hiệu). Skill quét hết danh mục này trước khi trả bài cho bạn. Có kèm [máy quét chấm điểm 0-100](#máy-quét-và-benchmark) và benchmark trên bài người thật.
 
-[![Kiểm tra](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml/badge.svg)](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-blue.svg)](LICENSE) ![Phiên bản 1.3.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-1.3.0-f5bd1f.svg) ![100 dấu hiệu giọng AI](https://img.shields.io/badge/d%E1%BA%A5u%20hi%E1%BB%87u%20gi%E1%BB%8Dng%20AI-100-14252d.svg)
+[![Kiểm tra](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml/badge.svg)](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-blue.svg)](LICENSE) ![Phiên bản 1.3.1](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-1.3.1-f5bd1f.svg) ![100 dấu hiệu giọng AI](https://img.shields.io/badge/d%E1%BA%A5u%20hi%E1%BB%87u%20gi%E1%BB%8Dng%20AI-100-14252d.svg)
 
 ![Cùng một chiều mưa, mỗi người kể một kiểu. AI viết: Những cơn mưa chiều luôn mang đến cho chúng ta thật nhiều cảm xúc, kèm hashtag bình yên, chữa lành. Nữ 22 tuổi: thứ sáu mà mưa là sao trời, đứng trú 40 phút với bịch bánh tráng trộn. Nam 38 tuổi: Hồi trước ghét mưa vì hết đi chơi, giờ mưa lại mừng, có cớ về thẳng nhà. Nam 45 tuổi: Mưa, kẹt xe tiếng rưỡi mới về tới nhà, cơm còn để phần. Nữ 67 tuổi: Mấy đứa đi làm về nhớ mặc áo mưa, má có nấu cháo để sẵn trên bếp.](assets/truoc-sau.png)
 
@@ -470,15 +470,15 @@ bài: 75/100, lộ rõ (14 chữ, 3 dấu hiệu)
 
 Cứ khoảng 5 bài người viết thì có 1 bài bị báo nhầm, và bài người viết càng dài càng dễ bị. Vì vậy hãy dùng nó để soát bài của mình, **đừng dùng để kết luận ai đó xài AI**. Máy chỉ đếm được một phần trong 100 dấu hiệu, phần còn lại (đúng vai, đúng tuổi, có chuyện thật) phải đọc mới thấy.
 
-**Bật skill thì bài viết có khá hơn không?** Cùng một mô hình viết 16 đề, một lượt không skill, một lượt có skill 1.3.0. Một AI khác đọc từng cặp mà không biết bài nào dùng skill:
+**Bật skill thì bài viết có khá hơn không?** Cùng một mô hình viết 16 đề, một lượt không skill, một lượt có skill 1.3.0. Một người và một AI đọc từng cặp mà không biết bài nào dùng skill:
 
 | | Có skill | Không skill | Ngang nhau |
 |---|---|---|---|
-| Nghe giống người thật hơn | **11** | 4 | 1 |
-| Sẽ chọn để dùng | **12** | 4 | 0 |
+| Nghe giống người thật hơn, **người đọc** (1 người, tác giả chấm mù) | 7 | 6 | 3 |
+| Nghe giống người thật hơn, AI đọc | 11 | 4 | 1 |
 | Chi tiết tự bịa về đời người dùng | **6** (trong 4 bài) | 36 (trong 13 bài) | |
 
-Khác biệt rõ nhất là **bớt bịa chuyện**. Đây mới là một lượt với 16 đề và người chấm là AI, nên chỉ cho thấy xu hướng, chưa phải bằng chứng chắc chắn. Skill vẫn thua ở 4 đề. Cách đo, giới hạn và lệnh chạy lại: [benchmark/README.md](benchmark/README.md).
+**Đọc thẳng kết quả:** với người đọc, hai bên gần như ngang nhau. AI chấm thiên về skill hơn người. Khác biệt rõ nhất là **bớt bịa chuyện**. Phép đo này bỏ qua phần phỏng vấn và văn mẫu, là hai phần skill dựa vào nhiều nhất, nên chưa cho biết skill giúp được bao nhiêu khi dùng đủ. Bản 1.3.1 đã sửa theo các đề bị thua, chưa đo lại. Cách đo, giới hạn và lệnh chạy lại: [benchmark/README.md](benchmark/README.md).
 
 ---
 
@@ -645,7 +645,7 @@ Thấy có ích thì bấm ⭐ để người khác dễ tìm ra.
 - **Religious greetings** that keep Catholic, Protestant and Buddhist vocabulary apart.
 - **100 signs of AI-written Vietnamese in 18 groups**, more than the comparable skills we checked (63 and 68), with examples or fixes for each.
 - **A scanner that scores text 0-100** and flags changed numbers, dates and names, with a published benchmark on held-out text: 48 of 49 AI texts and 12 of 54 human texts scored 20 or more. It is a self-editing aid, not an AI detector.
-- **Blind comparison, 16 prompts, same model with and without the skill**: an AI judge found the skill version more natural in 11, the other in 4, with 1 tie; invented personal details fell from 36 to 6. One run, so read it as a trend.
+- **Blind comparison, 16 prompts, same model with and without the skill**: one human reader (the author, blind) preferred the skill version in 7, the other in 6, with 3 ties, which is close to even; an AI judge preferred it 11 to 4. Invented personal details fell from 36 to 6. The interview and writing samples were switched off for this test.
 - Never invents facts, quotes or details about your life.
 
 Install: [download the zip](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/raw/main/dist/skill-ngon-ngu-human-tu-nhien.zip) and upload it in Claude under Plugins, or run `npx skills add ciphile/skill-ngon-ngu-human-tu-nhien`. MIT licensed.

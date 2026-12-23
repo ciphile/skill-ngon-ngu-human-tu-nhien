@@ -80,6 +80,7 @@ Mọi câu dài bằng nhau, cùng nhịp, cùng kiểu mở đầu. Người th
 "Hy vọng tin nhắn này đến với bạn khi mọi việc đều tốt đẹp" (I hope this finds you well). "Đừng ngần ngại liên hệ" (don't hesitate to…).
 - Trước: Hy vọng email này đến với anh khi anh đang khỏe mạnh. Đừng ngần ngại liên hệ nếu có thắc mắc.
 - Sau: Chào anh, … Có gì chưa rõ anh nhắn em nhé.
+- Lưu ý: sửa thì sửa cho hết. "Có gì thắc mắc anh cứ nhắn em" vẫn còn chữ *thắc mắc* của câu dịch; nói "Có gì anh nhắn em". Với người lớn hơn thì thêm *ạ*, *nha anh*, đừng để *nhé* trơ một mình.
 
 ### 14. Bị động "được… bởi"
 - Trước: Buổi họp mặt được tổ chức bởi chị Lan.

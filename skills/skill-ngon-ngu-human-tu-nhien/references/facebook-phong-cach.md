@@ -23,7 +23,7 @@ Cái làm bài triết lý **ra người**:
 - **Tự nói với mình**, hoặc nói với một người cụ thể, không giảng cho đám đông.
 - **Không hoàn hảo**: có chỗ câu hơi dài, có chỗ ngắt lửng, có lỗi gõ người dùng cố giữ.
 
-**Ngắn hơn AI nhiều.** Bài mạng xã hội người thật viết thường quanh 60 chữ, gần nửa không chấm câu cuối; AI viết cùng chuyện thì dài gần gấp ba và câu nào cũng chấm (số đo ở `facebook-tuoi-gioi-vung.md` mục 7). Viết xong thấy dài thì cắt trước, trau chuốt sau.
+**Ngắn hơn AI nhiều.** Bài mạng xã hội người thật viết thường quanh 60 chữ, gần nửa không chấm câu cuối; AI viết cùng chuyện thì dài gần gấp ba và câu nào cũng chấm (số đo ở `facebook-tuoi-gioi-vung.md` mục 7). Viết xong thấy dài thì cắt chỗ lặp và chỗ giảng giải trước, **giữ lại chi tiết kể chuyện**. Con số này là mức giữa của mọi loại bài: bài kể một chuyện có thật dài 80-150 chữ vẫn tự nhiên.
 
 Khi sửa bài kiểu này: **giữ phần triết lý của người dùng**, chỉ bỏ chữ rỗng, làm hình ảnh cụ thể hơn, và kiểm tra bài có cú hạ cánh chưa. Chưa có thì **gợi ý** một hai cách hạ cánh hợp giọng, đừng tự chèn nếu người dùng muốn giữ nghiêm.
 

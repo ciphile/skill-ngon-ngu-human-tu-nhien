@@ -3,7 +3,7 @@ name: skill-ngon-ngu-human-tu-nhien
 description: Viết và sửa tiếng Việt cho tự nhiên như người thật nói chuyện với người thật, bỏ giọng AI và văn dịch, giữ nguyên ý. Dùng cho lời chúc và lô câu chúc (kể cả chúc phúc Công giáo, Tin Lành, Phật giáo), tin Zalo, bài Facebook (tâm trạng, triết lý, pha đức tin, vui, PR mềm), caption ảnh (phố, gia đình, du lịch), email, thư dài gửi người thân ở nước ngoài, thư tâm sự, và tranh luận với đồng nghiệp (trả lời vững, kháy nhẹ, không bị bắt bẻ, biết đáp khi bị xúc phạm). Hỏi việc trước rồi mới hỏi chi tiết, học giọng từ văn mẫu, giọng theo tuổi (19 đến trên 60), nam nữ, quan hệ và ba miền Nam, Bắc, Trung (bài Facebook, thư người thân xa xứ và tranh luận mặc định giọng Nam), chỉnh được độ mộc (sai chính tả nhẹ, viết cụt, viết tuôn), 100 dấu hiệu giọng AI. Kích hoạt khi nghe "viết caption", "viết status", "sửa cho tự nhiên", "viết lại cho giống người", "bỏ giọng AI", "viết thư cho", "trả lời giúp tin này", "cãi giúp", "humanize tiếng Việt", "dùng skill ngôn ngữ tự nhiên".
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
   author: "Steve Nguyen"
   repository: "https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien"
   inspired-by: "https://github.com/blader/humanizer (MIT)"
@@ -96,6 +96,7 @@ Viết như một người Việt viết cẩn thận nhưng không gồng:
 - Ưu tiên từ thuần Việt. Hán Việt chỉ khi là cách nói tự nhiên của người nhận (người trên 60, thư trang trọng, lời chúc Tết).
 - Xưng hô đúng quan hệ; tiểu từ tình thái vừa đủ theo vùng.
 - Cụ thể hơn chung chung: việc thật, người thật, nếu người dùng đã cho.
+- **Ngắn vì hết chuyện, đừng ngắn vì sợ dài.** Người đọc thích một bài có chuyện để hình dung hơn một câu khéo mà lửng. Chuyện có diễn biến (con đi mổ, thi cử, họp mặt) thì kể đủ: lúc đó ra sao, giờ ra sao, thấy gì. Thiếu chi tiết để kể thì hỏi một câu, hoặc để `[chỗ trống]` đúng nơi cần chuyện thật. Đừng lấy câu dí dỏm thay cho chuyện, và đừng bịa.
 - Emoji: email và thư 0; Zalo 0-1; Facebook 0-3. Không hashtag trừ khi người dùng vốn dùng.
 - Không in đậm, không gạch đầu dòng trong tin nhắn, thư hay bài cá nhân.
 
@@ -129,7 +130,7 @@ Chi tiết: `references/van-phong.md`.
    - Câu lệch ngữ cảnh (xưng hô sai, từ của đạo khác, quá trẻ hay quá già so với người nhận): sửa cho khớp, ghi chú.
    - **Đổi cách mở đầu và độ dài** giữa các câu, để cả lô không cùng một khuôn.
    - Giữ đúng số câu, trừ khi gộp hay bỏ (có ghi chú).
-5. **Đọc thầm thành tiếng.** Người này có nói câu này với người kia không? Nghe như thiệp in sẵn hay bản dịch thì sửa tiếp.
+5. **Đọc thầm thành tiếng.** Người này có nói câu này với người kia không? Nghe như thiệp in sẵn hay bản dịch thì sửa tiếp. Người lạ đọc một lần có hiểu ngay không? Phải đoán mới ra ý thì viết rõ lại.
 6. **So với bản gốc:** (kể cả khi đã thêm lỗi gõ) tên, số, trích dẫn, lời nhờ còn đủ chưa; xưng hô nhất quán chưa.
 
 7. **Chạy máy quét, nếu môi trường chạy được Python** (đường dẫn tính từ thư mục skill; Windows gõ `python` thay cho `python3`):

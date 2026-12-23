@@ -42,7 +42,7 @@ Caption lộ AI thường vì:
 | **Nói với một người** | Viết cho người trong ảnh hoặc người vắng mặt | Ba coi nè, cây ổi ba trồng có trái rồi |
 | **Hỏi thật** | Hỏi điều mình thật sự muốn biết | Có ai còn nhớ quán này hồi xưa bán gì không? |
 
-**Ngẫm lệch** hợp nhất với ảnh phố và lát cắt cuộc sống. Mấy câu tâm trạng, triết lý ngắn (khuôn "một câu", "lật ngược" trong `facebook-phong-cach.md`) dùng làm caption rất tốt, miễn là ảnh và câu có một sợi chung. Khoảng hở giữa ảnh và chữ để người xem tự nối. Giải thích ra là hỏng.
+**Ngẫm lệch** hợp nhất với ảnh phố và lát cắt cuộc sống. Mấy câu tâm trạng, triết lý ngắn (khuôn "một câu", "lật ngược" trong `facebook-phong-cach.md`) dùng làm caption rất tốt, miễn là ảnh và câu có một sợi chung. Khoảng hở giữa ảnh và chữ để người xem tự nối. Giải thích ra là hỏng. Nhưng **phải còn một sợi nối thấy được**: nhắc tới người, vật hoặc việc đang diễn ra trong ảnh, dù chỉ một chữ. Người xem đọc xong mà không biết câu đó liên quan gì tới ảnh thì viết lại.
 
 ---
 
