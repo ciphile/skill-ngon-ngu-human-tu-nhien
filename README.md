@@ -2,6 +2,8 @@
 
 **Skill tiếng Việt cho những thứ bạn đăng và gửi bằng tên mình:** status Facebook, caption ảnh, tin Zalo, câu chúc, thư cho người thân ở xa, câu trả lời khi tranh luận. Cùng một chuyện, skill viết khác nhau cho cô 22 tuổi, anh 38 tuổi hay bà 67 tuổi, theo giọng Nam, Bắc hoặc Trung, gọn sạch hay gõ vội tùy bạn chỉnh. Ưu tiên cao nhất là giọng của chính bạn.
 
+**100 dấu hiệu giọng AI tiếng Việt, chia 18 nhóm**, nhiều hơn các skill tương tự mà tác giả đã đối chiếu (63 và 68 dấu hiệu). Skill quét hết danh mục này trước khi trả bài cho bạn.
+
 [![Kiểm tra](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml/badge.svg)](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/actions/workflows/validate.yml) [![Giấy phép MIT](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-blue.svg)](LICENSE) ![Phiên bản 1.2.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-1.2.0-f5bd1f.svg) ![100 dấu hiệu giọng AI](https://img.shields.io/badge/d%E1%BA%A5u%20hi%E1%BB%87u%20gi%E1%BB%8Dng%20AI-100-14252d.svg)
 
 ![Cùng một chiều mưa, mỗi người kể một kiểu. AI viết: Những cơn mưa chiều luôn mang đến cho chúng ta thật nhiều cảm xúc, kèm hashtag bình yên, chữa lành. Nữ 22 tuổi: thứ sáu mà mưa là sao trời, đứng trú 40 phút với bịch bánh tráng trộn. Nam 38 tuổi: Hồi trước ghét mưa vì hết đi chơi, giờ mưa lại mừng, có cớ về thẳng nhà. Nam 45 tuổi: Mưa, kẹt xe tiếng rưỡi mới về tới nhà, cơm còn để phần. Nữ 67 tuổi: Mấy đứa đi làm về nhớ mặc áo mưa, má có nấu cháo để sẵn trên bếp.](assets/truoc-sau.png)
@@ -395,7 +397,7 @@ Một người có thể có nhiều thẻ: gia đình, đồng nghiệp, status
 
 ## 100 dấu hiệu giọng AI
 
-Mỗi dấu hiệu có ví dụ hoặc cách sửa trong [dau-hieu-ai.md](skills/skill-ngon-ngu-human-tu-nhien/references/dau-hieu-ai.md). Vài cái hay gặp nhất:
+Danh mục có **100 dấu hiệu, chia 18 nhóm**, từ chữ rỗng, văn dịch, xưng hô sai vai tới tin nhắn, thư dài và lập luận khi tranh luận. Hai skill tiếng Việt tương tự có danh mục đánh số mà tác giả đã đối chiếu có 63 và 68 dấu hiệu. Mỗi dấu hiệu có ví dụ hoặc cách sửa trong [dau-hieu-ai.md](skills/skill-ngon-ngu-human-tu-nhien/references/dau-hieu-ai.md). Vài cái hay gặp nhất:
 
 | Dấu hiệu | Trước | Sau |
 |---|---|---|
@@ -430,30 +432,28 @@ Mỗi dấu hiệu có ví dụ hoặc cách sửa trong [dau-hieu-ai.md](skills
 
 </details>
 
-Skill cũng nhìn vào số đo. Trong 76 bài Threads người thật viết (corpus của viet-humanize), độ dài giữa là 58 chữ và 46% bài không có dấu câu ở cuối. 30 bài AI viết cùng loại chủ đề dài khoảng 161 chữ, bài nào cũng có dấu câu cuối. Mẫu nhỏ, nhưng đủ để nhắc skill viết ngắn lại.
+Skill cũng nhìn vào số đo. Trong 76 bài Threads người thật viết ([nguồn](skills/skill-ngon-ngu-human-tu-nhien/references/facebook-tuoi-gioi-vung.md#7-dựa-vào-đâu)), độ dài giữa là 58 chữ và 46% bài không có dấu câu ở cuối. 30 bài AI viết cùng loại chủ đề dài khoảng 161 chữ, bài nào cũng có dấu câu cuối. Mẫu nhỏ, nhưng đủ để nhắc skill viết ngắn lại.
 
 ---
 
 ## So với các skill tiếng Việt khác
 
-Trên GitHub có vài skill tiếng Việt làm tốt, mỗi cái mạnh một mảng:
+| | **Skill này** | Các skill tiếng Việt tương tự |
+|---|---|---|
+| **Số dấu hiệu giọng AI** | **100, chia 18 nhóm** | 63 và 68, ở hai skill có danh mục đánh số |
+| **Mạnh nhất ở** | Bài đăng, caption, lời chúc, thư, tranh luận | Slide, báo cáo, email công việc, biên tập văn bản |
+| Viết theo tuổi, nam nữ | 6 nhóm tuổi, cả nữ và nam | Không thấy |
+| Ba miền | Viết chủ động cả ba, mặc định Nam | Theo văn mẫu, hoặc giữ như bản gốc |
+| Chỉnh độ mộc | 3 nấc, mỗi nấc 5 mức | Không thấy |
+| Caption ảnh | 8 cách vào, theo từng loại ảnh | Không thấy |
+| Lô câu chúc, từ vựng riêng của từng đạo | Có | Không thấy |
+| Thư cho người thân xa xứ | Có | Không thấy |
+| Tranh luận, đáp khi bị xúc phạm | Có, theo từng đối tượng | Không thấy |
+| Bài mạng xã hội | Theo kiểu bài, tuổi và miền | Có ở vài skill |
+| Học giọng từ văn mẫu | Có, lưu thành thẻ văn phong | Có |
+| Sửa thẳng file slide, máy quét chấm điểm, benchmark | **Chưa có** | Có ở vài skill |
 
-| | **Skill này** | [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) | [vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) | [viet-humanize](https://github.com/cuongducle/viet-humanize) |
-|---|---|---|---|---|
-| **Mạnh nhất ở** | Bài đăng, caption, lời chúc, thư, tranh luận | Slide, email, báo cáo, nhắn tin trong nhóm | Biên tập văn bản, sửa văn dịch, soát ngữ pháp | Biên tập theo ngữ cảnh, mọi loại văn |
-| Viết theo tuổi, nam nữ | Có, 6 nhóm tuổi | | | |
-| Ba miền | Chủ động, mặc định Nam | Khi mẫu có hoặc bạn yêu cầu | Giữ như bản gốc | |
-| Chỉnh độ mộc | Có, 3 nấc 5 mức | | | Chủ trương không thêm lỗi |
-| Caption ảnh | Có | | | |
-| Lô câu chúc, từ vựng theo đạo | Có | | | |
-| Thư cho người thân xa xứ | Có | | | |
-| Tranh luận, đáp khi bị xúc phạm | Có | | | |
-| Bài mạng xã hội | Có, theo kiểu bài và tuổi | Có | Có | |
-| Học giọng từ văn mẫu | Có, lưu thành thẻ | Có, kèm bảng xưng hô từng người | Có | Có |
-| Sửa thẳng file `.pptx` | | **Có** | | |
-| Máy quét, kiểm số liệu, benchmark | | **Có** | **Có** | **Có** máy quét |
-
-Bảng lập ngày 23/12/2026 từ README và hướng dẫn trong từng repo. Ô trống nghĩa là tác giả không thấy nhắc tới. Nếu việc chính của bạn là slide, báo cáo, tài liệu, hãy thử ba skill kia trước.
+Bảng lập ngày 23/12/2026, sau khi đọc README và hướng dẫn của ba skill tiếng Việt mã nguồn mở. "Không thấy" nghĩa là tác giả không tìm thấy phần đó khi đọc. Việc chính của bạn là slide hay báo cáo thì mấy skill trong phần [Ghi công](#ghi-công) hợp hơn.
 
 ---
 
@@ -593,7 +593,7 @@ Thấy có ích thì bấm ⭐ để người khác dễ tìm ra.
 - **Three roughness dials, five levels each**: light typos, clipped sentences, stream of consciousness. Names, numbers, dates and quotes are never misspelled.
 - **Arguments** with colleagues, bosses, friends, family or strangers: checks its own weak spots, names common fallacies, and answers insults without stooping to them.
 - **Religious greetings** that keep Catholic, Protestant and Buddhist vocabulary apart.
-- **100 signs of AI-written Vietnamese**, with examples or fixes for each.
+- **100 signs of AI-written Vietnamese in 18 groups**, more than the comparable skills we checked (63 and 68), with examples or fixes for each.
 - Never invents facts, quotes or details about your life.
 
 Install: [download the zip](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien/raw/main/dist/skill-ngon-ngu-human-tu-nhien.zip) and upload it in Claude under Plugins, or run `npx skills add ciphile/skill-ngon-ngu-human-tu-nhien`. MIT licensed.
